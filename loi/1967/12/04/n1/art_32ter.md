@@ -1,0 +1,3 @@
+# Art. 32ter.
+
+1 Un amortissement accéléré au taux de 6 pour cent est admis à l’endroit d’immeubles ou parties d’immeubles bâtis, affectés au logement locatif, lorsque l’achèvement remonte au début de l’exercice d’exploitation à moins de 6 ans. 2 Ces dispositions sont d’application correspondante aux dépenses d’investissement effectuées en cas de rénovation d’un logement ancien, à condition qu’elles dépassent 20 pour cent du prix d’acquisition ou de revient du bâtiment. 3 L’amortissement accéléré n’est toutefois pas permis, lorsque l’exploitant a opté pour l’amortissement séparé des parties constitutives de l’immeuble.
