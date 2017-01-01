@@ -1,6 +1,6 @@
 # Art. 53.
 
-1 Lorsqu’en cours d’exploitation un bien de l’actif net investi en disparaît par un fait de force majeure ou est aliéné soit par un acte de l’autorité, soit afin d’échapper à un pareil acte et que le droit à indemnisation se rapportant exclusivement à la valeur du bien disparu ou aliéné excède la valeur comptable nette de ce bien au moment de sa disparition ou de son aliénation, l’exploitant peut transférer la plusvalue constituée par cet excédent sur un bien de remplacement acquis ou constitué pendant le même exercice d’exploitation, à condition que
+1 Lorsqu’en cours d’exploitation un bien de l’actif net investi en disparaît par un fait de force majeure ou est aliéné soit par un acte de l’autorité, soit afin d’échapper à un pareil acte et que le droit à indemnisation se rapportant exclusivement à la valeur du bien disparu ou aliéné excède la valeur comptable nette de ce bien au moment de sa disparition ou de son aliénation, l’exploitant peut transférer la plus-value constituée par cet excédent sur un bien de remplacement acquis ou constitué pendant le même exercice d’exploitation, à condition que
 
 1. le bien de remplacement réponde approximativement, tant du point de vue économique que du point de vue technique, au bien disparu ou aliéné;
 
