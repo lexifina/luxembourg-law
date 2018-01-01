@@ -2,4 +2,4 @@
 
 1 Lorsqu’un organisme à caractère collectif est transformé en un autre organisme à caractère collectif dans le cadre d’une opération fiscalement neutre visée par l’article 170, alinéa 2, le report de pertes au sens de l’article 114 est continué dans les mêmes conditions dans le chef de l’organisme transformé. 2 L’alinéa 1er est d’application correspondante dans les cas visés par l’article 172, alinéa 5. 3 Les alinéas 1 et 2 s’appliquent par dérogation à la disposition de l’article 114, alinéa 2, numéro 3. 4 Dans les cas visés aux alinéas 1 et 2, le report des bonifications d’impôt de l’organisme à transformer est continué dans le chef de l’organisme transformé.
 
-TARIF 6 Abrogé
+TARIF
