@@ -22,7 +22,9 @@ c) ceux affectés exclusivement au sein d’une entreprise au transport des sala
 
 d) ceux spécialement aménagés de façon à servir exclusivement à un service de dépannage;
 
-e) les machines automotrices. 5 La valeur attribuée aux biens visés au paragraphe 2 lors des clôtures des cinq exercices précédents est à réduire le cas échéant en raison de la cession en bloc d’une partie autonome ou d’une fraction de l’entreprise survenue après ces clôtures, la réduction est de la fraction correspondant au rapport entre la valeur attribuée immédiatement avant la cession aux biens visés au paragraphe 2 qui ont été cédés et la valeur attribuée à la même date à l’ensemble des biens de la même catégorie. 6 En ce qui concerne les entreprises qui ont été acquises par une transmission à titre gratuit ou par une transmission y assimilée quant à la réalisation des réserves non découvertes de l’entreprise, l’acquéreur est considéré comme ayant été propriétaire de l’entreprise pendant les cinq exercices précédents.
+e) les machines automotrices;
+
+f) les voitures automobiles à personnes, autres qu’un tricycle ou quadricycle, à zéro émissions de roulement qui fonctionnent exclusivement à l’électricité ou exclusivement à pile combustible à hydrogène, dont l’habitacle est aménagé exclusivement pour le transport de personnes et qui ne comprend pas plus de neuf places assises, y compris la place du conducteur, qui sont classées comme véhicule M1 et dont la date de la première immatriculation se situe après le 31 décembre 2017. 5 La valeur attribuée aux biens visés au paragraphe 2 lors des clôtures des cinq exercices précédents est à réduire le cas échéant en raison de la cession en bloc d’une partie autonome ou d’une fraction de l’entreprise survenue après ces clôtures, la réduction est de la fraction correspondant au rapport entre la valeur attribuée immédiatement avant la cession aux biens visés au paragraphe 2 qui ont été cédés et la valeur attribuée à la même date à l’ensemble des biens de la même catégorie. 6 En ce qui concerne les entreprises qui ont été acquises par une transmission à titre gratuit ou par une transmission y assimilée quant à la réalisation des réserves non découvertes de l’entreprise, l’acquéreur est considéré comme ayant été propriétaire de l’entreprise pendant les cinq exercices précédents.
 
 Toutefois, l’investissement complémentaire effectué par le cédant ne peut pas être pris en considération dans le chef de l’acquéreur. Les dispositions qui précèdent sont applicables en cas d’acquisition de parties autonomes ou de fractions d’entreprises par une transmission pareille. 7 Indépendamment de la bonification prévue au paragraphe 2, il est accordé une bonification d’impôt sur le revenu en raison des investissements ci-après effectués au cours de l’exercice d’exploitation:
 
@@ -38,9 +40,11 @@ c) prévoir un système forfaitaire sommaire pour déterminer la partie des inst
 
 3. les investissements en bâtiment visés à l’article 1er de l’arrêté grand-ducal du 30 juillet 1960 portant définition des investissements à caractère social bénéficiant de l’aide fiscale aux investissements nouveaux;
 
-4. les investissements en immobilisations agréées pour être admises à l’amortissement spécial visé à l’article 32bis.
+4. les investissements en immobilisations agréées pour être admises à l’amortissement spécial visé à l’article 32bis;
 
-Sont cependant exclus:
+5. les acquisitions de logiciels pour autant qu’ils n’ont pas été acquis d’une entreprise liée au sens de l’article 56.
+
+(2) Sont cependant exclus:
 
 1. les biens amortissables au cours d’une période inférieure à 3 années;
 
@@ -58,9 +62,15 @@ c) ceux affectés exclusivement au sein d’une entreprise au transport des sala
 
 d) ceux spécialement aménagés de façon à servir exclusivement à un service de dépannage;
 
-e) les machines automotrices.
+e) les machines automotrices;
 
-(3) La bonification est calculée sur le prix d’acquisition ou de revient des investissements effectués au cours d’un exercice. Elle est de huit pour cent pour la première tranche d’investissement ne dépassant pas 150.000 euros et de deux pour cent pour la tranche d’investissement dépassant 150.000 euros. En cas d’investissement en immobilisations visées au numéro 4 du premier alinéa, les bonifications de huit pour cent et de deux pour cent sont portées respectivement à neuf pour cent et quatre pour cent. 7a (1) Par dérogation aux dispositions du paragraphe 4, numéros 2 et 3 et à celles du paragraphe 7, alinéa 2, numéros 2 et 3, les biens y visés ne sont pas à éliminer de la base de calcul des bonifications d’impôt respectives, lorsqu’ils sont investis dans le cadre d’un premier établissement. Sont visés les biens investis durant les 3 premières années à partir du premier établissement.
+f) les voitures automobiles à personnes, autres qu’un tricycle ou quadricycle, à zéro émissions de roulement qui fonctionnent exclusivement à l’électricité ou exclusivement à pile combustible à hydrogène, dont l’habitacle est aménagé exclusivement pour le transport de personnes et qui ne comprend pas plus de neuf places assises, y compris la place du conducteur, qui sont classées comme véhicule M1, dont la date de la première immatriculation se situe après le 31 décembre 2017 et jusqu’à concurrence de la première tranche de 50 000 euros du prix d’acquisition par véhicule.
+
+(3) La bonification est calculée sur le prix d’acquisition ou de revient des investissements effectués au cours d’un exercice. Elle est de huit pour cent pour la première tranche d’investissement ne dépassant pas 150.000 euros et de deux pour cent pour la tranche d’investissement dépassant 150.000 euros. En cas d’investissement en immobilisations visées au numéro 4 du premier alinéa, les bonifications de huit pour cent et de deux pour cent sont portées respectivement à neuf pour cent et quatre pour cent.
+
+(4) La bonification d’impôt pour l’acquisition de logiciels est de huit pour cent pour la première tranche d’investissement ne dépassant pas 150 000 euros et de deux pour cent pour la tranche d’investissement dépassant 150 000 euros. Elle ne peut pas dépasser dix pour cent de l’impôt dû pour l’année d’imposition au cours de laquelle est clôturé l’exercice pendant lequel les acquisitions de logiciels sont réalisées. Dans les cas où plusieurs exercices d’exploitation sont clôturés au cours d’une année d’imposition, la limite maximale de dix pour cent s’applique au montant global de la bonification d’impôt pour l’acquisition de logiciels déterminé au titre desdits exercices.
+
+(5) Lorsqu’un contribuable sollicite l’application de la bonification d’impôt pour l’acquisition d’un logiciel, les revenus générés par ledit logiciel sont exclus du champ d’application d’un régime fiscal de propriété intellectuelle. 7a (1) Par dérogation aux dispositions du paragraphe 4, numéros 2 et 3 et à celles du paragraphe 7, alinéa 2, numéros 2 et 3, les biens y visés ne sont pas à éliminer de la base de calcul des bonifications d’impôt respectives, lorsqu’ils sont investis dans le cadre d’un premier établissement. Sont visés les biens investis durant les 3 premières années à partir du premier établissement.
 
 (2) Si durant la période de 3 ans visée à l’alinéa 1er, le prix d’acquisition de l’ensemble des biens visés par le présent paragraphe dépasse le montant de 250.000 euros, les bases de calcul des bonifications respectives sont à diminuer du montant dépassant le seuil de 250.000 euros.
 

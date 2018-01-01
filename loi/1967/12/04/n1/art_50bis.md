@@ -20,4 +20,4 @@ Une société est à considérer comme société associée au sens du présent a
 
 Les entreprises présentant les caractéristiques d’une micro, petite ou moyenne entreprise peuvent cependant établir la valeur estimée de réalisation d’un droit décrit à l’alinéa 3 à 110% de la somme algébrique des dépenses qui ont diminué la base d’imposition du cédant pour l’exercice de la cession et pour des exercices antérieurs. Sont considérées au sens du présent alinéa comme micro, petites ou moyennes entreprises, les entreprises répondant aux critères établis par règlement grand-ducal.
 
-18. Établissement stable situé à l’étranger
+(1)

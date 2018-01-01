@@ -16,7 +16,13 @@ b) les pensions de retraite, survie, invalidité servies directement au personne
 
 6. sous les conditions et restrictions prévues à l’article 13 de la présente loi, les impôts personnels étrangers;
 
-7. les dépenses visées sub B, C I 1 et 2b à l’article 34 de la loi du 19 décembre 2002 concernant le registre de commerce et des sociétés, ainsi que la comptabilité et les comptes annuels des entreprises, lorsque l’entreprise n’a pas fait usage de la faculté de les inscrire à l’actif du bilan;
+7. les dépenses suivantes lorsque l’entreprise n’a pas fait usage de la faculté de les inscrire à l’actif du bilan :
+
+a) les frais d’établissement,
+
+b) les frais de recherche et de développement, et
+
+c) les concessions, brevets, licences, marques, ainsi que droits et valeurs similaires s’ils ont été créés par l’entreprise elle-même
 
 8. aux conditions et dans les limites à fixer par règlement grand-ducal, les dotations allouées à un fonds spécial pour paiement des indemnités dues en vertu de la législation du travail en cas de cessation de l’entreprise ou de l’exploitation par suite de vieillesse, de maladie, d’invalidité ou de décès de l’exploitant;
 
