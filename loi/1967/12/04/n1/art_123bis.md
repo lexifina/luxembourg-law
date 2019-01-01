@@ -1,6 +1,8 @@
 # Art. 123bis.
 
-1 Sous réserve des dispositions de l’alinéa 2, le contribuable obtient sur demande une bonification d’impôt pour enfant suivant les modalités de calcul spécifiées à l’alinéa 3 en raison des enfants pour lesquels son droit à une modération d’impôt prévu à l’article 122 a expiré à la fin d’une des deux années précédant l’année d’imposition. 2 a) Le même enfant ne peut être à l’origine que de deux bonifications d’impôt successives.
+1 Sous réserve des dispositions de l’alinéa 2, le contribuable obtient sur demande une bonification d’impôt pour enfant suivant les modalités de calcul spécifiées à l’alinéa 3 en raison des enfants pour lesquels son droit à une modération d’impôt prévu à l’article 122 a expiré à la fin d’une des deux années précédant l’année d’imposition.
+
+L.17.11.97,1er,6° L.21.12.98,4 L.24.12.99,6 L.21.12.01,1er,26° L.21.12.07,1er,17° L.19.12.08,1er,14° 2 a) Le même enfant ne peut être à l’origine que de deux bonifications d’impôt successives.
 
 b) Le contribuable ne peut pas du chef d’un même enfant cumuler la bonification avec l’octroi de la modération d’impôt au sens de l’article 122.
 

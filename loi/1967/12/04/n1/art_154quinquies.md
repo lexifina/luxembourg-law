@@ -6,13 +6,13 @@ Le crédit d’impôt pour pensionnés est fixé comme suit : pour une pension o
 
 - de 300 à 935 euros, le CIP s’élève à 300 euros par an,
 
-- de 936 euros à 11.265 euros, le CIP s’élève à [300 + (pension/rente brute – 936) * 0,029] euros par un,
+- de 936 euros à 11.265 euros, le CIP s’élève à [300 + L.23.12.16,1er,30° (pension/rente brute – 936) * 0,029] euros par un,
 
 - de 11.266 euros à 40.000 euros, le CIP s’élève à 600 euros par an,
 
 - de 40.001 euros à 79.999 euros, le CIP s’élève à [600- (pension/rente brute – 40.000)*0,015] euros par an.
 
-L.23.12.16,1er,30° Le montant mensuel est obtenu en divisant le montant annuel par 12, le montant journalier est obtenu en divisant le montant annuel par 300. Les montants annuel, mensuel ou journalier sont arrondis au cent (0,01 euro) supérieur. Le crédit d’impôt pour pensionnés est limité à la période où le contribuable bénéficie d’un revenu résultant de pensions ou de rentes au sens et dans les conditions de l’alinéa 1. Il est versé par la caisse de pension ou tout autre débiteur de la pension au cours de l’année d’imposition à laquelle il se rapporte, suivant les modalités à déterminer par le règlement grand-ducal visé à l’alinéa 4.
+Le montant mensuel est obtenu en divisant le montant annuel par 12, le montant journalier est obtenu en divisant le montant annuel par 300. Les montants annuel, mensuel ou journalier sont arrondis au cent (0,01 euro) supérieur. Le crédit d’impôt pour pensionnés est limité à la période où le contribuable bénéficie d’un revenu résultant de pensions ou de rentes au sens et dans les conditions de l’alinéa 1. Il est versé par la caisse de pension ou tout autre débiteur de la pension au cours de l’année d’imposition à laquelle il se rapporte, suivant les modalités à déterminer par le règlement grand-ducal visé à l’alinéa 4.
 
 Pour des revenus n’atteignant pas au moins un montant de 300 euros par an, 25 euros par mois ou 1 euro par jour, le crédit d’impôt pour pensionnés n’est pas accordé. A partir d’une pension ou rente brute de 80.000 euros par un, 6.667 euros par mois ou 267 euros par jour, le crédit d’impôt pour pensionnés n’est pas accordé. Le crédit d’impôt pour pensionnés est imputable et restituable au pensionné dans le cadre de la retenue d’impôt sur traitements et salaires dûment opérée par la caisse de pension ou tout autre débiteur de la pension sur la base d’une fiche de retenue d’impôt.
 
