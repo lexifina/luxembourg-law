@@ -18,7 +18,7 @@ Dans le contexte de l’analyse qu’une entreprise effectue dans le but de cont
 
 Le fait qu’une transaction donnée ne soit pas observée entre parties indépendantes ne signifie pas forcément que cette transaction n’est pas conforme au principe de pleine concurrence.
 
-L.23.12.16,3,2° La technique à mettre en œuvre dans le cadre de la détermination du prix de pleine concurrence afin d’assurer le principe de pleine concurrence repose sur l’analyse de comparabilité. Il s’agit d’opérer une comparaison entre les conditions imposées à une transaction contrôlée et celles imposées à une transaction comparable sur le marché libre. Pour qu’une telle comparaison soit significative, il faut que les caractéristiques économiques des transactions prises en compte soient suffisamment comparables.
+La technique à mettre en œuvre dans le cadre de la détermination du prix de pleine concurrence afin d’assurer le principe de pleine concurrence repose sur l’analyse de comparabilité. Il s’agit d’opérer une comparaison entre les conditions imposées à une transaction contrôlée et celles imposées à une transaction comparable sur le marché libre. Pour qu’une telle comparaison soit significative, il faut que les caractéristiques économiques des transactions prises L.23.12.16,3,2° en compte soient suffisamment comparables.
 
 Des transactions sont suffisamment comparables lorsqu’il n’existe pas de différences matérielles entre les transactions comparées qui pourraient avoir une influence significative d’un point de vue méthodologique sur la détermination du prix ou bien lorsque des ajustements raisonnablement fiables peuvent être opérés pour éliminer l’incidence sur la détermination du prix.
 
