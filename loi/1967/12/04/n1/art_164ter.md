@@ -2,7 +2,7 @@
 
 Au sens de la présente loi, on entend par société étrangère contrôlée un organisme à caractère collectif ou un établissement stable, dont les revenus ne sont pas imposables ou sont exonérés au Luxembourg lorsque les conditions suivantes sont simultanément remplies :
 
-1. dans le cas d’un organisme à caractère collectif, le contribuable, à lui seul ou L.21.12.18, 2,1° avec ses entreprises associées,
+1. dans le cas d’un organisme à caractère collectif, le contribuable, à lui seul ou avec ses entreprises associées,
 
 a) soit détient une participation directe ou indirecte de plus de 50 pour cent des droits de vote dans cet organisme à caractère collectif,
 
@@ -14,7 +14,7 @@ d) soit est en droit de recevoir plus de 50 pour cent des bénéfices de cet org
 
 On entend par impôt réel au sens du numéro 2, l’impôt correspondant à l’impôt sur le revenu des collectivités.
 
-Par contribuable, il y a lieu d’entendre aux fins du présent article un organisme visé par l’article 159 ou un établissement stable indigène d’un organisme visé par l’article 160, alinéa 1er.
+Par contribuable, il y a lieu d’entendre aux fins du présent article un organisme visé par l’article 159 ou un établissement stable indigène d’un organisme visé par L.21.12.18, 2,1° L.20.12.19,2,1° l’article 160, alinéa 1er.
 
 N’est pas visée par le présent article, une société étrangère contrôlée qui
 
@@ -22,7 +22,7 @@ a) réalise un bénéfice suivant le bilan commercial qui n’est pas supérieur
 
 b) réalise un bénéfice suivant le bilan commercial qui ne dépasse pas 10 pour cent des coûts de fonctionnement pendant l’exercice d’exploitation. Les coûts de fonctionnement ne peuvent pas inclure le coût des biens vendus en dehors de l’État, dans lequel l'organisme à caractère collectif au sens de l’alinéa 1er a sa résidence, ou dans lequel l'établissement stable au sens de l’alinéa 1er est situé, à des fins fiscales, ni les paiements aux entreprises associées.
 
-Par entreprise associée au sens de la présente loi, il y a lieu d’entendre :
+Par entreprise associée au sens du présent article, il y a lieu d’entendre :
 
 a) un organisme au sens des articles 159, 160 ou 175, dans lequel le contribuable détient, directement ou indirectement, une participation de 25 pour cent ou plus des droits de vote ou du capital, ou dont il est en droit de recevoir 25 pour cent ou plus des bénéfices ;
 

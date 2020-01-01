@@ -1,6 +1,6 @@
 # Art. 134bis.
 
-1 Lorsqu’un contribuable résident pleinement imposable a des revenus provenant d’un État avec lequel le Grand-Duché n’a pas conclu de convention tendant à éviter la double imposition et qui sont soumis dans cet autre État à un impôt correspondant à l’impôt luxembourgeois sur le revenu, la fraction d’impôt correspondant à ces revenus est réduite à concurrence de l’impôt établi et payé à l’étranger. Si l’impôt étranger est établi ou modifié après l’imposition, celle-ci est révisée s’il y a lieu, à moins qu’il n’y ait prescription. Les dispositions qui précèdent sont applicables séparément par État de provenance des revenus.
+1 Sous réserve des dispositions de l’article 168ter, alinéa 5, numéro 2, lorsqu’un contribuable résident pleinement imposable a des revenus provenant d’un État avec lequel le Grand-Duché n’a pas conclu de convention tendant à éviter la double imposition et qui sont soumis dans cet autre État à un impôt correspondant à l’impôt luxembourgeois sur le revenu, la fraction d’impôt correspondant à ces revenus est réduite à concurrence de l’impôt établi et payé à l’étranger. Si l’impôt étranger est établi ou modifié après l’imposition, celle-ci est révisée s’il y a lieu, à moins qu’il n’y ait prescription. Les dispositions qui précèdent sont applicables séparément par État de provenance des revenus.
 
 Un règlement grand-ducal pourra
 

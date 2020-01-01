@@ -14,13 +14,15 @@ b) un logiciel protégé par un droit d’auteur en vertu de dispositions nation
 
 2. « coût d’acquisition », les dépenses suivantes en rapport direct avec la constitution, le développement, ou l’amélioration d’un actif éligible, pour autant que les dépenses en rapport avec la propriété intellectuelle visée aux points ciaprès sont reflétées dans la valeur de l’actif éligible :
 
+L.17.04.2018,1er
+
 a) les dépenses occasionnées pour l’acquisition d’un actif de propriété intellectuelle ;
 
 b) les dépenses occasionnées par l’acquisition d’un droit permettant de faire la recherche ; et
 
 c) les dépenses faites à titre de rémunération pour l’usage ou la concession de l’usage d’un actif de propriété intellectuelle ;
 
-3. « dépenses éligibles », la somme des dépenses nécessaires aux activités de recherche et développement, en rapport direct avec la constitution, le L.17.04.2018,1er développement, ou l’amélioration d’un actif éligible, en ce compris les dépenses encourues par un établissement stable, mais attribuées au contribuable en vertu d’une convention tendant à éviter les doubles impositions pour autant que cet établissement stable est situé dans un État partie à l’Accord sur l’Espace économique européen (EEE) autre que le Luxembourg, qu’il est opérationnel au moment de la réalisation du revenu éligible et qu’il ne bénéficie pas d’un régime fiscal de propriété intellectuelle similaire dans l’État dans lequel il est situé, et qui sont faites par le contribuable pour des activités de recherche et de développement effectuées par le contribuable lui-même, ou sont payées par le contribuable :
+3. « dépenses éligibles », la somme des dépenses nécessaires aux activités de recherche et développement, en rapport direct avec la constitution, le développement, ou l’amélioration d’un actif éligible, en ce compris les dépenses encourues par un établissement stable, mais attribuées au contribuable en vertu d’une convention tendant à éviter les doubles impositions pour autant que cet établissement stable est situé dans un État partie à l’Accord sur l’Espace économique européen (EEE) autre que le Luxembourg, qu’il est opérationnel au moment de la réalisation du revenu éligible et qu’il ne bénéficie pas d’un régime fiscal de propriété intellectuelle similaire dans l’État dans lequel il est situé, et qui sont faites par le contribuable pour des activités de recherche et de développement effectuées par le contribuable lui-même, ou sont payées par le contribuable :
 
 a) à une entité qui n’est pas une entreprise liée ; ou
 
@@ -34,6 +36,8 @@ Par exception au point iv) qui précède, les dépenses engagées dans le cadre 
 
 Les dépenses éligibles sont à prendre en compte au moment où elles sont encourues, quel que soit leur traitement comptable ou fiscal ;
 
+(2)
+
 4. « dépenses totales », la somme :
 
 a) des dépenses éligibles ;
@@ -43,8 +47,6 @@ b) des coûts d’acquisition ; ainsi que
 c) des dépenses nécessaires aux activités de recherche et développement en rapport direct avec la constitution, le développement ou l’amélioration d’un actif éligible qui sont faites à une entreprise liée.
 
 Les dépenses totales sont à prendre en compte au moment où elles sont encourues, quel que soit leur traitement comptable ou fiscal ;
-
-(2)
 
 5. « entreprises liées », toutes les entreprises visées à l’article 56 ;
 
@@ -72,31 +74,27 @@ Lorsque les dépenses constituant le prix de revient de l’actif éligible sont
 
 Lorsque les dépenses constituant le prix de revient de l’actif éligible ont été activées, le revenu net éligible est à majorer de l’annuité d’amortissement relative à l’actif éligible déduite au cours du même exercice, ainsi que de la somme des revenus nets éligibles négatifs dégagés par l’actif éligible au cours des exercices antérieurs pour autant que lesdits revenus nets éligibles négatifs n’ont pas encore pu être compensés avec un revenu net éligible positif dégagé par le même actif. Pour l’application de la phrase précédente, le prix de revient de l’actif éligible est à considérer comme revenu net éligible négatif en rapport avec l’actif éligible et la détermination du revenu net éligible des exercices antérieurs est à faire en majorant ledit revenu de l’annuité d’amortissement relative à l’actif éligible déduite au cours desdits exercices. Le revenu net éligible ajusté peut bénéficier de l’exonération partielle lorsque son montant est positif sous réserve de l’application des alinéas 3 et 4. Lorsque le revenu net éligible ajusté est négatif, aucune exonération ne peut être accordée pour l’exercice d’exploitation concerné.
 
-Lorsque l’actif éligible a été réduit à sa valeur d’exploitation inférieure, le montant déduit au titre d’un exercice est à traiter comme une annuité d’amortissement aux fins de la détermination du revenu net éligible ajusté.
+(3) Lorsque l’actif éligible a été réduit à sa valeur d’exploitation inférieure, le montant déduit au titre d’un exercice est à traiter comme une annuité d’amortissement aux fins de la détermination du revenu net éligible ajusté.
 
-Lorsque dans le cadre du transfert du siège statutaire ou de l’administration centrale d’un organisme à caractère collectif ou du transfert d’un établissement stable étranger le droit d’imposition d’un actif éligible, ainsi que des revenus s’y rapportant est attribué au Luxembourg, la détermination de la somme des revenus nets éligibles négatifs dégagés par ledit actif éligible au cours des exercices antérieurs qui n’ont pas encore pu être compensés avec un revenu
-
-(3)
-
-(4) net éligible positif est à faire comme si aucun transfert n’avait eu lieu. Toutefois, lorsque l’actif éligible est évalué à la valeur d’exploitation au moment où le droit d’imposition est attribué au Luxembourg, la différence positive entre la valeur d’exploitation et la valeur restante du prix de revient au moment du transfert est également à considérer comme revenu net négatif pour la détermination de la somme des revenus nets négatifs dégagés par l’actif éligible.
+Lorsque dans le cadre du transfert du siège statutaire ou de l’administration centrale d’un organisme à caractère collectif ou du transfert d’un établissement stable étranger le droit d’imposition d’un actif éligible, ainsi que des revenus s’y rapportant est attribué au Luxembourg, la détermination de la somme des revenus nets éligibles négatifs dégagés par ledit actif éligible au cours des exercices antérieurs qui n’ont pas encore pu être compensés avec un revenu net éligible positif est à faire comme si aucun transfert n’avait eu lieu. Toutefois, lorsque l’actif éligible est évalué à la valeur d’exploitation au moment où le droit d’imposition est attribué au Luxembourg, la différence positive entre la valeur d’exploitation et la valeur restante du prix de revient au moment du transfert est également à considérer comme revenu net négatif pour la détermination de la somme des revenus nets négatifs dégagés par l’actif éligible.
 
 Lorsqu’un actif éligible a été un actif qualifiant au sens de l’article 50bis, les revenus nets négatifs déterminés conformément aux dispositions dudit article constituent les revenus nets éligibles négatifs dégagés par ledit actif qui sont à prendre en considération pour la détermination de la somme des revenus nets éligibles négatifs dégagés par ledit actif au cours de cette période. La détermination des revenus nets éligibles négatifs dégagés par l’actif éligible après cette période est à faire de la même manière que pour tout autre actif éligible dont les dépenses constituant le prix de revient ont été activées.
 
 Toutefois, la valeur restante du prix de revient de l’actif éligible à la date d’ouverture du premier exercice d’exploitation compris dans cette période est également considérée comme revenu net éligible négatif en rapport avec l’actif éligible.
 
-Toutefois, lorsque le contribuable dispose de plus d’un actif éligible dont chacun dégage un revenu éligible, les revenus nets éligibles ajustés par application de l’alinéa 2 de manière isolée pour chacun d’eux sont à compenser pour autant qu’un des actifs éligibles dégage un revenu net éligible ajusté négatif, alors qu’un autre dégage un revenu net éligible positif. Le montant compensé par actif éligible ne peut pas dépasser le revenu net éligible ajusté positif réalisé par ledit actif au titre d’un exercice donné. Le montant compensé augmente la somme des revenus nets négatifs de l’actif éligible ayant dégagé le revenu net éligible ajusté négatif. L’ordre de compensation est déterminé par l’ordre dans lequel les actifs éligibles ont été constitués, développés ou améliorés. Le revenu net éligible ajusté et compensé peut bénéficier de l’exonération partielle conformément à la première phrase de l’alinéa 2 lorsque son montant est positif.
+Toutefois, lorsque le contribuable dispose de plus d’un actif éligible dont chacun dégage un revenu éligible, les revenus nets éligibles ajustés par application de l’alinéa 2 de manière isolée pour chacun d’eux sont à compenser pour autant qu’un des actifs éligibles dégage un revenu net éligible ajusté négatif, alors qu’un autre dégage un revenu net éligible positif. Le montant compensé par actif éligible ne peut pas dépasser le revenu net éligible ajusté positif réalisé par ledit actif au titre d’un exercice donné. Le montant compensé augmente la somme des revenus nets négatifs de l’actif éligible ayant dégagé le revenu net éligible ajusté négatif. L’ordre de compensation est déterminé par l’ordre dans lequel les
 
-Lorsque le revenu net éligible ajusté et compensé est négatif aucune exonération ne peut être accordée pour l’exercice d’exploitation concerné.
-
-Lorsque qu’un actif éligible ne génère plus de revenu éligible et que le revenu net éligible ajusté négatif déterminé conformément à l’alinéa 2 au titre du dernier exercice d’exploitation au cours duquel l’actif éligible a dégagé un revenu
+(4)
 
 (5)
 
 (6)
 
-(7)
+(7) actifs éligibles ont été constitués, développés ou améliorés. Le revenu net éligible ajusté et compensé peut bénéficier de l’exonération partielle conformément à la première phrase de l’alinéa 2 lorsque son montant est positif.
 
-(8) éligible n’a pas encore pu être compensé avec un revenu net éligible ajusté positif, tout revenu net éligible ajusté positif est à compenser du chef dudit revenu net éligible ajusté négatif conformément aux dispositions de l’alinéa 3.
+Lorsque le revenu net éligible ajusté et compensé est négatif aucune exonération ne peut être accordée pour l’exercice d’exploitation concerné.
+
+Lorsque qu’un actif éligible ne génère plus de revenu éligible et que le revenu net éligible ajusté négatif déterminé conformément à l’alinéa 2 au titre du dernier exercice d’exploitation au cours duquel l’actif éligible a dégagé un revenu éligible n’a pas encore pu être compensé avec un revenu net éligible ajusté positif, tout revenu net éligible ajusté positif est à compenser du chef dudit revenu net éligible ajusté négatif conformément aux dispositions de l’alinéa 3.
 
 Lorsqu’un actif éligible a été transféré dans le cadre d’un transfert fiscalement neutre d’une entreprise ou d’une partie autonome d’entreprise rentrant dans les prévisions des articles 59, alinéa 3, 59 bis, alinéas 1er et 5, 170, alinéas 2 et 3, 170 bis, alinéas 1er et 2, 170 ter, alinéas 1er et 2, et 172, alinéas 4 et 5, la détermination du revenu net éligible ajusté et compensé pouvant bénéficier de l’exonération partielle conformément à la première phrase de l’alinéa 2 est à faire comme si aucun transfert n’avait eu lieu.
 
@@ -106,25 +104,29 @@ Le revenu net éligible ajusté et compensé déterminé conformément aux alin�
 
 - le dénominateur est égal à la somme des dépenses totales encourues par le contribuable au cours de l’exercice courant et des exercices précédents relatives soit à l’actif éligible, soit au produit ou service ou famille de produits ou services émanant d’actifs éligibles.
 
-Le revenu net éligible ajusté et compensé déterminé conformément aux alinéas 2 à 5 tel qu’il résulte après application du rapport visé à l’alinéa 6 est exonéré à hauteur de 80%.
+Le revenu net éligible ajusté et compensé déterminé conformément aux alinéas
+
+(8)
+
+(9) 2 à 5 tel qu’il résulte après application du rapport visé à l’alinéa 6 est exonéré à hauteur de 80%.
 
 Dans le cas d’actifs éligibles soumis à des procédures d’enregistrement, l’exonération partielle prévue à l’alinéa 7 est accordée à partir de la date de dépôt de la demande d’enregistrement. En cas de retrait ou de refus de la demande d’enregistrement, l’exonération accordée au cours des exercices précédents est à annuler et le montant exonéré est à réintégrer au résultat de l’exercice durant lequel la demande est retirée ou le refus est notifié au contribuable.
 
-(9)
-
-(10) L’exonération partielle prévue par l’alinéa 7 est soumise aux conditions additionnelles suivantes :
+L’exonération partielle prévue par l’alinéa 7 est soumise aux conditions additionnelles suivantes :
 
 1. Le contribuable doit assurer le suivi des dépenses éligibles, des dépenses totales et du revenu éligible en rapport avec chaque actif éligible, afin de pouvoir établir le lien entre ce revenu et ces dépenses.
 
-2. Lorsque le contribuable dispose d’une pluralité d’actifs éligibles et s’il démontre que son activité liée à la recherche et au développement est tellement complexe qu’un suivi par actif éligible n’est pas réalisable, il peut procéder à un suivi par produit ou service ou famille de produits ou services émanant d’actifs éligibles. Il doit établir sur la base d’informations objectives et vérifiables que le repérage et le suivi par produit ou service ou famille de produits ou services émanant d’actifs éligibles est approprié et qu’il est compatible avec l’organisation des activités de recherche et développement. En l’occurrence, les dépenses éligibles englobent toutes les dépenses éligibles au titre du développement de tous les actifs éligibles ayant contribué au produit ou au service ou à la famille de produits ou services émanant d’actifs éligibles et les dépenses totales englobent toutes les dépenses totales au titre du développement de tous les actifs éligibles ayant contribué au produit ou au service ou à la famille de produits ou services émanant d’actifs éligibles. Le repérage et le suivi de toutes les dépenses éligibles et des dépenses totales au titre du produit ou du service ou de la famille de produits ou de services émanant d’actifs éligibles, ainsi que des revenus éligibles s’y rapportant directement sont à faire de manière cohérente et continue. L’exonération établie sur la base de la présente méthode prend fin dans un délai raisonnable déterminé sur la base de la durée de vie moyenne de tous les actifs éligibles ayant contribué au produit ou au service ou à la famille de produits ou services émanant d’actifs éligibles.
+2. Lorsque le contribuable dispose d’une pluralité d’actifs éligibles et s’il démontre que son activité liée à la recherche et au développement est tellement complexe qu’un suivi par actif éligible n’est pas réalisable, il peut procéder à un suivi par produit ou service ou famille de produits ou services émanant d’actifs éligibles. Il doit établir sur la base d’informations objectives et vérifiables que le repérage et le suivi par produit ou service ou famille de produits ou services émanant d’actifs éligibles est approprié et qu’il est compatible avec l’organisation des activités de recherche et développement. En l’occurrence, les dépenses éligibles englobent toutes les dépenses éligibles au titre du développement de tous les actifs éligibles ayant contribué au produit ou au service ou à la famille de produits ou services émanant d’actifs éligibles et les dépenses totales englobent toutes les dépenses totales au titre du développement de tous les actifs éligibles ayant contribué au produit ou au service ou à la famille de produits ou services émanant d’actifs éligibles. Le repérage et le suivi de toutes les dépenses éligibles et des dépenses totales au titre du produit ou du service ou de la famille de produits ou de services émanant d’actifs éligibles, ainsi que des revenus éligibles s’y rapportant directement sont à faire de manière cohérente et continue. L’exonération établie sur la base de la présente méthode prend fin dans un délai raisonnable déterminé sur la base de la durée de vie moyenne de tous les actifs éligibles ayant contribué au
+
+(10)
+
+(11) produit ou au service ou à la famille de produits ou services émanant d’actifs éligibles.
 
 3. Les dépenses totales et les revenus éligibles doivent être déterminés conformément au principe de pleine concurrence.
 
 4. Le contribuable doit tenir à la disposition de l’administration des contributions directes des documents probants qui établissent la conformité aux prescriptions du présent alinéa.
 
-Tout contribuable qui détient un établissement stable exerçant une activité de
-
-(11) recherche et de développement dans un État partie à l’Accord sur l’EEE autre que le Luxembourg est tenu de déclarer l’existence et l’État de situation dudit établissement dans le cadre de sa déclaration annuelle pour l’impôt sur le revenu.
+Tout contribuable qui détient un établissement stable exerçant une activité de recherche et de développement dans un État partie à l’Accord sur l’EEE autre que le Luxembourg est tenu de déclarer l’existence et l’État de situation dudit établissement dans le cadre de sa déclaration annuelle pour l’impôt sur le revenu.
 
 Dans le cas où les dispositions de l’article 50 bis, applicables jusqu’au 30 juin 2021, et celles du présent article seraient applicables de manière concurrente pour les revenus et composantes de revenus perçus à titre de rémunération pour l’usage ou la concession de l’usage de droits de propriété intellectuelle qualifiants au sens de l’article 50 bis, y inclus la plus-value dégagée lors de la cession de droits de propriété intellectuelle qualifiants au sens de l’article 50 bis, il appartient au contribuable de choisir d’appliquer les dispositions de l’article 50 bis ou celles du présent article. Toutefois, le choix est à exercer de manière à ce que pour un exercice d’exploitation donné seule une des dispositions susvisées s’applique à l’exclusion de l’autre pour tous les actifs éligibles aussi bien pour l’application de l’article 50 bis que pour l’article 50 ter. Le choix opéré dans le cadre de la déclaration pour l’impôt sur le revenu est irrévocable à partir de l’année d’imposition où il est exercé.
 
