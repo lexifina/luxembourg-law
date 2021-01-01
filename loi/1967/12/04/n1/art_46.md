@@ -38,6 +38,8 @@ Lorsqu’elles servent à l’amortissement du déficit des obligations résulta
 
 12. les primes d’assurance versées auprès d’un assureur dans le but de couvrir les risques décès, survie ou invalidité résultant d’un régime complémentaire, conformément à l’article 3, paragraphe (2) de la loi du 8 juin 1999 relative aux régimes complémentaires de pension;
 
-13. l’impôt visé à l’article 142, alinéa 1er, à concurrence de l’impôt qui se rapporte à une dépense déductible dans la limite autorisée au titre de la déduction fiscale pour pension complémentaire, conformément à l’article 31 de la loi du 8 juin 1999 relative aux régimes complémentaires de pension, ainsi que l’impôt payé de manière optionnelle par l’employeur sur les provisions constituées en couverture des promesses de pension existant au 31 décembre 1999. Est également déductible l’impôt visé aux articles 41 et 52 de la loi précitée ;
+13. l’impôt visé à l’article 142, alinéa 1er, à concurrence de l’impôt qui se rapporte à une dépense déductible dans la limite autorisée au titre de la déduction fiscale pour pension complémentaire, conformément à l’article 31 de la loi du 8 juin 1999 relative aux régimes complémentaires de pension, ainsi que l’impôt payé de manière optionnelle par l’employeur sur les provisions constituées en couverture des promesses de pension existant au 31 décembre 1999. Est également déductible l’impôt visé aux articles 41 et 52 de la loi précitée;
 
-14. les engagements assumés vis-à-vis des investisseurs et de tout autre créancier par une société de titrisation.
+14. les engagements assumés vis-à-vis des investisseurs et de tout autre créancier par une société de titrisation ;
+
+15. la prime participative payée au salarié au sens du numéro 13a. de l’article 115.

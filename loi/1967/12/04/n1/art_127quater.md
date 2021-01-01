@@ -1,3 +1,3 @@
 # Art. 127quater.
 
-Abrogé L.21.12.07,1er,20°
+Abrogé à partir de l’année d’imposition 2008

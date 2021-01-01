@@ -1,3 +1,3 @@
 # Art. 174bis.
 
-Abrogé DISPOSITIONS ADDITIONNELLES ET DISPOSITIONS TRANSITOIRES
+Supprimé à partir de l’année d’imposition 2002
