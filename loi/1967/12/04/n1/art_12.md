@@ -10,7 +10,7 @@ Sans préjudice des dispositions relatives aux dépenses spéciales, ne sont dé
 
 b) la taxe sur la valeur ajoutée due en raison du prélèvement, au sens de la présente loi, d’un bien de l’actif net investi ou de son utilisation à des fins étrangères à l’entreprise, à l’exploitation ou à l’exercice de la profession libérale;
 
-4. les amendes tant pénales qu’administratives, confiscations, transactions et autres pénalités de toute nature mises à charge du contribuable pour nonobservation de dispositions légales ou réglementaires, même lorsque ces pénalités sont en rapport économique avec une ou plusieurs catégories de revenus nets;
+4. les amendes tant pénales qu’administratives, confiscations, transactions et autres pénalités de toute nature mises à charge du contribuable pour non-observation de dispositions légales ou réglementaires, même lorsque ces pénalités sont en rapport économique avec une ou plusieurs catégories de revenus nets;
 
 5. les avantages de toute nature accordés et les dépenses y afférentes en vue d’obtenir un avantage pécuniaire ou autre de la part:
 
@@ -20,6 +20,6 @@ b) la taxe sur la valeur ajoutée due en raison du prélèvement, au sens de la 
 
 – des fonctionnaires communautaires et des membres de la Commission des Communautés européennes, du Parlement européen, de la Cour de justice et de la Cour des comptes des Communautés européennes, dans le plein respect des dispositions pertinentes des traités instituant les Communautés européennes, du protocole sur les privilèges et immunités des Communautés européennes, des statuts de la Cour de justice, ainsi que des textes pris pour leur application, en ce qui concerne la levée des immunités;
 
-– des fonctionnaires, agents d’une autre organisation internationale publique, des personnes membres d’une assemblée parlementaire d’une organisation internationale publique et des personnes qui exercent des fonctions judiciaires ou de greffe au sein d’une autre juridiction internationale dont la compétence est acceptée par le Grand-Duché de Luxembourg, dans le plein respect des dispositions pertinentes des statuts de ces organisations internationales publiques, assemblées parlementaires d’organisations internationales publiques ou juridictions internationales ainsi que des textes pris pour leur application, en ce qui concerne la levée des immunités;
+– des fonctionnaires, agents d’une autre organisation internationale publique, des personnes membres d’une assemblée parlementaire d’une organisation internationale publique et des personnes qui exercent des fonctions judiciaires ou de greffe au sein d’une autre juridiction internationale dont la compétence est acceptée par le Grand- Duché de Luxembourg, dans le plein respect des dispositions pertinentes des statuts de ces organisations internationales publiques, assemblées parlementaires d’organisations internationales publiques ou juridictions internationales ainsi que des textes pris pour leur application, en ce qui concerne la levée des immunités;
 
 – des personnes qui ont la qualité d’administrateur ou de gérant d’une personne morale, de mandataire ou de préposé d’une personne morale ou physique, dans les hypothèses prévues aux articles 310 et 310-1 du code pénal.

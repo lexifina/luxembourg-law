@@ -20,7 +20,7 @@ Aux fins de détermination du montant non déductible, le fractionnement de l’
 
 7. les dépenses énumérées à l’article 12 de la présente loi;
 
-8. les cotisations, allocations et primes versées à un régime complémentaire de pension mis en place par une entreprise conformément à la loi du 8 juin 1999 relative aux régimes complémentaires de pension, lorsque les prestations auxquelles elles se rapportent bénéficient à l’exploitant, au coexploitant d’une entreprise commerciale collective, à l’associé d’une société civile ou à une personne visée à l’article 91, alinéa 1er, numéro 2.
+8. les cotisations, allocations et primes versées à un régime complémentaire de pension mis en place par une entreprise conformément à la loi du 8 juin 1999 relative aux régimes complémentaires de pension, lorsque les prestations auxquelles elles se rapportent bénéficient à l’exploitant, au co-exploitant d’une entreprise commerciale collective, à l’associé d’une société civile ou à une personne visée à l’article 91, alinéa 1er, numéro 2.
 
 Toutefois, les cotisations, allocations et primes d’assurances versées dans l’intérêt des personnes visées à l’article 95, alinéa 6, restent déductibles
 
@@ -30,14 +30,12 @@ b) sous réserve que le régime complémentaire de pension s’étend à l’ens
 
 c) sous réserve que les rémunérations accordées à ces personnes en raison d’une gestion journalière ne sont pas prises en compte pour le financement d’un régime complémentaire de pension agréé mis en place pour accueillir les contributions des indépendants.
 
-Toutefois, un régime complémentaire de pension ne peut être mis en place pour un ensemble des membres du personnel salarié ou à une catégorie de ceux-ci constitué exclusivement par un exploitant, un co-exploitant d’une entreprise commerciale collective, des associés d’une société civile, ainsi que les personnes visées à l’article 91, alinéa 1er, n°2 ;
+Toutefois, un régime complémentaire de pension ne peut être mis en place pour un ensemble des membres du personnel salarié ou à une catégorie de ceux-ci constitué exclusivement par un exploitant, un co-exploitant d’une entreprise commerciale collective, des associés d’une société civile, ainsi que les personnes visées à l’article 91, alinéa 1er, n°2;
 
 9. les pensions de retraite, d’invalidité et de survie payées après le 1er janvier 2000 en dehors du champ d’application de la loi du 8 juin 1999 relative aux régimes complémentaires de pension.
 
 Néanmoins, la déductibilité est accordée pour la partie du capital ou de la rente qui se rapporte à la période qui précède le 1er janvier 2000;
 
-10. les pensions de retraite, d’invalidité et de survie dans la mesure où la dépense résulte d’une insuffisance de provisions au bilan de l’entreprise.
-
-Cette disposition ne s’applique toutefois que lorsque l’insuffisance de provisions est due à la non-déductibilité d’une partie des dotations qui ont été effectuées par l’entreprise ;
+10. les pensions de retraite, d’invalidité et de survie dans la mesure où la dépense résulte d’une insuffisance de provisions au bilan de l’entreprise. Cette disposition ne s’applique toutefois que lorsque l’insuffisance de provisions est due à la non-déductibilité d’une partie des dotations qui ont été effectuées par l’entreprise;
 
 11. les cotisations, allocations et primes d’assurances versées à un régime complémentaire de pension non énumérées à l’article 46.
