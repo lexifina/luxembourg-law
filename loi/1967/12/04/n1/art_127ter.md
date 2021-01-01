@@ -1,3 +1,3 @@
 # Art. 127ter.
 
-Abrogé
+Abrogé à partir de l’année d’imposition 2009

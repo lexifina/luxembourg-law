@@ -7,5 +7,3 @@ a) la rente complète, la rente partielle et la rente d’attente visées aux ar
 b) les rentes de survie touchées en vertu de l’article 131 du Code de la sécurité sociale.
 
 Les dispositions du présent article s’appliquent aux accidents qui surviennent après le 31 décembre 2010 et aux maladies professionnelles déclarées après le 31 décembre 2010.
-
-L.12.5.10,10,4°

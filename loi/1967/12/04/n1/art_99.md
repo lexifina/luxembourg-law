@@ -1,6 +1,6 @@
 # Art. 99.
 
-L.21.12.1,1er,11° L.23.12.16,1er,7° Les revenus divers comprennent:
+Les revenus divers comprennent:
 
 1. les bénéfices de spéculation visés à l’article 99bis;
 

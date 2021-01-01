@@ -1,3 +1,3 @@
 # Art. 128bis.
 
-Abrogé
+Abrogé à partir de l’année d’imposition 2009
