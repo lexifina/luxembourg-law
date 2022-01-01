@@ -32,7 +32,7 @@ c) les retraits de versements opérés dans les sociétés coopératives en l’
 
 d) les sommes allouées à l’occasion du partage, visé à l’article 101, de l’actif net investi;
 
-e) les allocations qui sont la contrepartie d’une réduction du capital social et des réserves lors d’un rachat d’actions par la société d’épargne-pension à capital variable au sens de la loi créant les fonds de pension sous forme de sociétés d’épargne-pension à capital variable (sepcav) et d’association d’épargne-pension (assep). Pour autant que ces allocations sont mises à disposition dans le cadre d’un contrat de prévoyance-vieillesse, visée à l’article 111bis, elles sont imposables aux termes de l’article 99.
+e) les allocations qui sont la contrepartie d’une réduction du capital social et des réserves lors d’un rachat d’actions par la société d’épargne-pension à capital variable au sens de la loi créant les fonds de pension sous forme de sociétés d’épargne-pension à capital variable (sepcav) et d’association d’épargne-pension (assep). Pour autant que ces allocations sont mises à disposition dans le cadre d’un contrat individuel de prévoyance-vieillesse, visé à l’article 111bis ou à l’article 111ter, elles sont imposables aux termes de l’article 99.
 
 (4) Pour autant qu’un revenu visé au présent article est compris dans le bénéfice commercial, dans le bénéfice agricole et forestier ou dans le bénéfice provenant de l’exercice d’une profession libérale, en vertu des dispositions concernant la détermination dudit bénéfice, il est imposable dans la catégorie afférente de revenus nets.
 
