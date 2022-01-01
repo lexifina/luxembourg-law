@@ -22,6 +22,8 @@ Pour les salaires bruts mensuels ou, le cas échéant, salaires bruts mensuels f
 
 (5) Par dérogation aux dispositions des alinéas précédents relatives à l’employeur et à la fiche de retenue d’impôt, le Centre commun de la sécurité sociale bonifie, par contrat de travail, le crédit d’impôt salaire social minimum aux salariés en cas d’imposition forfaitaire d’après les dispositions de l’article 137, alinéa 5.
 
+(5a) Par dérogation aux dispositions des alinéas précédents relatives à la fiche de retenue d’impôt, l’entrepreneur de travail intérimaire bonifie le crédit d’impôt salaire social minimum au salarié intérimaire imposé forfaitairement selon les dispositions de l’article 137, alinéa 5a.
+
 (6) Par dérogation aux dispositions des alinéas précédents relatives à l’employeur et à la fiche de retenue d’impôt, l’Administration des contributions directes bonifie après l’écoulement de l’année d’imposition, sur demande du salarié et selon les modalités des alinéas précédents, le crédit d’impôt salaire social minimum aux salariés réalisant un revenu d’une occupation salariée au sens des articles 95 ou 95a, dont le droit d’imposition revient au Luxembourg, mais qui n’est pas passible de la retenue à la source au titre de l’impôt sur le revenu sur la base d’une fiche de retenue d’impôt.
 
 (7) L’employeur ayant versé le crédit d’impôt salaire social minimum est en droit de compenser les crédits accordés avec des retenues d’impôt positives, ou, le cas échéant, de demander le remboursement des crédits d’impôt avancés suivant des modalités à déterminer par le règlement grand-ducal visé à l’alinéa 8.

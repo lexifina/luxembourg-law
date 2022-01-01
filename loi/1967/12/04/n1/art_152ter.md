@@ -16,7 +16,7 @@ Le contribuable doit être affilié personnellement pour ce bénéfice en tant q
 
 Le montant mensuel est obtenu en divisant le montant annuel par 12. Les montants annuel ou mensuels sont arrondis au cent (0,01 euro) supérieur. Le crédit pour indépendants est limité à la période où le contribuable exerce une activité professionnelle indépendante au sens et dans les conditions de l’alinéa 1. Pour des bénéfices nets n’atteignant pas au moins un montant de 936 euros, le crédit d’impôt pour indépendants est fixé à 300 euros par an. A partir d’un bénéfice net de 80.000 euros par an, le crédit d’impôt pour indépendants n’est pas accordé.
 
-(3) Le crédit d’impôt pour indépendants est imputable et restituable au contribuable exclusivement dans le cadre de l’imposition par voie d’assiette. En présence d’une mise à la disposition simultanée de salaires pour lesquels le contribuable a droit au CIS , de pensions ou rentes pour lesquelles le contribuable a droit au CIP, le CII est régularisé dans le cadre de cette imposition.
+(3) Le crédit d’impôt pour indépendants est imputable et restituable au contribuable exclusivement dans le cadre de l’imposition par voie d’assiette. En présence d’une mise à la disposition simultanée de salaires pour lesquels le contribuable a droit au CIS, de pensions ou rentes pour lesquelles le contribuable a droit au CIP, le CII est régularisé dans le cadre de cette imposition.
 
 (4) Le crédit d’impôt pour indépendants est déduit de la cote d’impôt dû au titre de l’année d’imposition. A défaut d’impôt suffisant le crédit d’impôt pour indépendants est versé au contribuable par l’Administration des contributions dans le cadre de l’imposition.
 
