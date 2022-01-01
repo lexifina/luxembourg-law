@@ -64,6 +64,8 @@ a) le ratio entre la somme des fonds propres de tous les membres du groupe inté
 
 b) l’ensemble des actifs et des passifs de chaque membre du groupe intégré est estimé selon la même méthode que celle utilisée dans les états financiers consolidés établis conformément aux normes internationales d’information financière ou au système national d’information financière d’un État membre.
 
+Par « groupe consolidé à des fins de comptabilité financière », il y a lieu d’entendre un groupe composé de toutes les entités qui sont pleinement intégrées dans les états financiers consolidés établis conformément aux normes internationales d’information financière ou au système national d’information financière d’un État membre.
+
 Il appartient à la société mère intégrante ou à la société filiale intégrante de joindre à la déclaration de l’impôt sur le revenu le détail des calculs nécessaires pour la détermination des ratios au sens de la lettre a). Les calculs sont à attester dans un rapport à établir par un réviseur d’entreprises agréé;
 
 10. les surcoûts d’emprunt d’un membre du groupe intégré déterminés conformément à l’article 168bis et qui n’ont pas été déductibles avant l’admission du membre au groupe intégré au titre d’un exercice d’exploitation subséquent par application des dispositions de l’article 168bis, alinéa 4, ne peuvent pas être déduits pendant l’appartenance de ce membre au groupe intégré. Ils peuvent de nouveau être déduits auprès de ce contribuable à partir du premier exercice d’exploitation de son retour au régime d’imposition individuelle;

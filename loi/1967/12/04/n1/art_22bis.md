@@ -8,7 +8,7 @@
 
 – société acquérante: la société qui acquiert une participation, moyennant un échange de titres.
 
-(2) Par dérogation à l’article 22, alinéa 5, les opérations d’échange visées aux numéros 2 à 4 cidessous ne conduisent pas à la réalisation des plus-values inhérentes aux biens échangés, à moins que, dans les cas visés aux numéros 3 et 4, l’associé ne renoncent à l’application de la présente disposition:
+(2) Par dérogation à l’article 22, alinéa 5, les opérations d’échange visées aux numéros 2 à 4 cidessous ne conduisent pas à la réalisation des plus-values inhérentes aux biens échangés, à moins que, dans les cas visés aux numéros 3 et 4, l’associé ne renonce à l’application de la présente disposition:
 
 1. supprimé
 
