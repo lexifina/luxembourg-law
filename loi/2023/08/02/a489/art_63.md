@@ -1,6 +1,6 @@
 # Art. 63.
 
-(1) L’agriculteur actif et l’éleveur d’animaux reçoivent annuellement, sur demande, une aide pour un ou plusieurs engagements pluriannuels en faveur de pratiques agricoles et de méthodes de production et d’élevage compatibles avec les exigences de l’agriculture biologique, de la protection et de l’amélioration de l’environnement et des ressources naturelles, du paysage, des sols et de la diversité génétique.
+(1) L’agriculteur actif et l’éleveur d’animaux reçoivent annuellement, sur demande, une aide pour un ou plusieurs engagements en faveur de pratiques agricoles et de méthodes de production et d’élevage compatibles avec les exigences de l’agriculture biologique, de la protection et de l’amélioration de l’environnement et des ressources naturelles, du paysage, des sols et de la diversité génétique. L’aide pour l’engagement à l’utilisation de diffuseurs de phéromones synthétiques dans les vignobles s’applique également à toute personne pouvant justifier d’un numéro d’exploitation et exploitant au moins 10 ares de vignobles.
 
 (2) L’engagement porte sur une période comprise entre un et sept ans.
 
