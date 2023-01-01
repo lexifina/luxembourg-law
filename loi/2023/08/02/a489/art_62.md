@@ -1,6 +1,6 @@
 # Art. 62.
 
-(1) L’agriculteur actif reçoit annuellement, sur demande, une prime pour un engagement pluriannuel pour l’instauration d’une agriculture durable et respectueuse de l’environnement.
+(1) L’agriculteur actif ainsi que toute personne pouvant justifier d’un numéro d’exploitation et exploitant une superficie minimale de 3 hectares de terres agricoles, 50 ares de pépinières, 30 ares de vergers, 25 ares de terres maraîchères ou 10 ares de vignobles reçoivent annuellement, sur demande, une prime pour un engagement pluriannuel pour l’instauration d’une agriculture durable et respectueuse de l’environnement.
 
 (2) L’engagement porte sur une période comprise entre cinq et sept ans et sur toutes les surfaces exploitées.
 
