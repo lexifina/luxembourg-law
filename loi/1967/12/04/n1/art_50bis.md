@@ -1,3 +1,3 @@
 # Art. 50bis.
 
-Abrogation à partir du 1er jullet 2016.
+Abrogation à partir du 1er juillet 2016.

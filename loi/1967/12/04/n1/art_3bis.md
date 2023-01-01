@@ -12,4 +12,4 @@ b) les partenaires qui deviennent contribuables résidents au cours de l’anné
 
 (4) La demande visée à l’alinéa 1er entraîne une imposition par voie d’assiette.
 
-(5) Les partenaires visés à l’alinéa 1 peuvent par ailleurs opter pour une imposition individuelle conformément aux dispositions de l’article 3ter, alinéa 3. Cette demande conjointe non révocable doit être soumise au plus tard le 31 mars de l’année d’imposition suivant l’année d’imposition concernée.
+(5) Les partenaires visés à l’alinéa 1 peuvent par ailleurs opter pour une imposition individuelle conformément aux dispositions de l’article 3ter, alinéa 3. Cette demande conjointe non révocable doit être soumise au plus tard le 31 décembre de l’année d’imposition suivant l’année d’imposition concernée.
