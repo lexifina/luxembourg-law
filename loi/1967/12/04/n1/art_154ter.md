@@ -2,9 +2,17 @@
 
 (1) Les contribuables non mariés, visés à l’article 119, numéro 2, lettre b), obtiennent sur demande un crédit d’impôt, qualifié de crédit d’impôt monoparental. Le crédit d’impôt monoparental n’est pas accordé lorsque les deux parents de l’enfant partagent, avec leur enfant, une habitation commune.
 
-(2) Le crédit d’impôt monoparental s’élève à 1.500 euros lorsque le revenu imposable ajusté du contribuable est inférieur à 35.000 euros et à 750 euros lorsque le revenu imposable ajusté est supérieur à 105.000 euros. Pour les revenus imposables ajustés compris entre 35.000 euros et 105.000 euros, le montant du crédit d’impôt monoparental correspond à la différence entre, d’une part, 1.875 euros et, d’autre part, le produit de la multiplication du revenu imposable ajusté avec le quotient dont le numérateur s’élève à 750 euros et le dénominateur à 70.000 euros. Lorsque l’assujettissement à l’impôt n’a pas existé durant toute l’année le montant maximum du crédit d’impôt est à prendre en considération en proportion des mois entiers d’assujettissement. Le crédit d’impôt monoparental est restituable au contribuable dans la mesure où il dépasse la créance d’impôt.
+(2) Le crédit d’impôt monoparental est fixé comme suit:
 
-(3) Le crédit d’impôt monoparental est à diminuer de 50% du montant des allocations de toute nature dont bénéficie l’enfant, dans la mesure où elles dépassent respectivement le montant annuel de 2.208 euros ou le montant mensuel de 184 euros. Pour l’application de la phrase qui précède, les rentes-orphelins et les prestations familiales n’entrent pas en ligne de compte. En cas de pluralité d’enfants et d’allocations, le montant le plus faible des allocations par enfant sera pris en considération pour déterminer le cas échéant la réduction du crédit d’impôt.
+- pour un revenu imposable ajusté du contribuable inférieur à 60 000 euros, le crédit d’impôt monoparental s’élève à 2 505 euros ;
+
+- pour un revenu imposable ajusté compris entre 60 000 euros et 105 000 euros, le montant du crédit d’impôt monoparental s’élève à [2 505 – (revenu imposable ajusté – 60 000) x 0,039] ;
+
+- pour un revenu imposable ajusté du contribuable supérieur à 105 000 euros, le crédit d’impôt monoparental s’élève à 750 euros.
+
+Lorsque l’assujettissement à l’impôt n’a pas existé durant toute l’année, le montant maximum du crédit d’impôt est à prendre en considération en proportion des mois entiers d’assujettissement. Le crédit d’impôt monoparental est restituable au contribuable dans la mesure où il dépasse la créance d’impôt.
+
+(3) Le crédit d’impôt monoparental est à diminuer de 50% du montant des allocations de toute nature dont bénéficie l’enfant, dans la mesure où elles dépassent respectivement le montant annuel de 2 424 euros ou le montant mensuel de 202 euros. Pour l’application de la phrase qui précède, les rentes-orphelins et les prestations familiales n’entrent pas en ligne de compte. En cas de pluralité d’enfants et d’allocations, le montant le plus faible des allocations par enfant sera pris en considération pour déterminer le cas échéant la réduction du crédit d’impôt.
 
 (4) Le crédit d’impôt monoparental est bonifié par l’intermédiaire de l’employeur ou de la caisse de pension aux salariés et retraités touchant des revenus au sens des articles 95 et 96, si ces revenus sont passibles de la retenue à la source au titre de l’impôt sur le revenu sur la base d’une fiche de retenue d’impôt.
 

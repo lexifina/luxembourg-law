@@ -1,8 +1,6 @@
 # Art. 3ter.
 
-(1) Par dérogation à l’article 3, sont imposés individuellement, sur demande conjointe et conformément aux dispositions du présent article, les conjoints visés à l’article 3. Cette demande conjointe non révocable doit être soumise au plus tard le 31 mars de l’année d’imposition suivant l’année d’imposition concernée et entraîne une imposition par voie d’assiette des conjoints.
-
-Lorsqu’elle est faite avant l’année ou en cours d’année d’imposition, elle pourra, par dérogation à la phrase qui précède, être révoquée ou modifiée jusqu’au plus tard le 31 mars de l’année d’imposition suivant l’année d’imposition concernée.
+(1) Par dérogation à l’article 3, sont imposés individuellement, sur demande conjointe et conformément aux dispositions du présent article, les conjoints visés à l’article 3. Cette demande conjointe non révocable doit être soumise au plus tard le 31 décembre de l’année d’imposition suivant l’année d’imposition concernée et entraîne une imposition par voie d’assiette des conjoints. Lorsqu’elle est faite avant l’année ou en cours d’année d’imposition, elle pourra, par dérogation à la phrase qui précède, être révoquée ou modifiée jusqu’au plus tard le 31 décembre de l’année d’imposition suivant l’année d’imposition concernée.
 
 (2) Le revenu imposable ajusté est déterminé individuellement pour chacun des deux conjoints demandant l’imposition individuelle. L’impôt frappe le revenu imposable ajusté réalisé individuellement par chaque conjoint.
 

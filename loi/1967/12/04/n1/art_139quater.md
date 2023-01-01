@@ -10,13 +10,13 @@ Par salaire brut mensuel au sens de cet article, il y a lieu d’entendre l’en
 
 Pour un salaire brut mensuel ou, le cas échéant, un salaire brut mensuel fictif visé à l’alinéa 2 se situant:
 
-– de 1 500 euros à 2 500 euros, le CISSM s’élève à 70 euros par mois,
+– de 1 800 euros à 3 000 euros, le CISSM s’élève à 70 euros par mois,
 
-– de 2 500 à 3 000 euros, le CISSM s’élève à 70 / 500 x [3 000 – salaire brut mensuel (fictif)] euros par mois.
+– de 3 000 à 3 600 euros, le CISSM s’élève à 70 / 600 x [3 600 – salaire brut mensuel (fictif)] euros par mois.
 
 Lorsque le crédit d’impôt salaire social minimum est déterminé sur base d’un salaire brut mensuel fictif tel que défini à l’alinéa 2, il n’est accordé qu’à concurrence du rapport existant entre, d’une part, les heures de travail du mois effectivement rémunérées et, d’autre part, le nombre des heures de travail pour lesquelles le même salarié aurait été rémunéré s’il avait été occupé le mois entier et à temps plein. Le crédit d’impôt salaire social minimum est arrondi au cent (0,01 euros) supérieur.
 
-Pour les salaires bruts mensuels ou, le cas échéant, salaires bruts mensuels fictifs n’atteignant pas au moins 1 500 euros, le crédit d’impôt salaire social minimum n’est pas accordé. À partir d’un salaire brut mensuel ou, le cas échéant, salaire brut mensuel fictif de 3 000 euros, le crédit d’impôt salaire social minimum n’est pas accordé.
+Pour les salaires bruts mensuels ou, le cas échéant, salaires bruts mensuels fictifs n’atteignant pas au moins 1 800 euros, le crédit d’impôt salaire social minimum n’est pas accordé. À partir d’un salaire brut mensuel ou, le cas échéant, salaire brut mensuel fictif de 3 600 euros, le crédit d’impôt salaire social minimum n’est pas accordé.
 
 (4) Le crédit d’impôt salaire social minimum est versé par l’employeur suivant les modalités à déterminer par le règlement grand-ducal visé à l’alinéa 8. Le crédit d’impôt salaire social minimum est imputable et restituable au salarié exclusivement dans le cadre de la retenue d’impôt sur traitements et salaires dûment opérée par l’employeur sur la base d’une fiche de retenue d’impôt.
 

@@ -1,3 +1,3 @@
 # Art. 99quater.
 
-Abrogé
+Abrogé.

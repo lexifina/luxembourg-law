@@ -18,7 +18,7 @@ a) de mise en œuvre de techniques nouvelles d’utilisation rationnelle de l’
 
 b) d’aménagement de postes de travail pour personnes handicapées physiques.
 
-(4) N’entrent en ligne de compte que les immobilisations visées aux alinéas 2 et 3 qui sont susceptibles d’amortissement pour usure au sens de l’article 29 et dont le prix d’acquisition ou de revient s’élève au moins à 2.400 euros hors TVA.
+(4) N’entrent en ligne de compte que les immobilisations visées aux alinéas 2 et 3 qui sont susceptibles d’amortissement pour usure au sens de l’article 29 et dont le prix d’acquisition ou de revient s’élève au moins à 2.400 euros hors T.V.A.
 
 (5) La réalité et la conformité des immobilisations admises à l’amortissement spécial sont à attester par les ministres ayant dans leur compétence les domaines de l’environnement, de l’énergie ou du travail, sur demande à introduire auprès de l’administration des contributions directes au plus tard dans les 3 mois qui suivent la clôture de l’exercice d’exploitation pendant lequel les immobilisations ont été acquises ou constituées.
 
