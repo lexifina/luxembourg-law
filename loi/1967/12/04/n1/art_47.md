@@ -1,3 +1,3 @@
 # Art. 47.
 
-Abrogé
+Abrogé.

@@ -10,12 +10,12 @@
 
 4. le produit provenant de la cession de créances concernant la location ou l’affermage, même si la créance se rapportant à un laps de temps antérieur à la cession d’un immeuble forme un tout avec le prix de cession;
 
-5. la valeur locative de l’habitation occupée par le propriétaire, y compris celle des dépendances.
+5. la valeur locative de l’habitation occupée par le propriétaire ou destinée à être occupée par le propriétaire, y compris celle des dépendances.
 
-(2) Un règlement grand-ducal pourra instituer un ou plusieurs régimes forfaitaires pour la détermination de la valeur locative d’habitations occupées par les propriétaires.
+(2) Un règlement grand-ducal pourra instituer un ou plusieurs régimes forfaitaires pour la détermination de la valeur locative d’habitations occupées par les propriétaires ou destinées à être occupées par les propriétaires.
 
 (3) Ces régimes pourront différer suivant l’époque de la construction, la valeur de l’habitation et la catégorie à laquelle elle appartient. A cet effet, le règlement pourra définir différentes catégories d’habitations, en distinguant notamment entre maisons unifamiliales, maisons en copropriété divisées par appartements et autres logements et exclure, en fonction des critères susénoncés, certaines habitations de l’application d’un régime forfaitaire.
 
-(4) En cas d’application d’un régime forfaitaire les intérêts débiteurs correspondant à l’habitation occupée par le propriétaire ne sont déductibles que dans les limites et aux conditions à déterminer par règlement grand-ducal.
+(4) En cas d’application d’un régime forfaitaire les intérêts débiteurs correspondant à l’habitation occupée par le propriétaire ou destinée à être occupée par le propriétaire ne sont déductibles que dans les limites et aux conditions à déterminer par règlement grand-ducal.
 
 (5) Lorsqu’un revenu prévu au présent article relève d’une des catégories de revenus visées à l’article 10, numéros 1 à 3, il est imposable dans la catégorie afférente de revenus.

@@ -1,5 +1,5 @@
 # Art. 44.
 
-Abrogé
+Abrogé.
 
 17. Dépenses d’exploitation

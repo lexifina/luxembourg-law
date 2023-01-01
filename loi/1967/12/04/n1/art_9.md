@@ -1,3 +1,3 @@
 # Art. 9.
 
-(supprimé)
+(supprimé).
