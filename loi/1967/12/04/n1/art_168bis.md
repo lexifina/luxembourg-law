@@ -40,7 +40,13 @@ h) les contreparties centrales au sens de l'article 2, point 1), du règlement (
 
 i) les dépositaires centraux de titres au sens de l’article 2, paragraphe 1er, point 1), du règlement (UE) n° 909/2014 du Parlement européen et du Conseil du 23 juillet 2014 concernant l’amélioration du règlement de titres dans l’Union européenne et les dépositaires centraux de titres, et modifiant les directives 98/26/CE et 2014/65/UE ainsi que le règlement (UE) n° 236/2012;
 
-j) les entités de titrisation au sens de l'article 2, point 2), du règlement no (UE) 2017/2402 du Parlement européen et du Conseil du 12 décembre 2017 créant un cadre général pour la titrisation ainsi qu’un cadre spécifique pour les titrisations simples, transparentes et standardisées, et modifiant les directives 2009/65/CE, 2009/138/CE et 2011/61/UE et les règlements (CE) no 1060/2009 et (UE) no 648/2012 ; 8) groupe consolidé à des fins de comptabilité financière : un groupe composé de toutes les entités qui sont pleinement intégrées dans les états financiers consolidés établis conformément aux normes internationales d’information financière ou au système national d’information financière d’un État membre.
+j) les entités de titrisation au sens de l'article 2, point 2), du règlement no (UE) 2017/2402 du Parlement européen et du Conseil du 12 décembre 2017 créant un cadre général pour la titrisation ainsi qu’un cadre spécifique pour les titrisations simples, transparentes et standardisées, et modifiant les directives 2009/65/CE, 2009/138/CE et 2011/61/UE et les règlements (CE) no 1060/2009 et (UE) no 648/2012 ; 8) groupe consolidé à des fins de comptabilité financière : un groupe composé de toutes les entités qui sont pleinement intégrées dans les états financiers consolidés établis conformément aux normes internationales d’information financière ou au système national d’information financière d’un État membre ; 9) groupe à entité unique : un contribuable qui :
+
+a) ne fait pas partie d’un groupe consolidé à des fins de comptabilité financière ;
+
+b) n’est pas un contribuable qui n’a ni entreprise associée au sens de l’article 164ter, alinéa 2, ni établissement stable situé dans un État autre que le Grand-Duché de Luxembourg.
+
+Aux fins de la présente définition, un contribuable qui est exclu des états financiers consolidés du groupe consolidé en raison de son intérêt non significatif ou de sa petite taille est à considérer comme faisant partie d’un groupe consolidé à des fins de comptabilité financière.
 
 (2) Les surcoûts d'emprunt encourus au titre d’un exercice d’exploitation par un contribuable ne peuvent être déduits qu’à concurrence du montant le plus élevé des deux montants suivants:
 
@@ -71,3 +77,9 @@ b) emprunts utilisés pour financer un projet d'infrastructures publiques à lon
 a) si le contribuable est une entreprise financière;
 
 b) si le contribuable est une entité autonome.
+
+(9) Lorsque le contribuable est membre d’un groupe à entité unique, l’intégralité des surcoûts d’emprunt est, sur demande, déductible si le contribuable peut démontrer que le ratio entre ses fonds propres et l’ensemble de ses actifs est égal ou supérieur au ratio équivalent du groupe. Le ratio entre les fonds propres du contribuable et l’ensemble de ses actifs est considéré comme égal au ratio équivalent du groupe à entité unique si le ratio entre les fonds propres du contribuable et l’ensemble de ses actifs est inférieur de deux points de pourcentage au maximum.
+
+Aux fins de la détermination du ratio du groupe à entité unique, tel que visé au présent alinéa, le montant des fonds propres du groupe est à augmenter des montants susceptibles de donner lieu à des coûts d’emprunt et qui sont dus par le contribuable à des entreprises associées au sens de l’article 168ter, alinéa 1er, numéro 18. Pour les besoins de cette détermination, le taux de 50 pour cent visé à l’article 168ter, alinéa 1er, numéro 18, est remplacé par le taux de 25 pour cent.
+
+Un montage ou une série de montages ayant été mis en place pour éviter, à titre d’objectif principal ou au titre d’un des objectifs principaux, l’obligation d’augmenter le montant des fonds propres du groupe aux fins de la détermination du ratio du groupe à entité unique, est à ignorer pour l’application du présent alinéa.

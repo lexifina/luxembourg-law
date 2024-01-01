@@ -12,4 +12,4 @@ Sont également exclus les immeubles dépendant d’une exploitation agricole ou
 
 (5) Les coefficients d’ajustement susmentionnés pourront varier selon les différentes catégories de terrains, sans qu’ils puissent être inférieurs à 1,25, ni supérieurs à 1,50.
 
-(6) Le présent article n’est pas applicable dans la mesure où l’aliénation porte sur un immeuble bâti qui constitue, au sens de l’article 102bis, la résidence principale du contribuable.
+(6) Le présent article n’est pas applicable dans la mesure où l’aliénation porte sur un immeuble bâti qui constitue, au sens de l’article 102bis, la résidence principale du contribuable, ni dans le cas où les conditions de l’article 102ter sont remplies.
