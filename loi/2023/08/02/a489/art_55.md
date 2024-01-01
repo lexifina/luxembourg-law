@@ -1,6 +1,6 @@
 # Art. 55.
 
-Une aide est accordée aux agriculteurs actifs pour les mesures suivantes dans les vignobles inscrits au casier viticole et plantés depuis au moins dix ans :
+Une aide est accordée aux agriculteurs actifs ainsi qu’à toute personne pouvant justifier d’un numéro d’exploitation et exploitant une superficie minimale de 10 ares de vignobles pour les mesures suivantes dans les vignobles inscrits au casier viticole et plantés depuis au moins dix ans :
 
 - 1° la reconversion variétale ;
 
