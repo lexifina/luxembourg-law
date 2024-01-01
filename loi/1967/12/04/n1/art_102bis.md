@@ -8,6 +8,4 @@
 
 (4) Une habitation dont le contribuable est copropriétaire est considérée comme une habitation appartenant au contribuable, dans la mesure où la valeur de cette habitation ne dépasse pas la valeur de la quote-part du contribuable dans l’indivision dont dépend l’habitation.
 
-(5) La résidence principale au sens des alinéas qui précèdent comprend les dépendances normales du bâtiment et du terrain formant l’assiette du bâtiment. Un règlement grand-ducal pourra désigner les parties du bâtiment et du terrain qui ne constituent pas des dépendances normales de la résidence principale. l’article 10
-
-1. Excédent des recettes sur les frais d’obtention
+(5) La résidence principale au sens des alinéas qui précèdent comprend les dépendances normales du bâtiment et du terrain formant l’assiette du bâtiment. Un règlement grand-ducal pourra désigner les parties du bâtiment et du terrain qui ne constituent pas des dépendances normales de la résidence principale.

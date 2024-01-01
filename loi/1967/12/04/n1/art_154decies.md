@@ -1,79 +1,97 @@
 # Art. 154decies.
 
-(1) À tout contribuable réalisant un revenu d’une occupation salariée au sens dea article 95 ou 95a dont le droit d’imposition revient au Luxembourg, il est octroyé mensuellement un crédit d’impôt conjoncture pour salariés (CIC). Ce crédit d’impôt, ci-après dénommé « CIC salarié » n’entre qu’une seule fois en ligne de compte pour l’ensemble des salaires alloués au salarié. Il ne peut être cumulé ni avec le CIC visé à l’article 154nonies, ni avec le CIC visé à l’article 154undecies. Le contribuable doit être affilié personnellement pour ce salaire en tant qu’assuré obligatoire à un régime de sécurité sociale luxembourgeois ou étranger visé par un instrument bi- ou multilatéral de sécurité sociale.
-
-(2) Le CIC salarié est fixé comme suit :
-
-Pour un salaire brut mensuel :
-
-– de 1.125 euros à 1.250 euros, le CIC salarié s’élève à [(salaire brut mensuel – 1.125) x (4/125)] euros par mois,
-
-– de 1.250 euros à 2.100 euros, le CIC salarié s’élève à [(salaire brut mensuel – 1.250) x (3/850) + 4] euros par mois,
-
-– de 2.100 euros à 4.600 euros, le CIC salarié s’élève à [(salaire brut mensuel – 2.100) x (37/2.500) + 7] euros par mois,
-
-– de 4.600 euros à 9.500 euros, le CIC salarié s’élève à 44 euros par mois,
-
-– de 9.500 euros à 9.925 euros, le CIC salarié s’élève à [(salaire brut mensuel – 9.500) x (4/425) + 44] euros par mois,
-
-– de 9.925 euros à 14.175 euros, le CIC salarié s’élève à 48 euros par mois,
-
-– de 14.175 euros à 14.916 euros, le CIC salarié s’élève à [(salaire brut mensuel – 14.175) x (3/356) + 48] euros par mois,
-
-– supérieur à 14.916 euros, le CIC salarié s’élève à 54,25 euros par mois.
-
-Les CIC salarié dus au titre des mois de janvier 2023 à {M} 2023 sont à bonifier en une seule fois jusqu’à la fin du mois de {M + 1} 2023 au plus tard. Le montant correspondant à la somme de ces CIC salarié est à imputer sur la retenue d’impôt correspondant à la dernière période de paie du mois au cours duquel ce montant unique est octroyé au salarié. Les dispositions de l’alinéa 6 sont également applicables en ce qui concerne le montant correspondant aux crédits d’impôt visés à la première phrase. Ce qui précède est d’application correspondante lorsque le salarié a quitté son employeur entre le 1er janvier et le {dernier jour du mois M} Par salaire brut mensuel au sens de cet article, il y a lieu d’entendre l’ensemble des émoluments et avantages y compris les exemptions en application de l’article 115 mis à la disposition du salarié au cours du mois concerné. Les revenus non périodiques et extraordinaires ne sont cependant pas à inclure, à moins qu’ils ne constituent la contrepartie d’une réduction de la rémunération ordinaire.
-
-Le montant du CIC salarié est arrondi au cent (0,01 euro) supérieur. Le CIC salarié est limité à la période où le contribuable bénéficie d’un revenu au sens et dans les conditions de l’alinéa 1er.
-
-Lorsque l’inscription CIS se trouve sur la fiche de retenue d’impôt du salarié disposant d’une telle fiche, le CIC salarié est versé mensuellement par l’employeur au cours de l’année d’imposition à laquelle il se rapporte, suivant les modalités prévues en matière d’octroi du crédit d’impôt pour salariés visé à l’article 154quater.
-
-Pour les salaires bruts mensuels n’atteignant pas au moins un montant de 1.125 euros, le CIC salarié n’est pas accordé. Le CIC salarié est imputable et restituable au salarié dans le cadre de la retenue d’impôt sur traitements et salaires dûment opérée par l’employeur sur la base d’une fiche de retenue d’impôt.
-
-(3) Par dérogation aux dispositions de l’alinéa 2, le Centre commun de la sécurité sociale bonifie le CIC salarié aux salariés dont l’ensemble des salaires est soumis à l’imposition forfaitaire d’après les dispositions de l’article 137, alinéa 5.
-
-(4) Par dérogation aux dispositions des alinéas précédents, l’entrepreneur de travail intérimaire bonifie le CIC salarié au salarié intérimaire imposé forfaitairement selon les dispositions de l’article 137, alinéa 5a.
-
-(5) Par dérogation aux dispositions des alinéas précédents relatives à l’employeur et à la fiche de retenue d’impôt, l’Administration des contributions directes bonifie après l’écoulement de l’année concernée, sur demande du salarié et selon les modalités des alinéas précédents, le CIC salarié aux salariés réalisant un revenu d’une occupation salariée au sens des articles 95 ou 95a, dont le droit d’imposition revient au Luxembourg, mais qui n’est pas passible de la retenue à la source au titre de l’impôt sur le revenu sur la base d’une fiche de retenue d’impôt.
-
-(6) L’employeur ayant versé le CIC salarié est en droit de compenser les crédits accordés avec des retenues d’impôt positives, ou, le cas échéant, de demander le remboursement des crédits d’impôt avancés. La compensation ou le remboursement du CIC salarié s’effectue en appliquant les dispositions relatives à la compensation ou au remboursement du crédit d’impôt pour salariés de façon correspondante au CIC salarié.
+Article uniquement applicable pour l’année d’imposition 2023.
 
 Art. 154undecies.
 
-L.05.07.23,11
+L.05.07.23,11 Article uniquement applicable pour l’année d’imposition 2023.
 
-(1) À tout contribuable réalisant un revenu de pensions ou de rentes au sens de l’article 96, alinéa 1er, numéros 1 et 2 dont le droit d’imposition revient au Luxembourg, il est octroyé mensuellement un crédit d’impôt conjoncture pour pensionnés (CIC). Ce crédit d’impôt, ci-après dénommé « CIC pensionné » n’entre qu’une seule fois en ligne de compte pour l’ensemble des pensions et rentes allouées au contribuable. Il ne peut être cumulé ni avec le CIC visé à l’article 154nonies, ni avec le CIC visé à l’article 154decies. Le contribuable doit être affilié personnellement pour cette pension ou rente en tant qu’assuré obligatoire à un régime de sécurité sociale luxembourgeois ou étranger visé par un instrument bi- ou multilatéral de sécurité sociale.
+Art. 154duodecies.
 
-(2) Le CIC pensionné est fixé comme suit :
+L.20.12.24,10 (Mémorial A 2024 - N° 563)
 
-Pour une pension ou rente mensuelle :
+(1) Les contribuables concernés, énumérés à la deuxième phrase, réalisant un revenu professionnel tel que défini à l’alinéa 2 dont le droit d’imposition revient au Luxembourg et rangés pour chacune des années d’imposition 2023 et 2024 dans la même classe d’impôt, obtiennent sur demande, au titre de l’année d’imposition 2024, un crédit d’impôt, qualifié de crédit d’impôt barème, ci-après « CIB ».
 
-– de 1.125 euros à 1.250 euros, le CIC pensionné s’élève à [(pension/rente brute mensuelle – 1.125) x (4/125)] euros par mois,
+Les contribuables concernés sont les suivants :
 
-– de 1.250 euros à 2.100 euros, le CIC pensionné s’élève à [(pension/rente brute mensuelle – 1.250) x (3/850) + 4] euros par mois,
+a) les contribuables visés à l’article 119, numéro 2 ;
 
-– de 2.100 euros à 4.600 euros, le CIC pensionné s’élève à [(pension/rente brute mensuelle – 2.100) x (37/2.500) + 7] euros par mois,
+b) les contribuables visés à l’article 119, numéro 3, lettres b) et c) ;
 
-– de 4.600 euros à 9.500 euros, le CIC pensionné s’élève à 44 euros par mois,
+c) les contribuables visés à l’article 119, numéro 3, lettre a) ainsi que les contribuables mariés et les partenaires, visés à l’article 157ter et imposés collectivement.
 
-– de 9.500 euros à 9.925 euros, le CIC pensionné s’élève à [(pension/rente brute mensuelle – 9.500) x (4/425) + 44] euros par mois,
+(2) Par revenus professionnels au sens du présent article, il y a lieu d’entendre les revenus suivants, y compris les revenus exemptés en application de l’article 115 :
 
-– de 9.925 euros à 14.175 euros, le CIC pensionné s’élève à 48 euros par mois,
+a) le bénéfice commercial au sens de l’article 14 ;
 
-– de 14.175 euros à 14.916 euros, le CIC pensionné s’élève à [(pension/rente brute mensuelle
+b) le bénéfice agricole et forestier au sens de l’article 61 ;
 
-– 14.175) x (3/356) + 48] euros par mois,
+c) le bénéfice provenant de l’exercice d’une profession libérale au sens de l’article 91 ;
 
-– supérieur à 14.916 euros, le CIC pensionné s’élève à 54,25 euros par mois.
+d) le revenu brut provenant d’une occupation salariée au sens des articles 95 ou 95a ;
 
-Les CIC pensionné dus au titre des mois de janvier 2023 à {M} 2023 sont à bonifier en une seule fois jusqu’à la fin du mois de {M + 1} 2023 au plus tard. Le montant correspondant à la somme de ces CIC est à imputer sur la retenue d’impôt correspondant à la dernière période de paie du mois au cours duquel ce montant unique est octroyé au pensionné. Les dispositions de l’alinéa 4 sont également applicables en ce qui concerne le montant correspondant aux crédits d’impôt visés à la première phrase. Ce qui précède est d’application correspondante lorsque le pensionné a perdu le bénéfice desa pension ou rente entre le 1er janvier et le {dernier jour du mois M}.
+e) le revenu brut résultant de pensions ou de rentes au sens de l’article 96, alinéa 1er, numéros 1 et 2.
 
-Les revenus extraordinaires ne sont cependant pas à inclure pour la détermination de la pension ou rente brute.
+(3) Pour les contribuables visés à l’alinéa 1er, deuxième phrase, lettres a) et b), le CIB n’entre qu’une seule fois en ligne de compte pour l’ensemble des revenus professionnels réalisés par le contribuable. Le contribuable doit être affilié personnellement pour ce revenu en tant qu’assuré obligatoire à un régime de sécurité sociale luxembourgeois ou étranger visé par un instrument bi- ou multilatéral de sécurité sociale.
 
-Le montant du CIC pensionné est arrondi au cent (0,01 euro) supérieur. Le CIC pensionné est limité à la période où le contribuable bénéficie d’un revenu résultant de pensions ou de rentes au sens et dans les conditions de l’alinéa 1er. Lorsque l’inscription CIP se trouve sur la fiche de retenue d’impôt du pensionné disposant d’une telle fiche, le CIC pensionné est versé mensuellement par la caisse de pension ou tout autre débiteur de la pension au cours de l’année d’imposition à laquelle il se rapporte, suivant les modalités prévues en matière d’octroi du crédit d’impôt pour pensionné visé à l’article 154quinquies.
+Pour les contribuables visés à l’alinéa 1er, deuxième phrase, lettre c), le CIB n’entre qu’une seule fois en ligne de compte pour l’ensemble des revenus professionnels réalisés par les contribuables. Le ou les contribuables, ayant réalisé un revenu professionnel, doivent être affiliés personnellement pour ce revenu professionnel en tant qu’assuré obligatoire à un régime de sécurité sociale luxembourgeois ou étranger visé par un instrument bi- ou multilatéral de sécurité sociale.
 
-Pour les pensions/rentes brutes mensuelless n’atteignant pas au moins un montant de 1.125 euros, le CIC pensionné n’est pas accordé. Le CIC pensionné est imputable et restituable au pensionné dans le cadre de la retenue d’impôt sur traitements et salaires dûment opérée par la caisse de pension ou tout autre débiteur de la pension sur la base d’une fiche de retenue d’impôt.
+(4) Pour les contribuables visés à l’alinéa 1er, deuxième phrase, lettre a), un CIB d’un montant de 108 euros est accordé au titre de l’année d’imposition 2024 pour l’ensemble des revenus professionnels du contribuable, y compris le revenu professionnel exonéré suivant l’article 134, sous condition que l’ensemble des revenus professionnels réalisés pendant les années d’imposition 2023 et 2024 se situe pour chacune de ces années d’imposition entre 13 500 euros et 28 499 euros.
 
-(3) Par dérogation aux dispositions de l’alinéa 2 relatives à la caisse de pension ou tout autre débiteur de la pension et à la fiche de retenue d’impôt, l’Administration des contributions directes bonifie après l’écoulement de l’année concernée, sur demande du pensionné et selon les modalités des alinéas précédents, le CIC pensionné aux pensionnés réalisant un revenu résultant de pensions ou de rentes au sens de l’article 96, alinéa 1er, numéros 1 et 2, dont le droit d’imposition revient au Luxembourg, mais qui n’est pas passible de la retenue à la source au titre de l’impôt sur le revenu sur la base d’une fiche de retenue d’impôt.
+Au cas où l’ensemble des revenus professionnels n’atteint pas au moins un montant de 13 500 euros par an, le CIB n’est pas accordé. Au cas où l’ensemble des revenus professionnels est supérieur ou égal à 28 500 euros par an, le CIB n’est pas accordé.
 
-(4) La caisse de pension ou le débiteur de la pension ayant versé le CIC pensionné est en droit de compenser les crédits accordés avec des retenues d’impôt positives, ou, le cas échéant, de demander le remboursement des crédits d’impôt avancés. La compensation ou le remboursement du CIC pensionné s’effectue en appliquant les dispositions relatives à la compensation ou au remboursement du crédit d’impôt pour pensionnés de façon correspondante au CIC pensionné.
+(5) Pour les contribuables visés à l’alinéa 1er, deuxième phrase, lettre b), un CIB d’un montant de 108 euros est accordé au titre de l’année d’imposition 2024 pour l’ensemble des revenus professionnels du contribuable, y compris le revenu professionnel exonéré suivant l’article 134, sous condition que l’ensemble des revenus professionnels réalisés pendant les années d’imposition 2023 et 2024 se situe pour chacune de ces années d’imposition entre 13 500 euros et 64 499 euros.
+
+Au cas où l’ensemble des revenus professionnels n’atteint pas au moins un montant de 13 500 euros par an, le CIB n’est pas accordé. Au cas où l’ensemble des revenus professionnels est supérieur ou égal à 64 500 euros par an, le CIB n’est pas accordé.
+
+(6) Pour les contribuables visés à l’alinéa 1er, deuxième phrase, lettre c), un CIB d’un montant de 108 euros est accordé au titre de l’année d’imposition 2024 pour l’ensemble des revenus professionnels du ménage, y compris le revenu professionnel exonéré suivant l’article 134, sous condition que l’ensemble des revenus professionnels réalisés pendant les années d’imposition 2023 et 2024 se situe pour chacune de ces années d’imposition entre 13 500 euros et 64 499 euros.
+
+Pour la tranche se situant entre 34 500 euros et 64 499 euros, un des conjoints ou partenaires visé à l’alinéa 1er, deuxième phrase, lettre c) doit avoir réalisé au moins 70 pour cent de l’ensemble des revenus professionnels du ménage, y compris le revenu professionnel exonéré suivant l’article 134, pour chacune des années d’imposition 2023 et 2024.
+
+Au cas où l’ensemble des revenus professionnels n’atteint pas au moins un montant de 13 500 euros par an, le CIB n’est pas accordé. Au cas où l’ensemble des revenus professionnels est supérieur ou égal à 64 500 euros par an, le CIB n’est pas accordé.
+
+(7) Le montant de l’ensemble des revenus professionnels à considérer est à arrondir au multiple inférieur de 1,00 euro.
+
+(8) Le CIB est imputable et restituable au contribuable sur demande dans le cadre d’une imposition par voie d’assiette ou d’un décompte annuel. Lorsque le contribuable n’est pas soumis à imposition par voie d’assiette et qu’il n’a pas bénéficié d’un décompte annuel, le CIB est bonifié après l’écoulement de l’année 2024 sur demande au contribuable à l’aide d’un imprimé spécial établi à cette fin par l’Administration des contributions directes.
+
+Le CIB est déduit de la cote d’impôt dû au titre de l’année d’imposition 2024. À défaut d’impôt suffisant, le CIB est bonifié après l’écoulement de l’année 2024 au contribuable par l’Administration des contributions directes dans le cadre de l’imposition.
+
+Le contribuable est tenu de joindre à la demande du CIB les documents attestant de l’ensemble des revenus professionnels ainsi que le revenu professionnel exonéré suivant l’article 134, y compris ceux du conjoint ou partenaire le cas échéant, réalisés pendant chacune des années d’imposition 2023 et 2024.
+
+Art. 154terdecies.
+
+L.20.12.24,10 (Mémorial A 2024 - N° 589)
+
+(1) À tout contribuable :
+
+1. réalisant un revenu d’une occupation salariée au sens des articles 95 ou 95a, dont le droit d’imposition revient au Grand-Duché de Luxembourg,
+
+2. n’étant ni fonctionnaire, employé de l’État ou stagiaire fonctionnaire couverts par la loi modifiée du 16 avril 1979 fixant le statut général des fonctionnaires de l’État, ni fonctionnaire, employé communal ou stagiaire fonctionnaire couverts par la loi modifiée du 24 décembre 1985 fixant le statut général des fonctionnaires communaux, et
+
+3. touchant des salaires au titre des heures de travail supplémentaires en raison d’un travail effectivement presté dans le cadre de son occupation salariée, exemptés intégralement par application de l’article 115, numéro 11, premier tiret, il est octroyé un crédit d’impôt heures supplémentaires, ci-après « CIHS ».
+
+Il y a lieu d’entendre par salaires au titre des heures de travail supplémentaires, le montant brut des rémunérations de base ainsi que des suppléments de salaires alloués pour heures de travail supplémentaires effectivement prestées au Grand-Duché de Luxembourg, désignés au présent article par les termes « rémunérations brutes ».
+
+Le CIHS n’entre qu’une seule fois en ligne de compte pour l’ensemble des rémunérations brutes perçu par le contribuable telles que définies ci-dessus. Le contribuable doit être affilié personnellement pour ces rémunérations brutes en tant qu’assuré obligatoire à un régime de sécurité sociale luxembourgeois ou étranger visé par un instrument bi- ou multilatéral de sécurité sociale.
+
+(2) Le contribuable peut bénéficier du CIHS si les conditions suivantes sont remplies :
+
+1. le contribuable doit être résident d’un État avec lequel le Grand-Duché de Luxembourg a conclu une convention tendant à éviter les doubles impositions qui attribue le droit d’imposition au Grand-Duché de Luxembourg pour les rémunérations brutes provenant d’une occupation salariée touchées par le contribuable ;
+
+2. ladite convention dispose que l’État de résidence du contribuable élimine la double imposition au moyen d’un crédit d’impôt pour les rémunérations visées au point 1°, ou elle dispose que l’État de résidence du contribuable impose celles-ci lorsqu’elles ne sont pas effectivement imposées au Grand-Duché de Luxembourg ;
+
+3. le droit interne de l’État de résidence du contribuable ne contient pas de disposition ouvrant droit expressément à une exonération partielle ou intégrale, ou à toute autre réduction d’impôt, au titre d’heures de travail supplémentaires.
+
+(3) Le CIHS est fixé comme suit :
+
+1. pour les rémunérations brutes n’atteignant pas 1 200 euros par an, le CIHS n’est pas accordé ;
+
+2. pour les rémunérations brutes se situant entre 1 200 euros à 4 000 euros par an, le CIHS s’élève à [(rémunérations brutes – 1 200) x 25 pour cent] euros par an ;
+
+3. pour les rémunérations brutes dépassant 4 000 euros par an, le CIHS s’élève à 700 euros par an.
+
+(4) La somme des montants des rémunérations brutes annuelles à considérer est à arrondir au multiple supérieur de 1,00 euro. Le montant annuel du CIHS est arrondi au cent (0,01 euro) supérieur, sans pouvoir dépasser 700 euros.
+
+(5) Le CIHS est imputable et restituable au contribuable sur demande dans le cadre d’une imposition par voie d’assiette ou d’un décompte annuel.
+
+(6) Le CIHS est déduit de la cote d’impôt dû au titre de l’année d’imposition. À défaut d’impôt suffisant, le CIHS est bonifié après l’écoulement de l’année d’imposition au contribuable par l’Administration des contributions directes dans le cadre de l’imposition. ».
