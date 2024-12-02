@@ -30,7 +30,7 @@ Le taux est majoré de 20 points de pourcentage pour :
 
 - 7° l’acquisition d’un équipement de désherbage physique.
 
-En ce qui concerne le point 2, la majoration de taux n’est plus accordée pour les demandes d’aide approuvées après la première sélection de l’année 2025.
+En ce qui concerne le point 2, la majoration de taux n’est plus accordée pour les demandes d’aide approuvées après la première sélection de l’année 2026 .
 
 En ce qui concerne le point 6, la majoration de taux est de 10 points de pourcentage pour les demandes d’aide approuvées après la première sélection de l’année 2024.
 
