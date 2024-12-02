@@ -8,12 +8,12 @@
 
 - 3° protéines brutes non valorisées, déterminées par la différence entre le total des protéines végétales brutes ingérées par le cheptel et les protéines animales produites sur l’exploitation : 350 kilogrammes par hectare de surface destinée à la production animale ;
 
-- 4° solde d’azote, déterminé par la différence entre les entrées d’azote en rapport avec les surfaces destinées à la production animale et les sorties d’azote liées à la production animale : 120 kilogrammes par hectare de surface destinée à la production animale.
+- 4° solde d’azote, déterminé par la différence entre les entrées et les sorties d’azote : 120 kilogrammes par hectare de surface agricole.
 
-Pour le cheptel bovin laitier et allaitant, le calcul porte sur l’ensemble des paramètres.
+Pour le cheptel bovin , le calcul porte sur l’ensemble des paramètres.
 
 Pour les autres animaux, le calcul porte sur le solde d’azote.
 
 (2) Les titulaires d’une autorisation au titre de l’article 6 déclarent annuellement les valeurs correspondant à chacun des paramètres pertinents.
 
-(3) Un règlement grand-ducal précise les valeurs à atteindre en fonction du type d’animal et des conditions pédoclimatiques, sans que ces valeurs ne puissent s’écarter de plus de 15 pour cent des valeurs à respecter pour le cheptel bovin et laitier, et de 20 pour cent pour les autres animaux, ainsi que le contenu des documents à soumettre aux fins de l’obtention de l’autorisation et le contenu de la déclaration annuelle.
+(3) Un règlement grand-ducal précise les valeurs à atteindre en fonction du type d’animal et des conditions pédoclimatiques, sans que ces valeurs ne puissent s’écarter de plus de 15 pour cent des valeurs à respecter pour le cheptel bovin , et de 20 pour cent pour les autres animaux, ainsi que le contenu des documents à soumettre aux fins de l’obtention de l’autorisation et le contenu de la déclaration annuelle.
