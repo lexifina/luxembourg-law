@@ -8,11 +8,11 @@ Par salaire brut mensuel au sens de cet article, il y a lieu d’entendre l’en
 
 (3) Le crédit d’impôt salaire social minimum est fixé comme suit :
 
-Pour un salaire brut mensuel ou, le cas échéant, un salaire brut mensuel fictif visé à l’alinéa 2 se situant:
+Pour un salaire brut mensuel ou, le cas échéant, un salaire brut mensuel fictif visé à l’alinéa 2 se situant :
 
-– de 1 800 euros à 3 000 euros, le CISSM s’élève à 70 euros par mois,
+– de 1 800 euros à 3 000 euros, le CISSM s’élève à 81 euros par mois,
 
-– de 3 000 à 3 600 euros, le CISSM s’élève à 70 / 600 x [3 600 – salaire brut mensuel (fictif)] euros par mois.
+– de 3 000 à 3 600 euros, le CISSM s’élève à 81 / 600 x [3 600 – salaire brut mensuel (fictif)] euros par mois.
 
 Lorsque le crédit d’impôt salaire social minimum est déterminé sur base d’un salaire brut mensuel fictif tel que défini à l’alinéa 2, il n’est accordé qu’à concurrence du rapport existant entre, d’une part, les heures de travail du mois effectivement rémunérées et, d’autre part, le nombre des heures de travail pour lesquelles le même salarié aurait été rémunéré s’il avait été occupé le mois entier et à temps plein. Le crédit d’impôt salaire social minimum est arrondi au cent (0,01 euros) supérieur.
 

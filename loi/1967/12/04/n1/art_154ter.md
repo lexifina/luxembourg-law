@@ -4,15 +4,15 @@
 
 (2) Le crédit d’impôt monoparental est fixé comme suit:
 
-- pour un revenu imposable ajusté du contribuable inférieur à 60 000 euros, le crédit d’impôt monoparental s’élève à 2 505 euros ;
+- pour un revenu imposable ajusté du contribuable inférieur à 60 000 euros, le crédit d’impôt monoparental s’élève à 3 504 euros ;
 
-- pour un revenu imposable ajusté compris entre 60 000 euros et 105 000 euros, le montant du crédit d’impôt monoparental s’élève à [2 505 – (revenu imposable ajusté – 60 000) x 0,039] ;
+- pour un revenu imposable ajusté compris entre 60 000 euros et 105 000 euros, le montant du crédit d’impôt monoparental s’élève à [3 504 – (revenu imposable ajusté – 60 000) x 0,0612] ;
 
 - pour un revenu imposable ajusté du contribuable supérieur à 105 000 euros, le crédit d’impôt monoparental s’élève à 750 euros.
 
 Lorsque l’assujettissement à l’impôt n’a pas existé durant toute l’année, le montant maximum du crédit d’impôt est à prendre en considération en proportion des mois entiers d’assujettissement. Le crédit d’impôt monoparental est restituable au contribuable dans la mesure où il dépasse la créance d’impôt.
 
-(3) Le crédit d’impôt monoparental est à diminuer de 50% du montant des allocations de toute nature dont bénéficie l’enfant, dans la mesure où elles dépassent respectivement le montant annuel de 2 424 euros ou le montant mensuel de 202 euros. Pour l’application de la phrase qui précède, les rentes-orphelins et les prestations familiales n’entrent pas en ligne de compte. En cas de pluralité d’enfants et d’allocations, le montant le plus faible des allocations par enfant sera pris en considération pour déterminer le cas échéant la réduction du crédit d’impôt.
+(3) Le crédit d’impôt monoparental est à diminuer de 50% du montant des allocations de toute nature dont bénéficie l’enfant, dans la mesure où elles dépassent respectivement le montant annuel de 2 712 euros ou le montant mensuel de 226 euros. Pour l’application de la phrase qui précède, les rentes-orphelins et les prestations familiales n’entrent pas en ligne de compte. En cas de pluralité d’enfants et d’allocations, le montant le plus faible des allocations par enfant sera pris en considération pour déterminer le cas échéant la réduction du crédit d’impôt.
 
 (4) Le crédit d’impôt monoparental est bonifié par l’intermédiaire de l’employeur ou de la caisse de pension aux salariés et retraités touchant des revenus au sens des articles 95 et 96, si ces revenus sont passibles de la retenue à la source au titre de l’impôt sur le revenu sur la base d’une fiche de retenue d’impôt.
 

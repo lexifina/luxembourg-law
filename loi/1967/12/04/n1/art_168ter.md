@@ -108,7 +108,13 @@ Sont exclus du champ d’application des lettres a) et b) du présent numéro 2,
 
 – l’instrument financier a été émis dans le seul but de satisfaire aux exigences en matière de capacité d’absorption des pertes applicables au secteur bancaire et l’instrument financier est reconnu comme tel selon les exigences du contribuable en matière de capacité d’absorption des pertes;
 
-– l’instrument financier a été émis  en liaison avec des instruments financiers ayant pour caractéristique la conversion, le renflouement interne ou la dépréciation au niveau de l’entreprise mère,  au niveau requis pour satisfaire aux exigences applicables en matière de capacité d’absorption des pertes,  non dans le cadre d’un dispositif structuré; et
+– l’instrument financier a été émis
+
+• en liaison avec des instruments financiers ayant pour caractéristique la conversion, le renflouement interne ou la dépréciation au niveau de l’entreprise mère,
+
+• au niveau requis pour satisfaire aux exigences applicables en matière de capacité d’absorption des pertes,
+
+• non dans le cadre d’un dispositif structuré; et
 
 – la déduction nette globale pour le groupe consolidé prévue dans le cadre du dispositif n’excède pas le montant qu’il aurait atteint si le contribuable avait émis directement sur le marché un tel instrument financier.
 

@@ -1,5 +1,7 @@
 # Art. 32bis.
 
+(Mémorial A 2024 - N° 563)
+
 (1) L’amortissement spécial déterminé à l’alinéa 6 peut être pratiqué sur les immobilisations visées aux alinéas 2 et 3 ci-dessous, lorsqu’elles sont acquises ou constituées à des fins d’installation dans une entreprise commerciale, industrielle, minière ou artisanale au sens de l’article 14 ou dans un établissement stable d’une telle entreprise située au Grand-Duché.
 
 (2) L’amortissement spécial est permis à l’endroit
@@ -20,7 +22,7 @@ b) d’aménagement de postes de travail pour personnes handicapées physiques.
 
 (4) N’entrent en ligne de compte que les immobilisations visées aux alinéas 2 et 3 qui sont susceptibles d’amortissement pour usure au sens de l’article 29 et dont le prix d’acquisition ou de revient s’élève au moins à 2.400 euros hors T.V.A.
 
-(5) La réalité et la conformité des immobilisations admises à l’amortissement spécial sont à attester par les ministres ayant dans leur compétence les domaines de l’environnement, de l’énergie ou du travail, sur demande à introduire auprès de l’administration des contributions directes au plus tard dans les 3 mois qui suivent la clôture de l’exercice d’exploitation pendant lequel les immobilisations ont été acquises ou constituées.
+(5) La réalité et la conformité des immobilisations admises à l’amortissement spécial sont à attester par les ministres ayant dans leur attributions respectives l’Environnement, l’Énergie, le Travail ou le Commissariat aux affaires maritimes, sur demande à introduire auprès de l’Administration des contributions directes au plus tard dans les trois mois qui suivent la clôture de l’exercice d’exploitation pendant lequel les immobilisations ont été acquises ou constituées.
 
 (6) Sur demande jointe à la déclaration d’impôt et appuyée par le certificat d’agrément visé à l’alinéa 5 l’amortissement spécial peut être pratiqué au cours de l’exercice d’exploitation de l’acquisition ou de la constitution des immobilisations ou au cours d’un des quatre exercices suivants ou être réparti linéairement sur plusieurs des cinq exercices. Toutefois le choix du contribuable au sens de la phrase qui précède ne peut avoir d’effet rétroactif. L’amortissement spécial ne peut excéder 80 pour cent du prix d’acquisition ou de revient des immobilisations.
 
