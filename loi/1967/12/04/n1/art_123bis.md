@@ -1,12 +1,16 @@
 # Art. 123bis.
 
-(1) Sous réserve des dispositions de l’alinéa 2, le contribuable obtient sur demande une bonification d’impôt pour enfant suivant les modalités de calcul spécifiées à l’alinéa 3 en raison des enfants pour lesquels son droit à une modération d’impôt prévu à l’article 122 a expiré à la fin d’une des deux années précédant l’année d’imposition.
+(1) Sous réserve des dispositions de l’alinéa 2, le contribuable obtient sur demande une bonification d’impôt pour enfant suivant les modalités de calcul spécifiées à l’alinéa 3 en raison des enfants pour lesquels le droit à une modération d’impôt prévu à l’article 122 a expiré à la fin d’une des deux années précédant l’année d’imposition.
+
+(1a) Par dérogation aux alinéas 1er et 2, lettre c), le contribuable obtient, sur demande, une bonification d’impôt pour enfant suivant les modalités de calcul spécifiées à l’alinéa 3, en raison des enfants visés à l’article 123, alinéa 1er, et qui ne font pas partie de son ménage, dans les situations spéciales où un enfant vit alternativement, en raison d’une résidence alternée, sous le toit de deux personnes qui exercent conjointement l’autorité parentale et sont toutes deux attributaires de l’allocation familiale à laquelle ouvre droit l’enfant.
+
+Cette demande est à introduire pour les années d’imposition 2025 et 2026.
 
 (2) a) Le même enfant ne peut être à l’origine que de deux bonifications d’impôt successives.
 
 b) Le contribuable ne peut pas du chef d’un même enfant cumuler la bonification avec l’octroi de la modération d’impôt au sens de l’article 122.
 
-c) En cas de divorce, de séparation de corps et de fait en vertu d’une dispense de la loi ou de l’autorité judiciaire, le droit à la bonification est réservé au seul parent au ménage duquel l’enfant fait partie après le divorce ou la séparation.
+c) Sans préjudice des dispositions de l’article 3ter, dans tous les cas où il n’y a pas imposition collective des parents, le droit à la bonification est réservé au parent au ménage duquel l’enfant appartenait pendant l’année à la fin de laquelle le droit à une modération d’impôt prévu à l’article 122 a expiré. Si l’enfant appartenait au ménage des deux parents, ceux-ci désignent conjointement, par année celui qui aura droit à la bonification d’impôt.
 
 (3) a) Sans préjudice des dispositions de la lettre b), la bonification d’impôt est fixée au même montant que la modération d’impôt pour enfant, telle que visée à l’article 122, alinéa 1er.
 

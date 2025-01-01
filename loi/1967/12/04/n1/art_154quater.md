@@ -1,5 +1,7 @@
 # Art. 154quater.
 
+2024 - N° 558)
+
 (1) A tout contribuable réalisant un revenu d’une occupation salariée au sens des articles 95 ou 95a, dont le droit d’imposition revient au Luxembourg, il est octroyé un crédit d’impôt pour salariés, ci-après « CIS », ainsi qu’un crédit d’impôt CO2 pour salariés, ci-après « CI-CO2 salariés ». Le CIS et le CI-CO2 salarié n’entrent qu’une seule fois en ligne de compte pour l’ensemble des salaires alloués au salarié. Il ne peut être cumulé ni avec le CII et le CI-CO2 indépendant visés à l’article 152ter, le ni avec le CIP et le CI-CO2 pensionné visés à l’article 154quinquies. Le contribuable doit être affilié personnellement pour ce salaire en tant qu’assuré obligatoire à un régime de sécurité sociale luxembourgeois ou étranger visé par un instrument bi-ou multilatéral de sécurité sociale.
 
 (2) Le CIS est fixé comme suit : pour un salaire brut, y compris le salaire exonéré suivant l’article 134, se situant
@@ -12,9 +14,9 @@
 
 Le CI-CO2 salarié est fixé comme suit : pour un salaire brut, y compris le salaire exonéré suivant l’article 134, se situant
 
-– de 936 euros à 40.000 euros, le CI-CO2 salarié s’élève à 168 euros par an,
+– de 936 euros à 40.000 euros, le CI-CO2 salarié s’élève à 192 euros par an,
 
-– de 40.001 euros à 79.999 euros, le CI-CO2 salarié s’élève à [168 - (salaire brut - 40.000) x 0,0042] euros par an.
+– de 40.001 euros à 79.999 euros, le CI-CO2 salarié s’élève à [192 - (salaire brut - 40.000) x 0,0048] euros par an.
 
 Le montant mensuel est obtenu en divisant le montant annuel par 12, le montant journalier est obtenu en divisant le montant annuel par 300. Les montants annuel, mensuel ou journalier sont arrondis au cent (0,01 euro) supérieur. Le CIS et le CI-CO2 salarié sont limités à la période où le contribuable bénéficie d’un revenu au sens et dans les conditions de l’alinéa 1. Le CIS et le CI- CO2 salarié sont versés par l’employeur au cours de l’année d’imposition à laquelle il se rapporte, suivant des modalités à déterminer par le règlement grand-ducal visé à l’alinéa 5.
 

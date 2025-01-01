@@ -1,6 +1,6 @@
 # Art. 102quater.
 
-(1) Les plus-values réalisées au cours de l’année d’imposition 2024 au Grand-Duché de Luxembourg et dégagées par application de l’article 99ter peuvent être transférées sur demande par le contribuable sur un ou plusieurs immeubles de remplacement aux conditions déterminées aux alinéas ci-après.
+(1) Les plus-values réalisées entre le 1er janvier 2024 et le 30 septembre 2025 au Grand-Duché de Luxembourg et dégagées par application de l’article 99ter peuvent être transférées sur demande par le contribuable sur un ou plusieurs immeubles de remplacement aux conditions déterminées aux alinéas ci-après.
 
 (2) Seul celui qui a réalisé la plus-value peut opérer le transfert. Toutefois, en cas de décès du contribuable avant le transfert sur des immeubles de remplacement, le ou les successeurs peuvent demander le transfert.
 
@@ -20,7 +20,9 @@
 
 (10) Aux fins de bénéficier du transfert de la plus-value, les immeubles acquis ou constitués en remploi sont des immeubles nouvellement construits et appartiennent en pleine propriété ou en nue-propriété au contribuable qui est propriétaire ou nu-propriétaire tant du bâtiment que du terrain sur lequel il est construit. En cas de transfert sur un immeuble en copropriété indivise, les parts du copropriétaire dans le terrain et dans la construction sont du même pourcentage.
 
-(11) Le transfert sur un ou des immeubles de remplacement est à effectuer au plus tard au cours de l’année d’imposition 2026.
+(11) Pour les plus-values réalisées entre le 1er janvier 2024 et le 31 décembre 2024, le transfert sur un ou des immeubles de remplacement est à effectuer au plus tard au cours de l’année d’imposition
+
+2026. Pour les plus-values réalisées entre le 1er janvier 2025 et le 30 septembre 2025, le transfert sur un ou des immeubles de remplacement est à effectuer au plus tard au cours de l’année d’imposition 2027.
 
 (12) Sur demande motivée et pièces à l’appui, l’échéance prévue à l’alinéa 11 peut être prorogée de deux années supplémentaires par le bureau d’imposition compétent si, à son expiration, l’immeuble sur lequel la plus-value est transférée est en voie de construction.
 

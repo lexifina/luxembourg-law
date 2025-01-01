@@ -1,8 +1,12 @@
 # Art. 99ter.
 
-(1) Est imposable aux termes du présent article le revenu provenant de l’aliénation à titre onéreux, plus de deux ans après leur acquisition ou leur constitution, d’immeubles qui ne dépendent ni de l’actif net investi d’une entreprise ni de l’actif net servant à l’exercice d’une profession libérale.
+(1) Est imposable aux termes du présent article le revenu provenant de l’aliénation à titre onéreux, plus de cinq ans après leur acquisition ou leur constitution, d’immeubles qui ne dépendent ni de l’actif net investi d’une entreprise ni de l’actif net servant à l’exercice d’une profession libérale.
 
 Sont également exclus les immeubles dépendant d’une exploitation agricole ou forestière, sauf en ce qui concerne le sol.
+
+Par dérogation au paragraphe 1er, est imposable aux termes du présent article le revenu provenant de l’aliénation à titre onéreux réalisée entre le 1er janvier 2025 et le 30 juin 2025, plus de deux ans après leur acquisition ou leur constitution, d’immeubles visés au premier paragraphe.
+
+Sans préjudice du paragraphe 8bis de la loi modifiée du 16 octobre 1934 concernant l’évaluation des biens et valeurs (« Bewertungsgesetz ») et par dérogation au paragraphe 1er, est imposable aux termes du présent article le revenu provenant de l’aliénation à titre onéreux réalisée entre le 1er juillet 2025 et le 30 septembre 2025, plus de deux ans après leur acquisition ou leur constitution, d’immeubles visés au paragraphe 1er, sous condition que le compromis de vente afférent à l’aliénation de l’immeuble a été enregistré auprès de l’Administration de l’enregistrement, des domaines et de la TVA au plus tard le 30 juin 2025.
 
 (2) Le revenu est égal à la différence entre, d’une part, le prix de réalisation et, d’autre part, le prix d’acquisition ou de revient augmenté des frais d’obtention.
 

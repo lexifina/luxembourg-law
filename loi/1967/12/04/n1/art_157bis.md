@@ -14,7 +14,7 @@ Nonobstant l’article 157, alinéas 3 et 4, la demande d’inscription du taux 
 
 (4) Les contribuables non résidents non visés aux alinéas 2 et 3 qui réalisent un revenu professionnel imposable au Grand-Duché sont rangés respectivement dans les classes d’impôt 1 et 1a de l’article 119, numéros 1 et 2, à l’exception de ceux se trouvant dans les situations de l’article 119, numéro 3, lettres b et c qui sont rangés dans la classe d’impôt 2.
 
-(5) Les contribuables non résidents visés aux alinéas précédents dont les enfants remplissent les conditions définies respectivement aux articles 122, 123, 123bis et 127bis bénéficient, suivant le cas, des modérations d’impôt pour enfants selon les dispositions de l’article 122, de la bonification d’impôt pour enfant visée à l’article 123bis et de l’abattement de revenu pour charges extraordinaires prévu à l’article 127bis.
+(5) Les contribuables non résidents visés aux alinéas précédents dont les enfants remplissent les conditions définies respectivement aux articles 122, 123, 123bis et 127bis bénéficient, suivant le cas, des modérations d’impôt pour enfants selon les dispositions de l’article 122, des bonifications d’impôt pour enfant visées à l’article 123bis et de l’abattement de revenu pour charges extraordinaires prévu à l’article 127bis.
 
 (6) Nonobstant les dispositions des alinéas précédents, le taux de l’impôt applicable aux revenus indigènes autres que ceux visés aux numéros 4 et 5 de l’article 156 ne peut être inférieur à 15 pour cent. Lorsque le taux d’impôt global correspondant au revenu imposable ajusté est inférieur à 15 pour cent, il y a lieu de calculer un supplément d’impôt sur ces autres revenus en y appliquant le taux correspondant à la différence entre 15 pour cent et le prédit taux global.
 
