@@ -4,11 +4,15 @@
 
 1. Les réalisations de biens récemment acquis à titre onéreux. Les biens sont censés récemment acquis lorsque l’intervalle entre l’acquisition ou la constitution et la réalisation ne dépasse pas:
 
-a) deux ans pour les immeubles;
+a) cinq ans pour les immeubles;
 
 b) six mois pour les autres biens.
 
 2. Les opérations de cession où la cession des biens précède l’acquisition.
+
+Par dérogation au paragraphe 1er, numéro 1, lettre a), les immeubles réalisés entre le 1er janvier 2025 et le 30 juin 2025 sont censés récemment acquis à titre onéreux, lorsque l’intervalle entre l’acquisition ou la constitution et la réalisation ne dépasse pas deux ans.
+
+Sans préjudice du paragraphe 8bis de la loi modifiée du 16 octobre 1934 concernant l’évaluation des biens et valeurs (« Bewertungsgesetz ») et par dérogation au paragraphe 1er, numéro 1, lettre a), les immeubles réalisés entre le 1er juillet 2025 et le 30 septembre 2025 sont censés récemment acquis à titre onéreux, lorsque l’intervalle entre l’acquisition ou la constitution et la réalisation ne dépasse pas deux ans, sous condition que le compromis de vente afférent à la réalisation de l’immeuble a été enregistré auprès de l’Administration de l’enregistrement, des domaines et de la TVA au plus tard le 30 juin 2025.
 
 (1a) Par dérogation à l’alinéa 1, est toujours imposable comme bénéfice de spéculation aux termes des dispositions du présent article,
 
