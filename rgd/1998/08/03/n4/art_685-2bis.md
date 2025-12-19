@@ -1,0 +1,3 @@
+# Art. 685-2bis.
+
+( L. 14 juin 2015 ) Les décisions judiciaires en matière civile rendues dans un Etat membre de l’Union européenne qui y sont exécutoires et qui aux termes du règlement (UE) n° 650/2012 du Conseil du 4 juillet 2012 relatif à la compétence, la loi applicable, la reconnaissance et l’exécution des décisions, et l’acceptation et l’exécution des actes authentiques en matière de successions et à la création d’un certificat successoral européen remplissent les conditions pour être reconnues et exécutées au Luxembourg, sont rendues exécutoires dans les formes prévues par ce règlement.
