@@ -1,0 +1,3 @@
+# Art. 94.
+
+Dans le cas où l’opposition est faite selon le mode prévu à l’article 92, alinéa 2, elle doit, à peine d’irrecevabilité, être déclarée au greffe de la juridiction qui a rendu la décision par l’avocat constitué par le défaillant, dans le mois de la date où elle a été formée.
