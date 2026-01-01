@@ -14,11 +14,11 @@
 
 Le CI-CO2 pensionné est fixé comme suit : pour une pension ou rente brute, y compris la pension ou la rente exonérée suivant l’article 134, se situant
 
-– de 300 euros à 40.000 euros, le CI-CO2 pensionné s’élève à 192 euros par an,
+– de 300 euros à 40.000 euros, le CI-CO2 pensionné s’élève à 216 euros par an,
 
-– de 40.001 euros à 79.999 euros, le CI-CO2 pensionné s’élève à [192 - (pension ou rente brute
+– de 40.001 euros à 79.999 euros, le CI-CO2 pensionné s’élève à [216 - (pension ou rente brute
 
-- 40.000) x 0,0048] euros par an.
+- 40.000) x 0,0054] euros par an.
 
 Le montant mensuel est obtenu en divisant le montant annuel par 12, le montant journalier est obtenu en divisant le montant annuel par 300. Les montants annuel, mensuel ou journalier sont arrondis au cent (0,01 euro) supérieur. Le CIP et le CI-CO2 pensionné sont limités à la période où le contribuable bénéficie d’un revenu résultant de pensions ou de rentes au sens et dans les conditions de l’alinéa 1. Le CIP et le CI-CO2 pensionné sont versés par la caisse de pension ou tout autre débiteur de la pension au cours de l’année d’imposition à laquelle il se rapporte, suivant les modalités à déterminer par le règlement grand-ducal visé à l’alinéa 4.
 

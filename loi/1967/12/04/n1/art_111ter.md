@@ -14,6 +14,6 @@
 
 Un remboursement anticipé avant l’âge minimum de 60 ans du souscripteur ou avant l’écoulement de la période de souscription minimale de 10 ans du contrat peut exceptionnellement être autorisé pour des raisons de maladie grave ou d’invalidité du souscripteur et rend l’intégralité du remboursement anticipé imposable aux termes de l’article 99, numéro 4. La demande de remboursement anticipé du souscripteur est basée sur des documents probants attestant l’état de maladie grave ou d’invalidité entraînant un arrêt d’au moins 50 pour cent de l’activité professionnelle.
 
-(7) Le montant annuel maximal déductible au titre d’un ou de plusieurs contrats individuels de prévoyance-vieillesse au sens du présent article ou de l’article 111bis, est fixé à 3.200 euros.
+(7) Le montant annuel maximal déductible au titre d’un ou de plusieurs contrats individuels de prévoyance-vieillesse au sens du présent article ou de l’article 111bis, est fixé à 4 500 euros.
 
 (8) Le fournisseur de PEPP remet au souscripteur un document attestant le respect des conditions prévues au présent article et indiquant le montant des paiements entrants dans le sous-compte luxembourgeois d’un compte PEPP effectués au titre de l’année d’imposition.

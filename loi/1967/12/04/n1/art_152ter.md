@@ -1,6 +1,6 @@
 # Art. 152ter.
 
-2024 - N° 558)
+2024 - N° 558) - L.19.12.25,3,2° (Mémorial A 2025 – N° 591)
 
 (1) A tout contribuable réalisant un bénéfice commercial au sens de l’article 14, un bénéfice agricole ou forestier au sens de l’article 61 ou un bénéfice provenant de l’exercice d’une profession libérale au sens de l’article 91, dont le droit d’imposition revient au Luxembourg, il est octroyé un crédit d’impôt pour indépendants, ci-après « CII », ainsi qu’un crédit d’impôt CO2 pour indépendants, ci-après « CI-CO2 indépendant ».
 
@@ -18,9 +18,9 @@ Le contribuable doit être affilié personnellement pour ce bénéfice en tant q
 
 Le CI-CO2 indépendant est fixé comme suit : pour un bénéfice net, y compris le bénéfice exonéré suivant l’article 134, se situant entre
 
-– 936 euros et 40.000 euros, le CI-CO2 indépendant s’élève à 192 euros par an,
+– 936 euros et 40.000 euros, le CI-CO2 indépendant s’élève à 216 euros par an,
 
-– 40.001 euros et 79.999 euros, le CI-CO2 indépendant s’élève à [192 - (bénéfice net - 40.000) x 0,0048] euros par an.
+– 40.001 euros et 79.999 euros, le CI-CO2 indépendant s’élève à [216 - (bénéfice net - 40.000) x 0,0054] euros par an.
 
 Le montant mensuel est obtenu en divisant le montant annuel par 12. Les montants annuel ou mensuels sont arrondis au cent (0,01 euro) supérieur. Le CII et le CI-CO2 indépendant sont limités à la période où le contribuable exerce une activité professionnelle indépendante au sens et dans les conditions de l’alinéa 1. Pour des bénéfices nets n’atteignant pas au moins un montant de 936 euros, le CII est fixé à 300 euros par an et le CI-CO2 indépendant n’est pas accordé. A partir d’un bénéfice net de 80.000 euros par an, le CII et le CI-CO2 indépendant ne sont pas accordés.
 

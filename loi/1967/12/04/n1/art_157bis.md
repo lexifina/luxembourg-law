@@ -16,6 +16,8 @@ Nonobstant l’article 157, alinéas 3 et 4, la demande d’inscription du taux 
 
 (5) Les contribuables non résidents visés aux alinéas précédents dont les enfants remplissent les conditions définies respectivement aux articles 122, 123, 123bis et 127bis bénéficient, suivant le cas, des modérations d’impôt pour enfants selon les dispositions de l’article 122, des bonifications d’impôt pour enfant visées à l’article 123bis et de l’abattement de revenu pour charges extraordinaires prévu à l’article 127bis.
 
+Les contribuables non résidents bénéficient également de l’abattement de maintien dans la vie professionnelle suivant les conditions et modalités prévues à l’article 129g.
+
 (6) Nonobstant les dispositions des alinéas précédents, le taux de l’impôt applicable aux revenus indigènes autres que ceux visés aux numéros 4 et 5 de l’article 156 ne peut être inférieur à 15 pour cent. Lorsque le taux d’impôt global correspondant au revenu imposable ajusté est inférieur à 15 pour cent, il y a lieu de calculer un supplément d’impôt sur ces autres revenus en y appliquant le taux correspondant à la différence entre 15 pour cent et le prédit taux global.
 
 (6a) Par dérogation aux dispositions de l’alinéa 6, l’impôt déterminé suivant les dispositions de l’alinéa précédent ne peut être supérieur à l’impôt frappant, en application des dispositions des alinéas 1 à 5 du présent article, le même revenu imposable majoré du montant correspondant à la limite supérieure de la première tranche exonérée du tarif visé à l’article 118 et ensuite ajusté conformément aux dispositions de l’article 126.
