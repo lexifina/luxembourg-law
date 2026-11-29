@@ -1,0 +1,5 @@
+# Art. 106bis. Échanges
+
+Les actes d’échange proprement dits, relatifs à un remodelage du parcellaire ne faisant pas correspondre celui-ci aux lots prévus par le plan d’aménagement particulier « nouveau quartier » ou le plan de lotissement, ainsi que tous les actes et formalités exclusivement destinés à préparer ou à exécuter ces actes d’échange, sont exempts de tous droits de timbre, d’enregistrement et d’hypothèques, à condition que les actes portent la mention expresse qu’ils sont faits par application de la présente loi.
+
+Néanmoins, lorsque les actes d’échange donnent lieu à des retours ou plus-values, les retours et plus-values donnent ouverture aux droits d’enregistrement au taux fixé au chapitre Ier, paragraphe IX, de l’annexe de la loi modifiée du 23 décembre 1913 concernant la révision de la législation qui régit les impôts dont le recouvrement est attribué à l’administration de l’enregistrement et des domaines, et aux droits de transcription au taux fixé au chapitre II, paragraphe III, de l’annexe de la loi précitée du 23 décembre 1913.

@@ -1,3 +1,7 @@
-# Art. 51. Avis sur les nouvelles réclamations
+# Art. 51. Des frais d’exécution et des demandes d’indemnisation
 
-Les réclamations contre le vote définitif du conseil communal, dans la mesure où celui-ci a apporté des modifications à sa déclaration initiale, sont soumises par le ministre à la commission d’aménagement qui doit émettre son avis dans les trois mois de la réception du dossier.
+Les frais se rapportant aux opérations de remembrement, les frais de l’acte de remembrement, y compris les frais des expéditions et des formalités hypothécaires, les frais d’études, les frais d’exécution relatifs à la voirie et aux équipements publics et, le cas échéant, relatifs à l’élaboration du projet d’exécution et de la convention de mise en œuvre, définis aux articles 35 et 36, sont avancés soit par l’État, si le ministre a ordonné l’élaboration d’un projet de remembrement à sa propre initiative, soit par la commune ou par le ou les propriétaires, qui ont fait la demande auprès du ministre, conformément à l’article 44. Ces frais sont récupérés par répartition entre les propriétaires proportionnellement à la valeur des fonds apportés. Ces frais sont récupérés moyennant la conclusion d’une convention entre les personnes qui ont avancé les frais d’exécution et les autres propriétaires et compte tenu de l’indice des prix à la consommation national.
+
+En l’absence d’une convention prévue à l’alinéa 1er, aucune autorisation de construire, telle que prévue à l’article 37, ne peut être délivrée pour les nouvelles parcelles attribuées aux propriétaires, qui ne se sont pas acquittés des frais d’exécution.
+
+Par dérogation au régime de droit commun, les demandes d’indemnisation en rapport avec les servitudes découlant d’un projet ou plan de remembrement sont prescrites cinq ans après l’entrée en vigueur du plan de remembrement qui les a créées.

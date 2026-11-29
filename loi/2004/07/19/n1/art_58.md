@@ -1,3 +1,5 @@
-# Art. 58. Justification
+# Art. 58. Approbation gouvernementale et avis du Conseil d’État
 
-Avec la déclaration de zone à restructurer la commune présente les documents prévus à l’article 45 de la présente loi ainsi qu’un mémoire décrivant tant l’accompagnement social à prévoir pour les habitants du quartier que les solutions à prévoir pour garantir soit leur relogement temporaire à l’intérieur ou à l’extérieur du quartier pendant la durée des travaux, soit leur relogement définitif à l’intérieur ou à l’extérieur du quartier en fonction de leurs desiderata respectivement des contraintes techniques inhérentes au projet concernant la zone à restructurer concernée.
+À l’expiration de ce délai, le collège des bourgmestre et échevins ou le président du Fonds du logement transmettent les pièces avec les observations éventuelles aux ministres ayant respectivement l’Intérieur et le Logement dans leurs attributions.
+
+Après délibération du Gouvernement en conseil, le dossier complet est transmis au Conseil d’État qui est obligatoirement entendu en son avis.
