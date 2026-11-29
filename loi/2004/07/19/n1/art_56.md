@@ -1,33 +1,9 @@
-# Art. 56. Étude préalable
+# Art. 56. Publication
 
-Avant de procéder à la création d’une zone à restructurer, le collège des bourgmestre et échevins fait effectuer une étude qui devra tenir compte des critères et conditions énoncées à l’article 43.
+Dans les trente jours qui suivent la déclaration visée à l’article 55, le projet est déposé au secrétariat des communes sur le territoire desquelles se trouvent les terrains concernés.
 
-L’étude devra en outre tenir compte des éléments suivants:
+Le public en est informé par voie d’affiches apposées dans la commune de la manière usuelle et par annonce dans au moins quatre quotidiens publiés et imprimés au Grand-Duché de Luxembourg.
 
-- 1. des conditions d’habitat et de travail ainsi que des conditions de sécurité, de salubrité et d’hygiène publiques des personnes habitant ou travaillant dans la zone en question, notamment:
+Conjointement avec cette publication, les propriétaires, nus-propriétaires, usufruitiers et emphytéotes concernés sont avertis par lettre recommandée avec avis de réception qui les informe des dispositions du présent chapitre.
 
-  - a) l’éclairage, l’ensoleillement et l’aération des logements et lieux de travail,
-
-  - b) le degré d’entretien respectivement de vétusté des bâtiments et équipements existants,
-
-  - c) l’accessibilité des terrains,
-
-  - d) les problèmes éventuels résultant du voisinage dans le quartier concerné des fonctions de logement et d’activités économiques,
-
-  - e) le mode et le degré de l’utilisation des sols,
-
-  - f) l’impact éventuel des constructions et exploitations, respectivement d’installations ou d’infrastructures routières et ferroviaires sur le voisinage en ce qui concerne notamment le bruit, la pollution atmosphérique et les vibrations,
-
-  - g) les mesures de rénovation déjà appliquées,
-
-  - h) la présence éventuelle d’éléments du patrimoine architectural.
-
-- 2. de la fonctionnalité de la zone en ce qui concerne notamment:
-
-  - a) les problèmes de circulation,
-
-  - b) les possibilités de stationnement,
-
-  - c) la situation économique de la zone ainsi que sa capacité de développement économique compte tenu de la situation économique communale, régionale voire nationale,
-
-  - d) la viabilisation, l’aménagement d’espaces verts, d’équipements de sport et de loisirs ainsi que d’installations d’intérêts commun compte tenu de l’intérêt social et culturel du quartier pour les zones limitrophes.
+La déclaration et le projet peuvent être consultés par le public à la maison communale dans un délai de trente jours à compter de la publication du dépôt prévu à l’alinéa 2.
