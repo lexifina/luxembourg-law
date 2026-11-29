@@ -1,11 +1,7 @@
-# Art. 45. Justification
+# Art. 45. Publication et dépôt du projet de remembrement
 
-Avec la déclaration de zone de développement la commune présente les documents suivants:
+Le projet de remembrement est envoyé par le ministre par lettre recommandée avec avis de réception au collège des bourgmestre et échevins de la commune sur le territoire de laquelle sont sis les terrains à remembrer.
 
-- a) un plan cadastral de la zone avec indication des sections et numéros cadastraux, des noms et adresses des propriétaires tels qu’ils sont inscrits au cadastre, des noms et adresses des ayants droit;
+Le projet de remembrement est soumis à une enquête publique de trente jours, qui se déroule sur le portail national des enquêtes publiques de l’État du Grand-Duché de Luxembourg. Le public peut prendre inspection à la maison communale du projet de remembrement pendant la période de l’enquête publique.
 
-- b) un mémoire explicatif des motifs de la déclaration de zone de développement avec indications des objectifs visés et des mesures projetées ainsi que des développements escomptés en matière d’habitat, de travail, de mobilité, de récréation et d’espaces verts;
-
-- c) un programme du déroulement de l’opération et en particulier un mémoire explicatif détaillé sur les travaux nécessaires;
-
-- d) un mémoire précisant les mesures d’exécution retenues avec indication le cas échéant des propriétaires susceptibles de faire l’objet de mesures d’expropriation et désignation du titulaire du droit de préemption prévu à l’article 54.
+Les propriétaires des fonds sis à l’intérieur du périmètre du projet de remembrement sont notifiés dans les trois jours à partir de l’envoi du projet de remembrement au collège des bourgmestre et échevins par le ministre de la publication du projet de remembrement sur le portail national des enquêtes publiques de l’État du Grand-Duché de Luxembourg par lettre recommandée avec avis de réception. L’obligation d’informer les propriétaires concernés n’existe que pour autant que le ministre est à même de connaître leur adresse.

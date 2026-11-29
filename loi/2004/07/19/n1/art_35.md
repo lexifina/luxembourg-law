@@ -1,6 +1,6 @@
 # Art. 35. Projet d’exécution du plan d’aménagement particulier «nouveau quartier»
 
-(1) En vue de la réalisation des travaux de voirie et d’équipements publics d’un plan d’aménagement particulier «nouveau quartier», l’initiateur du projet élabore un projet d’exécution.
+(1) En vue de la réalisation des travaux de voirie et d’équipements publics d’un plan d’aménagement particulier «nouveau quartier», un projet d’exécution est élaboré pour l’ensemble ou une partie des fonds concernés par le propriétaire du fonds sur lequel porte le projet ou son mandataire .
 
 On entend par projet d’exécution le ou les documents techniques, écrits ou graphiques, nécessaires à la réalisation des travaux de voirie et d’équipements publics d’un plan d’aménagement particulier «nouveau quartier».
 

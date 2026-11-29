@@ -1,3 +1,3 @@
-# Art. 57. Déclaration
+# Art. 57. Réclamations
 
-Dans le cadre des objectifs définis aux articles 2 et 42 de la présente loi et sur base de l’étude définie à l’article 56 le conseil communal peut procéder par déclaration à la création d’une zone à restructurer.
+Dans le délai de trente jours visé à l’article 56, alinéa 4, les observations et objections contre le projet sont, sous peine de forclusion, présentées par lettre recommandée avec avis de réception au ministre, au collège des bourgmestre et échevins, et au président du Fonds du logement.

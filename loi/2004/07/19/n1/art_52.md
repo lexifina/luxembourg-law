@@ -1,3 +1,3 @@
-# Art. 52. Décision ministérielle
+# Art. 52. Déclaration d’utilité publique
 
-Le ministre statue dans le mois suivant la réception de l’avis de la commission d’aménagement prévu à l’article qui précède sur les réclamations en même temps qu’il décide de l’approbation définitive du vote définitif du conseil communal relatif à la déclaration de zone de développement.
+Si, lors de l’exécution d’un plan d’aménagement, il y a absence d’accord entre les propriétaires concernés, les travaux à exécuter pour la réalisation du projet d’aménagement sont déclarés d’utilité publique par arrêté grand-ducal à la demande de la commune et conformément aux dispositions de la loi modifiée du 15 mars 1979 sur l’expropriation pour cause d’utilité publique.
