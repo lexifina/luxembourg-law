@@ -12,7 +12,7 @@ Chaque article du répertoire contiendra : 1° son numéro ; 2° la date de l’
 
 Chaque acte porté sur ce répertoire devra être annoté de son numéro d’ordre.
 
-Les huissiers présenteront, sous les mêmes sanctions, ce répertoire au visa du receveur de leur résidence, qui le visera et qui énoncera dans son visa le numéro du dernier acte inscrit. Cette présentation aura lieu les 1er , 6,11,16, 21 et 26 de chaque mois.
+Les huissiers présenteront, sous les mêmes sanctions, ce répertoire au visa du receveur de leur résidence, qui le visera et qui énoncera dans son visa le numéro du dernier acte inscrit. Cette présentation aura lieu les 1er , 6, 11, 16, 21 et 26 de chaque mois.
 
 Si le jour fixé pour le visa est un jour férié, le visa sera apposé le lendemain.
 
