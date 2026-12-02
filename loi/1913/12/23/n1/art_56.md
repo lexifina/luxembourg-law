@@ -6,8 +6,8 @@ Dès l’expiration des six semaines accordées par l’art. 13 de la loi du 27 
 
 Ne seront pas admises au passif :
 
-1° toute dette acquittée, si la quittance ne porte une date postérieure au décès ;
+1° toute dette acquittée, si la quittance ne porte une date postérieure au décès;
 
-2° les dettes reconnues par le défunt au profit de ses héritiers, donataires ou légataires, si elles ne sont constatées par actes enregistrés trois mois au moins avant son décès.
+2° les dettes reconnues-par le défunt au profit de ses héritiers, donataires ou légataires, si elles ne sont constatées par actes enregistrés trois mois au moins avant son décès.
 
 Toute dette uniquement reconnue par testament sera considérée comme legs pour la liquidation du droit de succession.
