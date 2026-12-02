@@ -1,6 +1,6 @@
 # Art. 2.
 
-Sont exempts du timbre et du droit d’enregistrement les actes et écrits, à l’exception de ceux judiciaires et extrajudiciaires, dressés pour le compte ou dans l’intérêt de l’Etat.
+Sont exempts du timbre et du droit d’enregistrement les actes et écrits, à l’exception de jeux judiciaires et extrajudiciaires, dressés pour le compte ou dans l’intérêt de l’Etat.
 
 Sont pareillement exempts du timbre et du droit d’enregistrement les actes et écrits, à l’exception de ceux judiciaires et extrajudiciaires, dressés pour le compte ou dans l’intérêt des communes, sections de commune et des établissements publics, se rapportant à un objet autre que l’aliénation ou la location de leurs biens, produits et revenus.
 

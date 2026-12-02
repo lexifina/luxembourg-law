@@ -6,6 +6,6 @@ Les parties seront tenues, dans tous les cas, d’acquitter le droit simple sur 
 
 Les redevables supporteront les frais de l’expertise dans l’hypothèse prévue par l’art. 16 dernier alinéa de la loi du 27 décembre 1817 ; dans tous les autres cas, ces frais ne seront à leur charge que si l’insuffisance constatée excède un huitième du prix ou de la valeur vénale déclarée.
 
-Lorsque le prix, exprimé ou la valeur déclarée n’excédera pas 10.000 fr., l’expertise sera faite par un seul expert nommé par toutes les parties ou, en cas de désaccord, par le président du tribunal et sur simple requête.
+Lorsque le prix exprimé ou la valeur déclarée n’excédera pas 10.000 fr., l’expertise sera faite par un seul expert nommé par toutes les parties ou, en cas de désaccord, par le président du tribunal et sur simple requête.
 
 Les dispositions des art. 18 de la loi du 22 frimaire an VII, 5 de la loi du 27 ventôse an IX et 16 de la loi du 27 décembre 1817 sont abrogées en ce qu’elles ont de contraire à celles du présent article.

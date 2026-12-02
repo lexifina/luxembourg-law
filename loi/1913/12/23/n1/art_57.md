@@ -8,4 +8,4 @@ Le droit ne sera toutefois pas dû sur le montant égal à la part de leur père
 
 En cas de renonciation, l’accroissement au profit d’un héritier en ligne directe sera passible du droit proportionnel de vente prévu par, le § VIII chap. 1er du tarif annexé à la présente loi.
 
-Pour l’application de la loi du 27 décembre 1817 l’adopté ou ses descendants sont assimilés, le premier aux neveux et les seconds aux petits-neveux. Il en est de même pour le beau-père, la belle-mère, le gendre et la bru, jusqu’au jour, du décès de l’époux duquel l’alliance procède, sans laisser d’enfants communs ou de descendants d’eux.
+Pour l’application de la loi du 27 décembre 1817 l’adopté ou ses descendants sont assimilés, le premier aux neveux et les seconds aux petits-neveux. Il en est de même pour le beau-père, la belle-mère, le gendre et la bru, jusqu’au jour du décès de l’époux duquel l’alliance procède, sans laisser d’enfants communs ou de descendants d’eux.
