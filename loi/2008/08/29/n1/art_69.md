@@ -10,4 +10,8 @@
 
 (2) Sans préjudice du paragraphe (1) du présent article, pour le regroupement familial des membres de famille visés à l’article 70, paragraphe (5) le regroupant doit séjourner depuis au moins douze mois sur le territoire luxembourgeois.
 
-(3) Le bénéficiaire d’une protection internationale peut demander le regroupement des membres de sa famille définis à l’article 70. Les conditions du paragraphe (1) qui précède, ne doivent être remplies que si la demande de regroupement familial est introduite après un délai de six mois suivant l’octroi d’une protection internationale.
+(3) Le bénéficiaire d’une protection internationale peut demander le regroupement des membres de sa famille définis à l’article 70. Sans préjudice de l’article 70, paragraphes (4) et (5), point c), le bénéficiaire d’une protection internationale est exempté des conditions prévues au paragraphe (1) si la demande de regroupement familial est introduite endéans le délai de six mois suivant l’octroi de la protection internationale et qu’elle vise les membres de famille suivants :
+
+- a) le conjoint ou le partenaire tel que défini à l’article 70, paragraphe (1), point b), à condition que le mariage ou le partenariat soit antérieur à l’entrée sur le territoire du regroupant ;
+
+- b) les enfants célibataires de moins de dix-huit ans, tels que définis à l’article 70, paragraphe (1), point c).

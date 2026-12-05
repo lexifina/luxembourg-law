@@ -12,7 +12,7 @@
 
 (2) Si le ministre estime que les conditions énumérées sous les points 1 à 4 du paragraphe (1) ne sont pas remplies, il saisit la commission créée à l’article 150 dans les conditions et suivant les modalités déterminées par règlement grand-ducal avant de prendre une décision de refus d’une autorisation de séjour pour travailleur salarié ou d’une autorisation de travail.
 
-(3) Le ministre statue sur la demande complète comportant les informations et documents énumérés par règlement grand-ducal dès que possible et en tout état de cause dans un délai de quatre mois suivant la date de dépôt de la demande. Ce délai peut être prorogé dans des circonstances exceptionnelles liées à la complexité de l’examen de la demande. La décision est notifiée par écrit au demandeur.
+(3) Le ministre statue sur la demande comportant les informations et documents énumérés par règlement grand-ducal dès que possible et en tout état de cause dans un délai de quatre-vingt-dix jours à compter de la date d’introduction de la demande complète. Ce délai peut être prorogé d’une période supplémentaire de trente jours, dans des circonstances exceptionnelles et dûment justifiées liées à la complexité de l’examen de la demande, au moyen d’une communication adressée au demandeur. La décision est notifiée par écrit au demandeur.
 
 En cas d’absence de décision dans le délai prévu à l’alinéa premier, le demandeur peut considérer sa demande comme rejetée et se pourvoir devant le tribunal administratif, conformément à la loi modifiée du 7 novembre 1996 portant organisation des juridictions de l’ordre administratif.
 
