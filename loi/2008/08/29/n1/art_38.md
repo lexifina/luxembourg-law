@@ -16,8 +16,6 @@ Sous réserve de l’application des conditions de l’article 34, paragraphes (
 
   - f) membre de famille;
 
-  - g) investisseur;
-
   - h) sinon pour des raisons d’ordre privé ou particulier, ou
 
 - 2. il est muni d’une autorisation de séjour de résident de longue durée.
