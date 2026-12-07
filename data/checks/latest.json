@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:30:59Z",
+ "generated": "2026-12-07T05:20:37Z",
  "latest": {
   "legilux|luxembourg/national/acts": {
    "attempt": 1,
@@ -10,42 +10,42 @@
     "method": "Legilux's HTML of the version each act's Text: trailer names (legilux.public.lu/filestore/.../fr/html; the check and verify read its XML), its hidden parts (struck-through text, modification markers) left out: every line of the act's files, letters and digits, found on the page: whole, or without a list number build.py writes from the list's symbol, or in parts split at colons and quotation marks, or 4 in 5 of its runs of four words (the page numbers a quoted provision's items, which build.py writes on one line without their numbers)",
     "rows": [
      {
-      "id": "eli/etat/leg/loi/2011/04/08/n2",
-      "lines": "4297 of 4299",
+      "id": "eli/etat/leg/loi/1996/12/24/n3",
+      "lines": "18 of 18",
+      "published": false,
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1996/12/24/n3/jo/fr/html/eli-etat-leg-loi-1996-12-24-n3-jo-fr-html.html",
+      "verdict": "match_new"
+     },
+     {
+      "id": "eli/etat/leg/loi/2000/12/22/n5",
+      "lines": "828 of 830",
       "missing": [
-       "lesprixetlestarifssontobligatoirementindiquéseneuro",
-       "2insérezvotrenomvotreadressegéographiquevotrenumérodetéléphoneetvotreadresseélec"
+       "12acollectionsetspécimensprovenantdecollectionsdezoologiedebotaniquedeminéralogi",
+       "bcollectionsprésentantunintérêthistoriquepaléontologiqueethnographiqueounumismat"
       ],
-      "published": true,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/html/eli-etat-leg-code-consommation-20261120-fr-html.html",
+      "published": false,
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/2000/12/22/n5/jo/fr/html/eli-etat-leg-loi-2000-12-22-n5-jo-fr-html.html",
       "verdict": "match_neither"
      },
      {
-      "id": "eli/etat/leg/loi/1907/08/08/n1",
-      "lines": "49 of 49",
+      "id": "eli/etat/leg/loi/2021/12/17/a908",
+      "lines": "196 of 196",
       "published": false,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1907/08/08/n1/jo/fr/html/eli-etat-leg-loi-1907-08-08-n1-jo-fr-html.html",
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/2021/12/17/a908/jo/fr/html/eli-etat-leg-loi-2021-12-17-a908-jo-fr-html.html",
       "verdict": "match_new"
      },
      {
-      "id": "eli/etat/leg/loi/1970/08/04/n2",
-      "lines": "9 of 9",
+      "id": "eli/etat/leg/loi/1976/11/30/n2",
+      "lines": "2 of 2",
       "published": false,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1970/08/04/n2/jo/fr/html/eli-etat-leg-loi-1970-08-04-n2-jo-fr-html.html",
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1976/11/30/n2/jo/fr/html/eli-etat-leg-loi-1976-11-30-n2-jo-fr-html.html",
       "verdict": "match_new"
      },
      {
-      "id": "eli/etat/leg/loi/1876/01/10/n4",
-      "lines": "4 of 4",
+      "id": "eli/etat/leg/loi/1992/08/10/n2",
+      "lines": "8 of 8",
       "published": false,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1876/01/10/n4/jo/fr/html/eli-etat-leg-loi-1876-01-10-n4-jo-fr-html.html",
-      "verdict": "match_new"
-     },
-     {
-      "id": "eli/etat/leg/loi/1876/05/06/n9",
-      "lines": "4 of 4",
-      "published": false,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1876/05/06/n9/jo/fr/html/eli-etat-leg-loi-1876-05-06-n9-jo-fr-html.html",
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1992/08/10/n2/jo/fr/html/eli-etat-leg-loi-1992-08-10-n2-jo-fr-html.html",
       "verdict": "match_new"
      }
     ],
@@ -53,7 +53,7 @@
     "unread": 0
    },
    "census": {
-    "checked": 990,
+    "checked": 989,
     "current": 6894,
     "gone": 0,
     "held": 6918,
@@ -64,15 +64,11 @@
     "repo": 6918,
     "source_in_scope": 8081
    },
-   "check_id": "lu-legilux-20261206T050457Z",
-   "commits": {
-    "count": 2,
-    "from": "e0f64432e18b0ef736f185ebfcd620718c48b436",
-    "to": "f4644504c75474b4deb43479af0654c11bc08122"
-   },
+   "check_id": "lu-legilux-20261207T050245Z",
+   "commits": null,
    "corpus": "luxembourg/national/acts",
    "error": null,
-   "finished": "2026-12-06T05:30:55Z",
+   "finished": "2026-12-07T05:20:34Z",
    "flags": [
     {
      "detail": "10 laws at Legilux are not here with no reason found",
@@ -81,6 +77,10 @@
     {
      "detail": "1 laws new or changed at Legilux over 7 days ago are not here yet",
      "flag": "publish-lag"
+    },
+    {
+     "detail": "1 of 989 texts differ from the source",
+     "flag": "verify-differ"
     },
     {
      "detail": "1 of 5 read again by a second route disagree",
@@ -92,28 +92,24 @@
    "outcome": "anomaly",
    "published": {
     "added": [],
-    "changed": [
-     "eli/etat/leg/loi/2011/04/08/n2"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 1025,
+   "requests": 1015,
    "runner": "lawwatch luxembourg (3fdee83f1d)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "eli/etat/leg/loi/2026/11/18/a580"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-03",
    "source": "legilux",
-   "started": "2026-12-06T05:04:57Z",
+   "started": "2026-12-07T05:02:45Z",
    "unexplained": 10,
    "update": {
     "added": 0,
-    "corrected": 2,
+    "corrected": 1,
     "failed": 5,
     "held": 3,
     "in-force-later": 0,
@@ -124,15 +120,17 @@
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [],
+    "examples": [
+     "eli/etat/leg/loi/1790/08/16/n1 (etat/leg/loi/1790/08/16/n1/jo): 99 file(s) differ, e.g. art_du_même_jour_16_août_1790.md"
+    ],
     "held": 6918,
-    "method": "the XML of the version each held act's Text: trailer names, read again from Legilux's file store (legilux.public.lu/filestore, 1002 reads this check, 1 s apart), rendered by the act's own builder (wave3, build_bulk, build.py), and compared with the act's files at the tip of main, git blob by git blob (the two history acts article by article, letters and digits); a rotating sweep reads every held act within 7 days (989 of 6918 this check), with the acts this check wrote (1); a text that differs is corrected by the next check's update (Kind: correction)",
-    "ok": true,
+    "method": "the XML of the version each held act's Text: trailer names, read again from Legilux's file store (legilux.public.lu/filestore, 1000 reads this check, 1 s apart), rendered by the act's own builder (wave3, build_bulk, build.py), and compared with the act's files at the tip of main, git blob by git blob (the two history acts article by article, letters and digits); a rotating sweep reads every held act within 7 days (989 of 6918 this check), with the acts this check wrote (0); a text that differs is corrected by the next check's update (Kind: correction)",
+    "ok": false,
     "swept": 989,
     "unread": 0,
-    "versions_checked": 990,
-    "versions_differ": 0,
-    "written": 1
+    "versions_checked": 989,
+    "versions_differ": 1,
+    "written": 0
    }
   }
  },
