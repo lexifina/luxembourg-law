@@ -6,13 +6,13 @@
 
 Comment global-law surveille chaque pays : [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Cette page fait de même pour Luxembourg seulement : chaque lecture d’une source officielle, sa date et ce qui en est ressorti (actes ajoutés, modifiés et retirés). La forme lisible par machine est dans [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), dans `git log` sous forme de commits `Kind: check`, et mois par mois dans [checks/](checks/).
 
-**Dernière vérification :** 2026-12-09 15:17 UTC, Données ouvertes de Legilux (Journal officiel et textes consolidés) : 1016 adresses lues ; 0 ajoutés, 1 modifiés, 0 retirés ; changements constatés, signalés ; 48 non publiés, dont 12 sans motif. Signalements: `unexplained-gap`, `publish-lag`.
+**Dernière vérification :** 2026-12-10 05:21 UTC, Données ouvertes de Legilux (Journal officiel et textes consolidés) : 1017 adresses lues ; 1 ajoutés, 0 modifiés, 0 retirés ; changements constatés, signalés ; 49 non publiés, dont 12 sans motif. Signalements: `unexplained-gap`, `publish-lag`.
 
 ## Sources
 
 | Source | Dossiers | Fréquence | Dernière vérification réussie | Dernier résultat | État |
 | --- | --- | --- | --- | --- | --- |
-| [Données ouvertes de Legilux (Journal officiel et textes consolidés)](https://data.legilux.public.lu/) | `constitution/`, `loi/`, `memorial-b/loi/`, `data/actes/loi.csv` | chaque jour | 2026-12-09 15:17 UTC | changements constatés, signalés | surveillée: le canal de données ouvertes (CC BY 4.0) dont le dépôt est tiré ; le site web n’est pas parcouru |
+| [Données ouvertes de Legilux (Journal officiel et textes consolidés)](https://data.legilux.public.lu/) | `constitution/`, `loi/`, `memorial-b/loi/`, `data/actes/loi.csv` | chaque jour | 2026-12-10 05:21 UTC | changements constatés, signalés | surveillée: le canal de données ouvertes (CC BY 4.0) dont le dépôt est tiré ; le site web n’est pas parcouru |
 | [Juridictions judiciaires sur data.public.lu (Administration judiciaire) : Cour de cassation](https://data.public.lu/fr/datasets/cour-de-cassation-1/) | `jurisprudence/` | — | — | — | en pause: la jurisprudence attendra que la législation soit entièrement surveillée |
 | [Avis du Conseil d’État sur data.public.lu](https://data.public.lu/fr/datasets/avis-du-conseil-detat/) | `avis/` | — | — | — | en pause: avis sur des projets, pas du droit : ils attendront, comme la jurisprudence, que la législation soit entièrement surveillée |
 | [Chambre des Députés sur data.public.lu : projets et propositions de loi](https://data.public.lu/fr/organizations/627e56d3a9bc6b2dd946a3ea/) | `data/chambre/` | — | — | — | en pause: projets de loi, pas du droit : ils attendront, comme la jurisprudence, que la législation soit entièrement surveillée |
@@ -21,6 +21,7 @@ Comment global-law surveille chaque pays : [global-law monitoring/](https://gith
 
 | Début (UTC) | Source | Lues | Ajoutés | Modifiés | Retirés | Non publiés (sans motif) | Résultat | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-10 05:02](checks/2026-12.md#lu-legilux-20261210t050243z) | legilux | 1017 | 1 | 0 | 0 | 49 (12) | changements constatés, signalés `unexplained-gap` `publish-lag` | — |
 | [2026-12-09 14:58](checks/2026-12.md#lu-legilux-20261209t145843z) | legilux | 1016 | 0 | 1 | 0 | 48 (12) | changements constatés, signalés `unexplained-gap` `publish-lag` | — |
 | [2026-12-08 05:02](checks/2026-12.md#lu-legilux-20261208t050243z) | legilux | 1015 | 2 | 2 | 0 | 48 (12) | changements constatés, signalés `unexplained-gap` `publish-lag` | — |
 | [2026-12-07 05:02](checks/2026-12.md#lu-legilux-20261207t050245z) | legilux | 1015 | 0 | 0 | 0 | 46 (10) | changements constatés, signalés `unexplained-gap` `publish-lag` `verify-differ` `audit-disagrees` | — |
