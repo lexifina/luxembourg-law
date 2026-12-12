@@ -1,55 +1,47 @@
 {
- "generated": "2026-12-11T05:25:47Z",
+ "generated": "2026-12-12T05:23:46Z",
  "latest": {
   "legilux|luxembourg/national/acts": {
    "attempt": 1,
    "audit": {
-    "match_neither": 2,
-    "match_new": 3,
+    "match_neither": 0,
+    "match_new": 5,
     "match_old": 0,
     "method": "Legilux's HTML of the version each act's Text: trailer names (legilux.public.lu/filestore/.../fr/html; the check and verify read its XML), its hidden parts (struck-through text, modification markers) left out: every line of the act's files, letters and digits, found on the page: whole, or without a list number build.py writes from the list's symbol, or in parts split at colons and quotation marks, or 4 in 5 of its runs of four words (the page numbers a quoted provision's items, which build.py writes on one line without their numbers)",
     "rows": [
      {
-      "id": "eli/etat/leg/loi/1879/06/18/n1",
-      "lines": "2436 of 2439",
-      "missing": [
-       "none2abrogél6avril1881",
-       "none3abrogél6avril1881",
-       "none5et6abrogésl26février1965etl15mars1983"
-      ],
-      "published": true,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/code/penal/20261211/fr/html/eli-etat-leg-code-penal-20261211-fr-html.html",
-      "verdict": "match_neither"
-     },
-     {
-      "id": "eli/etat/leg/loi/1997/07/27/n6",
-      "lines": "122 of 123",
-      "missing": [
-       "avantdentrerenfonctionslesmembresdelacourprêtentlesermentsuivant"
-      ],
+      "id": "eli/etat/leg/loi/2000/12/22/n4",
+      "lines": "107 of 107",
       "published": false,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1997/07/27/n6/consolide/20250728/fr/html/eli-etat-leg-loi-1997-07-27-n6-consolide-20250728-fr-html.html",
-      "verdict": "match_neither"
-     },
-     {
-      "id": "eli/etat/leg/loi/1889/01/02/n2",
-      "lines": "6 of 6",
-      "published": false,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1889/01/02/n2/jo/fr/html/eli-etat-leg-loi-1889-01-02-n2-jo-fr-html.html",
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/2000/12/22/n4/jo/fr/html/eli-etat-leg-loi-2000-12-22-n4-jo-fr-html.html",
       "verdict": "match_new"
      },
      {
-      "id": "eli/etat/leg/loi/1913/06/18/n1",
-      "lines": "9 of 9",
+      "id": "eli/etat/leg/loi/1946/05/10/n1",
+      "lines": "2 of 2",
       "published": false,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1913/06/18/n1/jo/fr/html/eli-etat-leg-loi-1913-06-18-n1-jo-fr-html.html",
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1946/05/10/n1/jo/fr/html/eli-etat-leg-loi-1946-05-10-n1-jo-fr-html.html",
       "verdict": "match_new"
      },
      {
-      "id": "eli/etat/leg/loi/1981/12/08/n2",
-      "lines": "137 of 137",
+      "id": "eli/etat/leg/loi/1894/06/13/n7",
+      "lines": "2 of 2",
       "published": false,
-      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1981/12/08/n2/consolide/20180701/fr/html/eli-etat-leg-loi-1981-12-08-n2-consolide-20180701-fr-html.html",
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1894/06/13/n7/jo/fr/html/eli-etat-leg-loi-1894-06-13-n7-jo-fr-html.html",
+      "verdict": "match_new"
+     },
+     {
+      "id": "eli/etat/leg/loi/1929/05/03/n1",
+      "lines": "2 of 2",
+      "published": false,
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1929/05/03/n1/jo/fr/html/eli-etat-leg-loi-1929-05-03-n1-jo-fr-html.html",
+      "verdict": "match_new"
+     },
+     {
+      "id": "eli/etat/leg/loi/1986/03/14/n2",
+      "lines": "14 of 14",
+      "published": false,
+      "read": "https://legilux.public.lu/filestore/eli/etat/leg/loi/1986/03/14/n2/jo/fr/html/eli-etat-leg-loi-1986-03-14-n2-jo-fr-html.html",
       "verdict": "match_new"
      }
     ],
@@ -57,7 +49,7 @@
     "unread": 0
    },
    "census": {
-    "checked": 990,
+    "checked": 989,
     "current": 6894,
     "gone": 0,
     "held": 6918,
@@ -68,77 +60,66 @@
     "repo": 6918,
     "source_in_scope": 8085
    },
-   "check_id": "lu-legilux-20261211T050242Z",
-   "commits": {
-    "count": 3,
-    "from": "314bfdbaf045f8f212514cf1fa6f3d841f717529",
-    "to": "cb930210b99f2ba47180756c0944acac80ee2220"
-   },
+   "check_id": "lu-legilux-20261212T050241Z",
+   "commits": null,
    "corpus": "luxembourg/national/acts",
    "error": null,
-   "finished": "2026-12-11T05:25:44Z",
+   "finished": "2026-12-12T05:23:42Z",
    "flags": [
     {
-     "detail": "12 laws at Legilux are not here with no reason found",
+     "detail": "14 laws at Legilux are not here with no reason found",
      "flag": "unexplained-gap"
     },
     {
      "detail": "1 laws new or changed at Legilux over 7 days ago are not here yet",
      "flag": "publish-lag"
-    },
-    {
-     "detail": "2 of 5 read again by a second route disagree",
-     "flag": "audit-disagrees"
     }
    ],
    "gap": 50,
-   "note": "Legilux lists 9,285 laws and the Constitution: 8,085 in force or not yet in force (the census), 1,200 no longer in force (435 in this repository's history, 765 listed in data/actes/loi.csv, 0 neither); not counted as gaps (README: What it does not show): 862 laws in force Legilux has only as scanned Mémorial pages (no XML) and 279 laws in force about named private persons (adopted since 1926), each listed in data/actes/loi.csv with metadata and link, not as text; Legilux's 142,961 acts of other kinds (44,037 Mémorial B publications, 33,396 communal regulations, 15,409 règlements grand-ducaux, 12,816 arrêtés ministériels, ...) are outside this corpus's text (corpus.json: the Constitution and the laws); the repository lists part of them with metadata and link in data/actes/ (PLAN.md); not compared in this check",
+   "note": "Legilux lists 9,285 laws and the Constitution: 8,085 in force or not yet in force (the census), 1,200 no longer in force (435 in this repository's history, 765 listed in data/actes/loi.csv, 0 neither); not counted as gaps (README: What it does not show): 862 laws in force Legilux has only as scanned Mémorial pages (no XML) and 279 laws in force about named private persons (adopted since 1926), each listed in data/actes/loi.csv with metadata and link, not as text; Legilux's 142,979 acts of other kinds (44,052 Mémorial B publications, 33,396 communal regulations, 15,409 règlements grand-ducaux, 12,818 arrêtés ministériels, ...) are outside this corpus's text (corpus.json: the Constitution and the laws); the repository lists part of them with metadata and link in data/actes/ (PLAN.md); not compared in this check",
    "outcome": "anomaly",
    "published": {
     "added": [],
-    "changed": [
-     "eli/etat/leg/loi/1879/06/18/n1"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 1028,
+   "requests": 1022,
    "runner": "lawwatch luxembourg (3fdee83f1d)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "eli/etat/leg/loi/2026/12/08/a597"
-    ],
+    "added": [],
     "changed": [
-     "eli/etat/leg/loi/2010/12/17/n9"
+     "eli/etat/leg/loi/2026/11/26/a588",
+     "eli/etat/leg/loi/2026/11/26/a589"
     ],
     "removed": []
    },
    "snapshot": "2026-12-10",
    "source": "legilux",
-   "started": "2026-12-11T05:02:42Z",
-   "unexplained": 12,
+   "started": "2026-12-12T05:02:41Z",
+   "unexplained": 14,
    "update": {
     "added": 0,
-    "corrected": 2,
+    "corrected": 1,
     "failed": 5,
     "held": 3,
     "in-force-later": 0,
     "out-of-scope": 0,
     "removed": 0,
     "unread": 0,
-    "versions": 2
+    "versions": 1
    },
    "verify": {
     "cycle_days": 7,
     "examples": [],
     "held": 6918,
-    "method": "the XML of the version each held act's Text: trailer names, read again from Legilux's file store (legilux.public.lu/filestore, 1003 reads this check, 1 s apart), rendered by the act's own builder (wave3, build_bulk, build.py), and compared with the act's files at the tip of main, git blob by git blob (the two history acts article by article, letters and digits); a rotating sweep reads every held act within 7 days (989 of 6918 this check), with the acts this check wrote (1); a text that differs is corrected by the next check's update (Kind: correction)",
+    "method": "the XML of the version each held act's Text: trailer names, read again from Legilux's file store (legilux.public.lu/filestore, 1000 reads this check, 1 s apart), rendered by the act's own builder (wave3, build_bulk, build.py), and compared with the act's files at the tip of main, git blob by git blob (the two history acts article by article, letters and digits); a rotating sweep reads every held act within 7 days (989 of 6918 this check), with the acts this check wrote (0); a text that differs is corrected by the next check's update (Kind: correction)",
     "ok": true,
     "swept": 989,
     "unread": 0,
-    "versions_checked": 990,
+    "versions_checked": 989,
     "versions_differ": 0,
-    "written": 1
+    "written": 0
    }
   }
  },
