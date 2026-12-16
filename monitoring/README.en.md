@@ -6,13 +6,13 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Luxembourg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-15 05:20 UTC, Legilux open data (Journal officiel and consolidated texts): 1015 addresses read; 0 added, 0 changed, 0 removed; changes found, flagged; 50 not published, 14 of them with no reason. Flags: `unexplained-gap`, `publish-lag`.
+**Last check:** 2026-12-16 15:08 UTC, Legilux open data (Journal officiel and consolidated texts): 335 addresses read; 2 added, 0 changed, 0 removed; the check failed; 57 not published, 14 of them with no reason. Flags: `unexplained-gap`, `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Legilux open data (Journal officiel and consolidated texts)](https://data.legilux.public.lu/) | `constitution/`, `loi/`, `memorial-b/loi/`, `data/actes/loi.csv` | daily | 2026-12-15 05:20 UTC | changes found, flagged | watched: the open-data channel (CC BY 4.0) the repository is built from; the website is not crawled |
+| [Legilux open data (Journal officiel and consolidated texts)](https://data.legilux.public.lu/) | `constitution/`, `loi/`, `memorial-b/loi/`, `data/actes/loi.csv` | daily | 2026-12-15 05:20 UTC | the check failed | watched: the open-data channel (CC BY 4.0) the repository is built from; the website is not crawled |
 | [Judicial courts on data.public.lu (Administration judiciaire): Cour de cassation](https://data.public.lu/fr/datasets/cour-de-cassation-1/) | `jurisprudence/` | — | — | — | paused: case law waits until legislation is fully monitored |
 | [Conseil d'État opinions on data.public.lu](https://data.public.lu/fr/datasets/avis-du-conseil-detat/) | `avis/` | — | — | — | paused: opinions on bills, not law: they wait, as case law does, until legislation is fully monitored |
 | [Chambre des Députés on data.public.lu: bills](https://data.public.lu/fr/organizations/627e56d3a9bc6b2dd946a3ea/) | `data/chambre/` | — | — | — | paused: bills, not law: they wait, as case law does, until legislation is fully monitored |
@@ -21,6 +21,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 15:02](checks/2026-12.md#lu-legilux-20261216t150235z) | legilux | 335 | 2 | 0 | 0 | 57 (14) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-16 14:02](checks/2026-12.md#lu-legilux-20261216t140237z) | legilux | 336 | 0 | 0 | 0 | 55 (14) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-16 13:02](checks/2026-12.md#lu-legilux-20261216t130236z) | legilux | 335 | 0 | 0 | 0 | 55 (14) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-16 12:02](checks/2026-12.md#lu-legilux-20261216t120235z) | legilux | 336 | 0 | 0 | 0 | 55 (14) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-16 11:02](checks/2026-12.md#lu-legilux-20261216t110235z) | legilux | 336 | 0 | 0 | 0 | 55 (14) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-16 10:02](checks/2026-12.md#lu-legilux-20261216t100235z) | legilux | 335 | 0 | 0 | 0 | 55 (14) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-16 09:02](checks/2026-12.md#lu-legilux-20261216t090237z) | legilux | 335 | 1 | 0 | 0 | 55 (14) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-16 08:02](checks/2026-12.md#lu-legilux-20261216t080235z) | legilux | 335 | 0 | 0 | 0 | 54 (14) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-16 05:02](checks/2026-12.md#lu-legilux-20261216t050239z) | legilux | 337 | 5 | 0 | 0 | 54 (14) | the check failed `unexplained-gap` `publish-lag` | [2](https://github.com/lexifina/luxembourg-law/compare/99e0f29af614...ace8bdfb5538) |
 | [2026-12-15 05:02](checks/2026-12.md#lu-legilux-20261215t050239z) | legilux | 1015 | 0 | 0 | 0 | 50 (14) | changes found, flagged `unexplained-gap` `publish-lag` | — |
 | [2026-12-14 05:02](checks/2026-12.md#lu-legilux-20261214t050239z) | legilux | 1018 | 0 | 0 | 0 | 50 (14) | changes found, flagged `unexplained-gap` `publish-lag` | — |
 | [2026-12-13 05:02](checks/2026-12.md#lu-legilux-20261213t050242z) | legilux | 1022 | 0 | 0 | 0 | 50 (14) | changes found, flagged `unexplained-gap` `publish-lag` `verify-differ` | — |
