@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Luxembourg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-16 15:08 UTC, Legilux open data (Journal officiel and consolidated texts): 335 addresses read; 2 added, 0 changed, 0 removed; the check failed; 57 not published, 14 of them with no reason. Flags: `unexplained-gap`, `publish-lag`.
+**Last check:** 2026-12-17 15:08 UTC, Legilux open data (Journal officiel and consolidated texts): 335 addresses read; 0 added, 0 changed, 0 removed; the check failed; 60 not published, 15 of them with no reason. Flags: `unexplained-gap`, `publish-lag`.
 
 ## Sources
 
@@ -21,6 +21,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-17 15:02](checks/2026-12.md#lu-legilux-20261217t150236z) | legilux | 335 | 0 | 0 | 0 | 60 (15) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-17 14:02](checks/2026-12.md#lu-legilux-20261217t140244z) | legilux | 335 | 1 | 0 | 0 | 60 (15) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-17 13:02](checks/2026-12.md#lu-legilux-20261217t130241z) | legilux | 335 | 0 | 0 | 0 | 59 (15) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-17 12:02](checks/2026-12.md#lu-legilux-20261217t120236z) | legilux | 335 | 0 | 0 | 0 | 59 (15) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-17 11:02](checks/2026-12.md#lu-legilux-20261217t110240z) | legilux | 335 | 0 | 0 | 0 | 59 (15) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-17 10:02](checks/2026-12.md#lu-legilux-20261217t100238z) | legilux | 335 | 0 | 1 | 0 | 59 (15) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-17 09:16](checks/2026-12.md#lu-legilux-20261217t091636z) | legilux | 335 | 0 | 0 | 0 | 59 (15) | the check failed `unexplained-gap` `publish-lag` | — |
+| [2026-12-17 05:02](checks/2026-12.md#lu-legilux-20261217t050241z) | legilux | 335 | 2 | 1 | 0 | 59 (15) | the check failed `unexplained-gap` `publish-lag` | — |
 | [2026-12-16 15:02](checks/2026-12.md#lu-legilux-20261216t150235z) | legilux | 335 | 2 | 0 | 0 | 57 (14) | the check failed `unexplained-gap` `publish-lag` | — |
 | [2026-12-16 14:02](checks/2026-12.md#lu-legilux-20261216t140237z) | legilux | 336 | 0 | 0 | 0 | 55 (14) | the check failed `unexplained-gap` `publish-lag` | — |
 | [2026-12-16 13:02](checks/2026-12.md#lu-legilux-20261216t130236z) | legilux | 335 | 0 | 0 | 0 | 55 (14) | the check failed `unexplained-gap` `publish-lag` | — |
