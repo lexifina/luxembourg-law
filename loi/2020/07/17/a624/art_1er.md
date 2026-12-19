@@ -20,8 +20,6 @@ Au sens de la présente loi, on entend par :
 
   - d) avoir eu un contact en tant que professionnel de la santé ou autre personne, en prodiguant des soins directs à une personne infectée ou, en tant qu’employé de laboratoire, en manipulant des échantillons de Covid-19, sans protection individuelle recommandée ou avec protection défectueuse ;
 
-- 6° « confinement forcé » : le placement sans son consentement d’une personne infectée au sens de l’article 8 dans un établissement hospitalier ou une autre institution, établissement ou structure approprié et équipé ;
-
 - 7° « rassemblement » : la réunion de personnes dans un même lieu sur la voie publique, dans un lieu accessible au public ou dans un lieu privé ;
 
 - 8° « masque » : un masque de protection ou tout autre dispositif permettant de recouvrir le nez et la bouche d’une personne physique.Le port d’une visière ne constitue pas un tel dispositif.
@@ -48,7 +46,7 @@ Au sens de la présente loi, on entend par :
 
 - 19° « service de formation » : tout service qui offre une formation professionnelle à plus de trois personnes en situation de handicap ayant dépassé l’âge scolaire et qui leur procure des connaissances de nature générale ou professionnelle visant une orientation ou une réorientation à la vie professionnelle, et ayant un agrément au sens de la loi modifiée du 8 septembre 1998 réglant les relations entre l’État et les organismes œuvrant dans les domaines social, familial et thérapeutique ;
 
-- 20° « personne vaccinée » : toute personne pouvant se prévaloir d’un certificat de vaccination tel que visé à l’article 3bis et prouvant un schéma vaccinal complet tel que visé au point 23° ;
+- 20° « personne vaccinée » : toute personne pouvant se prévaloir d’un certificat de vaccination tel que visé à l’article 3 bis et prouvant un schéma vaccinal complet tel que visé au point 23° ;
 
 - 21° « personne rétablie » : toute personne pouvant se prévaloir d’un certificat de rétablissement tel que visé à l’article 3ter;
 
@@ -62,10 +60,24 @@ Au sens de la présente loi, on entend par :
 
 - 26° « test autodiagnostique servant au dépistage du virus SARS-CoV-2 » : un test rapide antigénique, qui est autorisé à être utilisé par une personne profane selon les modalités du règlement grand-ducal modifié du 24 juillet 2001 relatif aux dispositifs médicaux de diagnostic in vitro et dont la liste des tests autorisés comme dispositifs d’autodiagnostic est publiée par le ministre ayant la Santé dans ses attributions ;
 
-- 27° « régime Covid check » : régime applicable à des établissements accueillant un public,rassemblements, manifestations ou événements dont l’entrée est exclusivement réservée aux personnes pouvant se prévaloir soit d’un certificat de vaccination tel que visé à l’article 3bis muni d’un code QR, soit d’un certificat de rétablissement tel que visé à l’article 3ter muni d’un code QR, soit d’un certificat de test Covid-19, tel que visé à l’article 3quater, indiquant un résultat négatif et soit muni d’un code QR, soit certifié par l’une des personnes visées à l’article 3quater . Les personnes âgées de moins de douze ans et deux mois sont exemptées de la présentation de ces certificats . Le régime fait l’objet d’une notification préalable par voie électronique à la Direction de la santé et, sauf pour les rassemblements ayant lieu au domicile, d’un affichage visible. Lors de la notification, le périmètre du lieu de la manifestation ou de l’événement doit être déterminé de manière précise et la notification comprend l’indication des dates ou périodes visées.
+- 27° « régime Covid check » : régime applicable à des établissements accueillant un public, rassemblements, manifestations ou événements dont l’entrée est exclusivement réservée aux personnes remplissant les conditions de l’article 1er bis . Le régime fait l’objet d’une notification préalable par voie électronique à la Direction de la santé et, sauf pour les rassemblements ayant lieu au domicile, d’un affichage visible. Sont exemptés d’une telle notification, les établissements ou les activités qui sont obligatoirement soumis au régime Covid check. Lors de la notification, le périmètre du lieu de la manifestation ou de l’événement doit être déterminé de manière précise et la notification comprend l’indication des dates ou périodes visées. Le personnel et l’exploitant des établissements ainsi que le personnel des organisateurs de rassemblements, manifestations ou événements de même que l’organisateur sont soumis aux obligations de l’article 3septies. En cas de contrôle, la preuve de la notification peut se faire au moyen d’une copie de l’avis d’envoi du formulaire de notification.
+
+- En cas d’application du régime Covid check, l’exploitant de l’établissement ou l’organisateur du rassemblement, de la manifestation ou de l’événement est tenu de demander une pièce d’identité à la personne qui lui présente un certificat tel que visé à l’article 3bis, 3ter ou 3 quater afin de s’assurer que l’identité mentionnée sur le certificat présenté et celle figurant sur la pièce d’identité sont identiques. Si la personne refuse ou est dans l’impossibilité de présenter un certificat et de justifier, sur demande de l’exploitant ou de l’organisateur, son identité, elle ne pourra pas accéder à l’établissement ou à l’événement concerné. L’exploitant ou l’organisateur peut faire exécuter les vérifications prévues au présent paragraphe par un ou plusieurs de ses salariés, ou les déléguer à un ou plusieurs prestataires externes.
+
+- Pour faciliter les vérifications effectuées dans le cadre du Covid check, tout exploitant ou organisateur peut tenir une liste des personnes vaccinées ou rétablies lorsque celles-ci accèdent régulièrement à un établissement donné ou participent régulièrement à des activités ou événements soumis au régime Covid check. L’inscription sur cette liste doit être volontaire. Cette liste ne peut contenir que le nom des personnes vaccinées ou rétablies, et la durée de validité des certificats tels que visés aux articles 1er bis . Les personnes qui sont inscrites sur la liste précitée peuvent demander à voir retirer leur nom de ladite liste à tout moment sans aucune explication ou justification. La durée de validité de cette liste ne peut dépasser la durée de validité de la présente loi. À l’expiration de la durée de la présente loi, la liste est détruite. L’exploitant ou l’organisateur peut déléguer la tenue de cette liste à un ou plusieurs de ses salariés ou à un ou plusieurs prestataires externes. Seul l’exploitant, l’organisateur ou les personnes chargées de la tenue de ladite liste peuvent accéder à son contenu.
 
 - 28° « code QR » : un mode de stockage et de représentation de données dans un format visuel lisible au moyen de l’application mobile GouvCheck ou CovidCheck permettant de vérifier en temps réel l’authenticité des données stockées.
 
 - 29° « règlement (UE) 2021/953 » : le règlement (UE) du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19.
 
 - 30° règlement (CE) n° 726/2004 » : le règlement (CE) du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures de l’Union pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments.
+
+- « 31° « salariés » : les salariés tels que définis à l’article L. 121-1 et les salariés intérimaires tels que définis à l’article L.131-1 du Code du travail, ainsi que les stagiaires, les apprentis et les élèves et étudiants occupés pendant les vacances scolaires ;
+
+- 32° « agents publics » : les fonctionnaires, employés et salariés de l’État et les fonctionnaires, employés et salariés communaux ;
+
+- 33° « travailleurs indépendants » : les travailleurs indépendants tels que définis à l’article 1er, point 4), du Code de la sécurité sociale ;
+
+- 34° « pièce d’identité » : tout document officiel muni d’une photographie de nature à établir l’identité d’une personne.
+
+- 35° « vaccination de rappel » : administration d’une dose supplémentaire de vaccin Covid-19 après un schéma vaccinal complet.
