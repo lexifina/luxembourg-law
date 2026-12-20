@@ -14,7 +14,7 @@
 
 - d) les distributeurs visés aux lettres b) et c) ont l’obligation de remettre les DEEE :
 
-  - i. pour autant que les quantités y sont admissibles, aux points de collecte séparée faisant partie des infrastructures dont il est question au point a) ou dans les dispositifs visés à l’article 13, paragraphe 7, de la loi du 21 mars 2012 ;
+  - i. pour autant que les quantités y sont admissibles, aux points de collecte séparée faisant partie des infrastructures dont il est question au point a) ;
 
   - ii. dans toute infrastructure mise en place par les producteurs de produits ou les tiers agissant pour leur compte.
 

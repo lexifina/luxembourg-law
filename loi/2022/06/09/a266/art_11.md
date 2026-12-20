@@ -6,8 +6,6 @@
 
 Les activités préliminaires comme le tri et le stockage préalables à la valorisation ne sont pas comptabilisées pour la réalisation de ces objectifs.
 
-(3) En vue de calculer ces objectifs, les producteurs de produits ou les tiers agissant pour le compte de ces producteurs, consignent ou font consigner dans des registres le poids des DEEE, de leurs composants, matériaux ou substances lorsqu’ils quittent le centre de collecte, lorsqu’ils entrent dans les installations de traitement et lorsqu’ils les quittent et lorsqu’ils entrent dans l’installation de valorisation, l’installation de recyclage ou l’installation de préparation à la réutilisation, en distinguant les divers modes de traitement.
+(3) En vue de calculer ces objectifs, les producteurs de produits ou les tiers agissant pour le compte de ces producteurs consignent ou font consigner dans des registres le poids des DEEE, de leurs composants, matériaux ou substances lorsqu’ils quittent le centre de collecte, lorsqu’ils entrent dans les installations de traitement et lorsqu’ils les quittent, en distinguant les divers modes de traitement.
 
-Le poids des produits et des matériaux qui quittent l’installation de valorisation, l’installation de recyclage ou l’installation de préparation à la réutilisation est consigné dans des registres.
-
-(4) Des accords environnementaux encouragent, le cas échéant, la mise au point de nouvelles technologies de valorisation, de recyclage et de traitement.
+(4) Des accords environnementaux encouragent, le cas échéant, la mise au point ou l’utilisation de nouvelles technologies de valorisation, de recyclage et de traitement.
