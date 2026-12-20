@@ -9,7 +9,7 @@ Comment global-law mesure l’actualité de chaque pays : [global-law FRESHNESS.
 ### Données ouvertes de Legilux (Journal officiel et textes consolidés) · `luxembourg/national/acts`
 
 - Dernière lecture de la source officielle, chaque acte de ce dépôt comparé à elle : **2026-12-15 05:20 UTC**.
-- Actes dans ce dépôt : 6 919 ; à jour par rapport à la source : 6 895 ; modifiés à la source depuis la version d’ici : 24 ; plus à la source : 0.
-- Non publiés : 70 (la source n’a pas encore publié son texte: 18, hors du champ de ce dépôt: 3, modifié à la source depuis la version d’ici: 1, retenu par une vérification: 3, une étape a échoué: 5, en vigueur plus tard: 22, ?: 18) ; sans motif : 18.
+- Actes dans ce dépôt : 6 918 ; à jour par rapport à la source : 6 894 ; modifiés à la source depuis la version d’ici : 24 ; plus à la source : 0.
+- Non publiés : 70 (la source n’a pas encore publié son texte: 18, hors du champ de ce dépôt: 3, modifié à la source depuis la version d’ici: 1, retenu par une vérification: 3, une étape a échoué: 5, en vigueur plus tard: 19, ?: 21) ; sans motif : 21.
 
 En détail : [monitoring/](monitoring/README.md). Pour les programmes : [data/checks/latest.json](data/checks/latest.json).
