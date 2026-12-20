@@ -12,4 +12,4 @@ Ces inspections portent au minimum sur :
 
 (2) Les transferts d’EEE usagés suspectés d’être des DEEE sont effectués conformément aux exigences minimales prescrites à l’annexe III. L’Administration de l’environnement contrôle ces transferts à cet égard.
 
-(3) Sans préjudice des paragraphes 1er et 2, les dépenses correspondant aux analyses et inspections appropriées précitées, y compris les coûts de stockage, sont à la charge des personnes organisant le transfert d’EEE usagés suspectés d’être des DEEE ou, le cas échéant, des producteurs de produits ou des tiers agissant pour le compte des producteurs de produits.
+(3) Sans préjudice des paragraphes 1er et 2, les dépenses correspondant aux analyses et inspections appropriées précitées, y compris les coûts de stockage, sont à la charge des personnes organisant le transfert d’EEE usagés suspectés d’être des DEEE ou, le cas échéant, des producteurs de produits, des tiers agissant pour le compte des producteurs de produits ou des opérateurs de gestion des déchets qu’ils ont mandatés .

@@ -1,8 +1,6 @@
 # Art. 14. Informations pour les utilisateurs et consommateurs
 
-(1) Les producteurs de produits informent les acheteurs d’EEE au point de vente, à proximité immédiate des produits en question, des coûts de la collecte, du transport et du traitement et de l’élimination respectueux de l’environnement. Les coûts mentionnés n’excèdent pas la meilleure estimation disponible des coûts réellement supportés.
-
-Cette information doit englober la modulation prévue à l’article 19, paragraphe 11, alinéa 4 de la loi du 21 mars 2012.
+(1) Sur demande, les producteurs de produits et les distributeurs, chacun en ce qui le concerne, informent les acheteurs d’EEE lors de la vente, des coûts de la collecte, du transport, du traitement et de l’élimination des DEEE respectueux de l’environnement. Les coûts mentionnés n’excèdent pas la meilleure estimation disponible des coûts réellement supportés.
 
 (2) Les utilisateurs d’EEE dans les ménages obtiennent de la part respectivement des producteurs de produits, des distributeurs et de l’administration de l’environnement les informations nécessaires suivantes :
 
@@ -18,7 +16,7 @@ Cette information doit englober la modulation prévue à l’article 19, paragra
 
 (3) Les producteurs de produits sont tenus de sensibiliser les consommateurs à faciliter le processus de réemploi des EEE et à participer à la reprise et à la collecte séparée des DEEE et de faciliter le processus de préparation à la réutilisation, de valorisation et d’élimination. Cette information doit comporter les consignes pour respecter un stockage et un transport préservant jusqu’au lieu de collecte.
 
-(4) Pour réduire au minimum l’élimination des DEEE avec les déchets municipaux non triés et faciliter leur collecte séparée, les producteurs de produits apposent sur les EEE mis sur le marché d’une manière adéquate le symbole figurant à l’annexe IX de la directive 2012/19/UE précitée telle que modifiée par acte délégué de la Commission européenne pris en conformité des articles 19 et 20 de cette directive. Dans des cas exceptionnels où cela s’avère nécessaire en raison de la taille ou de la fonction du produit, ce symbole est imprimé sur l’emballage, sur la notice d’utilisation et sur le certificat de garantie de l’EEE concerné.
+(4) Pour réduire au minimum l’élimination des DEEE avec les déchets municipaux non triés et faciliter leur collecte séparée, les producteurs de produits apposent sur les EEE mis sur le marché d’une manière adéquate le symbole figurant à l’annexe IX de la directive 2012/19/UE précitée telle que modifiée par acte délégué de la Commission européenne pris en conformité des articles 19 et 20 de cette directive conformément à la norme européenne EN 50419:2022. Dans des cas exceptionnels où cela s’avère nécessaire en raison de la taille ou de la fonction du produit, ce symbole est imprimé sur l’emballage, sur la notice d’utilisation et sur le certificat de garantie de l’EEE concerné.
 
 (5) Pour faciliter la préparation en vue de la réutilisation et le traitement adéquat et respectueux de l’environnement des DEEE, notamment l’entretien, l’amélioration, la remise en état et le recyclage, les informations fournies par les producteurs de produits conformément à l’article 15, paragraphe 1er, sont également mises à disposition des utilisateurs.
 
