@@ -6,7 +6,7 @@
 
 Comment global-law surveille chaque pays : [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Cette page fait de même pour Luxembourg seulement : chaque lecture d’une source officielle, sa date et ce qui en est ressorti (actes ajoutés, modifiés et retirés). La forme lisible par machine est dans [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), dans `git log` sous forme de commits `Kind: check`, et mois par mois dans [checks/](checks/).
 
-**Dernière vérification :** 2026-12-21 15:08 UTC, Données ouvertes de Legilux (Journal officiel et textes consolidés) : 335 adresses lues ; 2 ajoutés, 1 modifiés, 0 retirés ; la vérification a échoué ; 77 non publiés, dont 24 sans motif. Signalements: `unexplained-gap`, `publish-lag`.
+**Dernière vérification :** 2026-12-22 15:09 UTC, Données ouvertes de Legilux (Journal officiel et textes consolidés) : 335 adresses lues ; 0 ajoutés, 0 modifiés, 0 retirés ; la vérification a échoué ; 83 non publiés, dont 35 sans motif. Signalements: `unexplained-gap`, `publish-lag`.
 
 ## Sources
 
@@ -21,6 +21,15 @@ Comment global-law surveille chaque pays : [global-law monitoring/](https://gith
 
 | Début (UTC) | Source | Lues | Ajoutés | Modifiés | Retirés | Non publiés (sans motif) | Résultat | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:02](checks/2026-12.md#lu-legilux-20261222t150234z) | legilux | 335 | 0 | 0 | 0 | 83 (35) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
+| [2026-12-22 14:02](checks/2026-12.md#lu-legilux-20261222t140238z) | legilux | 335 | 0 | 0 | 0 | 83 (35) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
+| [2026-12-22 13:02](checks/2026-12.md#lu-legilux-20261222t130234z) | legilux | 335 | 0 | 0 | 0 | 83 (35) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
+| [2026-12-22 12:02](checks/2026-12.md#lu-legilux-20261222t120234z) | legilux | 335 | 0 | 0 | 0 | 83 (35) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
+| [2026-12-22 11:02](checks/2026-12.md#lu-legilux-20261222t110234z) | legilux | 335 | 0 | 0 | 0 | 83 (35) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
+| [2026-12-22 10:02](checks/2026-12.md#lu-legilux-20261222t100234z) | legilux | 335 | 0 | 2 | 0 | 83 (35) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
+| [2026-12-22 09:02](checks/2026-12.md#lu-legilux-20261222t090234z) | legilux | 341 | 0 | 2 | 0 | 83 (35) | la vérification a échoué `unexplained-gap` `publish-lag` | [3](https://github.com/lexifina/luxembourg-law/compare/0cf8d9b83253...67f431671e14) |
+| [2026-12-22 08:02](checks/2026-12.md#lu-legilux-20261222t080234z) | legilux | 335 | 0 | 9 | 0 | 83 (35) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
+| [2026-12-22 05:02](checks/2026-12.md#lu-legilux-20261222t050238z) | legilux | 338 | 6 | 0 | 0 | 83 (26) | la vérification a échoué `unexplained-gap` `publish-lag` | [2](https://github.com/lexifina/luxembourg-law/compare/1117c5f8cc63...0cf8d9b83253) |
 | [2026-12-21 15:02](checks/2026-12.md#lu-legilux-20261221t150233z) | legilux | 335 | 2 | 1 | 0 | 77 (24) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
 | [2026-12-21 14:02](checks/2026-12.md#lu-legilux-20261221t140238z) | legilux | 335 | 0 | 0 | 0 | 75 (23) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
 | [2026-12-21 13:02](checks/2026-12.md#lu-legilux-20261221t130232z) | legilux | 335 | 0 | 1 | 0 | 75 (23) | la vérification a échoué `unexplained-gap` `publish-lag` | — |
