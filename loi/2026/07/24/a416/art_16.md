@@ -12,11 +12,7 @@
 
 Pour les investissements visés à l’alinéa 1er, point 1°, chaque travail d’assainissement doit faire l’objet d’une demande distincte accompagnée d’une facture distincte.
 
-(2) La procédure de préfinancement consiste dans le versement des montants dus en vertu des articles 3, 6, 10 et 11 directement au demandeur intermédiaire qui les transfère intégralement au demandeur moyennant une réduction du prix de vente final.
-
-Pour les montants dus en vertu des articles 3 et 6, la réduction se fait par rapport au prix de vente final hors taxe sur la valeur ajoutée.
-
-Pour les montants dus en vertu des articles 10 et 11, la réduction se fait par rapport au prix de vente final toutes taxes comprises.
+(2) La procédure de préfinancement consiste dans le versement des montants dus en vertu des articles 3, 6, 10 et 11 directement au demandeur intermédiaire qui les transfère intégralement au demandeur moyennant une réduction du prix de vente final toutes taxes comprises .
 
 (3) Le demandeur intermédiaire soumet la demande à l’Administration de l’environnement moyennant un formulaire et des fiches annexes disponibles sur une plateforme gouvernementale sécurisée qui requiert une authentification forte et qui garantit l’authenticité et la non-répudiation de la démarche de dépôt de la demande et d’importations des données y contenues.
 
