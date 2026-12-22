@@ -14,7 +14,7 @@
 
 - 6° les dispositions du schéma européen de certification de cybersécurité concernant le format ou le contenu des certificats de cybersécurité européens conformément à l’article 54, paragraphe 1er, lettre p), du règlement (UE) n° 2019/881 précité ;
 
-- 7° les dispositions du schéma européen de certification de cybersécurité concernant la période de disponibilité de la documentation technique ou de toutes les autres informations pertinentes qui sont mises à disposition par le fabricant ou le fournisseur de produits TIC, services TIC ou processus TIC, conformément aux articles 53, paragraphe 3, et 54, paragraphe 1er, lettre q), du règlement (UE) n° 2019/881 précité ;
+- 7° les dispositions du schéma européen de certification de cybersécurité concernant la période de disponibilité de la documentation technique ou de toutes les autres informations pertinentes qui sont mises à disposition par le fabricant ou le fournisseur de produits TIC, services TIC, processus TIC ou services de sécurité gérés, conformément aux articles 53, paragraphe 3, et 54, paragraphe 1er, lettre q), du règlement (UE) n° 2019/881 précité ;
 
 - 8° les dispositions du schéma européen de certification de cybersécurité concernant la durée maximale de validité des certificats conformément à l’article 54, paragraphe 1er, lettre r), du règlement (UE) n° 2019/881 précité ;
 
