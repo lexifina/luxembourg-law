@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:08:38Z",
+ "generated": "2026-12-22T15:09:12Z",
  "latest": {
   "legilux|luxembourg/national/acts": {
    "attempt": 9,
@@ -8,21 +8,21 @@
     "current": 6893,
     "gone": 0,
     "held": 6917,
-    "newest_at_source": "eli/etat/leg/loi/2026/12/18/a673",
+    "newest_at_source": "eli/etat/leg/loi/2026/12/18/a683",
     "newest_in_repo": "eli/etat/leg/loi/2026/12/08/a603",
     "out_of_scope": 1141,
     "pending": 24,
     "repo": 6917,
-    "source_in_scope": 8111
+    "source_in_scope": 8117
    },
-   "check_id": "lu-legilux-20261221T150233Z",
+   "check_id": "lu-legilux-20261222T150234Z",
    "commits": null,
    "corpus": "luxembourg/national/acts",
    "error": "IndexError: list index out of range",
-   "finished": "2026-12-21T15:08:35Z",
+   "finished": "2026-12-22T15:09:09Z",
    "flags": [
     {
-     "detail": "24 laws at Legilux are not here with no reason found",
+     "detail": "35 laws at Legilux are not here with no reason found",
      "flag": "unexplained-gap"
     },
     {
@@ -30,8 +30,8 @@
      "flag": "publish-lag"
     }
    ],
-   "gap": 77,
-   "note": "Legilux lists 9,313 laws and the Constitution: 8,111 in force or not yet in force (the census), 1,202 no longer in force (437 in this repository's history, 765 listed in data/actes/loi.csv, 0 neither); not counted as gaps (README: What it does not show): 862 laws in force Legilux has only as scanned Mémorial pages (no XML) and 279 laws in force about named private persons (adopted since 1926), each listed in data/actes/loi.csv with metadata and link, not as text; Legilux's 143,344 acts of other kinds (44,169 Mémorial B publications, 33,479 communal regulations, 15,445 règlements grand-ducaux, 12,928 arrêtés ministériels, ...) are outside this corpus's text (corpus.json: the Constitution and the laws); the repository lists part of them with metadata and link in data/actes/ (PLAN.md); not compared in this check",
+   "gap": 83,
+   "note": "Legilux lists 9,319 laws and the Constitution: 8,117 in force or not yet in force (the census), 1,202 no longer in force (437 in this repository's history, 765 listed in data/actes/loi.csv, 0 neither); not counted as gaps (README: What it does not show): 862 laws in force Legilux has only as scanned Mémorial pages (no XML) and 279 laws in force about named private persons (adopted since 1926), each listed in data/actes/loi.csv with metadata and link, not as text; Legilux's 143,368 acts of other kinds (44,181 Mémorial B publications, 33,479 communal regulations, 15,451 règlements grand-ducaux, 12,930 arrêtés ministériels, ...) are outside this corpus's text (corpus.json: the Constitution and the laws); the repository lists part of them with metadata and link in data/actes/ (PLAN.md); not compared in this check",
    "outcome": "failed",
    "published": {
     "added": [],
@@ -42,19 +42,14 @@
    "runner": "lawwatch luxembourg (3fdee83f1d)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "eli/etat/leg/loi/2026/12/18/a672",
-     "eli/etat/leg/loi/2026/12/18/a673"
-    ],
-    "changed": [
-     "eli/etat/leg/loi/2006/07/31/n2"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-21",
+   "snapshot": "2026-12-22",
    "source": "legilux",
-   "started": "2026-12-21T15:02:33Z",
-   "unexplained": 24,
+   "started": "2026-12-22T15:02:34Z",
+   "unexplained": 35,
    "update": {
     "added": 0,
     "corrected": 1,
