@@ -1,6 +1,6 @@
 # Art. 25.
 
-Le revenu mensuel est fixé à 195,96 euros pour une personne gravement handicapée au sens de l'article 1er, paragraphe 2. Le montant précité correspond au nombre cent de l'indice pondéré du coût de la vie au 1er janvier 1948 et est adapté suivant les modalités applicables aux traitements et pensions des fonctionnaires de l'Etat.
+Le revenu mensuel est fixé à 203,40 euros pour une personne gravement handicapée au sens de l'article 1er, paragraphe 2. Le montant précité correspond au nombre cent de l'indice pondéré du coût de la vie au 1er janvier 1948 et est adapté suivant les modalités applicables aux traitements et pensions des fonctionnaires de l'Etat.
 
 Le montant prévu par le présent article est adapté à l’augmentation du montant forfaitaire de base par adulte et du montant couvrant les frais communs du ménage fixés par la loi du 28 juillet 2018 relative au revenu d’inclusion sociale.
 
