@@ -54,6 +54,8 @@ Le ministre peut, afin de contrôler si les conditions d’octroi de l’aide de
 
   - g) les bénéficiaires du forfait d’éducation et les montants perçus ;
 
+  - h) les bénéficiaires du complément vie chère et les montants perçus ;
+
 - 6° à la Caisse pour l’avenir des enfants, la transmission de l’indication si la personne concernée est attributaire d’une allocation familiale au bénéfice des enfants vivant dans la communauté domestique du demandeur ou bénéficiaire de l’aide ;
 
 - 7° à la Caisse nationale de santé ou à la Caisse de maladie des fonctionnaires et employés publics, la transmission de l’indication si les enfants faisant partie de la communauté domestique bénéficient de la protection liée à l’affiliation à l’assurance-maladie du demandeur ou bénéficiaire de l’aide au titre de l’article 7 du Code de la sécurité sociale ;
