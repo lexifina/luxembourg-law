@@ -1,21 +1,5 @@
 # Art. 2.
 
-(1) Une subvention est accordée par le ministre aux ménages à faible revenu qui ont un ou plusieurs enfants inscrits dans un établissement de l’enseignement secondaire public luxembourgeois, ainsi que les établissements d’enseignement privé sous régime contractuel suivant les programmes de l’enseignement public luxembourgeois.
-
-La subvention pour ménages à faible revenu est destinée à l’acquisition de matériel scolaire et à la participation aux frais d’activités périscolaires et parascolaires.
-
-La subvention pour ménages à faible revenu est calculée en fonction de la composition du ménage, du nombre d’enfants à charge et du revenu mensuel net disponible.
-
-La composition du ménage à prendre en considération pour la détermination de l’aide est celle existant à la date de la demande de subvention.
-
-Le revenu mensuel net disponible à prendre en considération pour le calcul de la subvention est la moyenne arithmétique du revenu net disponible des trois derniers mois qui précèdent la date de la demande, le mois d’août n’étant pas considéré.
-
-Pour les indépendants, le revenu est calculé sur base du certificat le plus récent du bureau d’imposition. Le montant maximum de la subvention est limité à 1.500 euros par année scolaire et par élève.
-
-Le montant peut être versé en deux tranches.
-
-La demande de subvention est à introduire auprès du service psycho-social et d’accompagnement scolaires du lycée dans lequel est inscrit l’élève ou à défaut auprès du Centre.
-
 (2) Une subvention de maintien scolaire est accordée par le ministre aux élèves ayant atteint la majorité :
 
 - 1. inscrits à plein temps ou en formation concomitante dans un établissement de l’enseignement secondaire public luxembourgeois, ainsi que les établissements d’enseignement privé sous régime contractuel suivant les programmes de l’enseignement public luxembourgeois ;
