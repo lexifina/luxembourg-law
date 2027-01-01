@@ -6,7 +6,7 @@ La loi modifiée du 18 décembre 2009 organisant l’aide sociale est modifiée 
 
 - Art. 33bis.
 
-- Les offices sociaux, sur autorisation de leur autorité de tutelle, communiquent, par des procédés informatisés ou non, des données pseudonymisées contenues dans leurs fichiers de données collectées dans le cadre de leurs missions à l'Inspection générale de la sécurité sociale qui peut en disposer aux fins de l'exécution de ses missions telles que décrites à l'article 423, point 4 du Code de la sécurité sociale.
+- Les offices sociaux, sur autorisation de leur autorité de tutelle, communiquent, par des procédés informatisés ou non, des données pseudonymisées contenues dans leurs fichiers de données collectées dans le cadre de leurs missions à l’Inspection générale de la sécurité sociale qui peut en disposer aux fins de l’exécution de ses missions telles que décrites à l’article 423, point 4 du Code de la sécurité sociale.
 
 - 2° L’article 7 est complété par un alinéa 8 qui prend la teneur suivante :
 
@@ -14,4 +14,4 @@ La loi modifiée du 18 décembre 2009 organisant l’aide sociale est modifiée 
 
 - 3° À l’article 23, paragraphe 1er un nouvel alinéa 3 prend la teneur suivante :
 
-- L'État prend entièrement en charge les frais de personnel et les frais de fonctionnement résultant des conventions conclues entre le Gouvernement et l’Office national d’inclusion sociale pour la mise en œuvre du chapitre 3 de la loi du 28 juillet 2018 relative au revenu d'inclusion sociale.
+- L’État prend entièrement en charge les frais de personnel et les frais de fonctionnement résultant des conventions conclues entre le Gouvernement et l’Office national d’inclusion sociale pour la mise en œuvre du chapitre 3 de la loi du 28 juillet 2018 relative au revenu d’inclusion sociale.

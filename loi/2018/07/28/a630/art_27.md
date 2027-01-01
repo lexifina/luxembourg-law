@@ -4,6 +4,6 @@
 
 (2) La notification détermine le montant et le début de la mise en paiement de l’allocation d’inclusion, fait état des éléments de revenu et de fortune ayant été pris en considération et donne les renseignements nécessaires quant à l’assurance maladie-maternité en application de l’article 1er, point 11 du Code de la sécurité sociale.
 
-(3) L'allocation d'inclusion est versée au membre de la communauté domestique désigné comme attributaire sur la demande en obtention du Revis.
+(3) L’allocation d’inclusion est versée au membre de la communauté domestique désigné comme attributaire sur la demande en obtention du Revis.
 
 (4) Est applicable également l’article 437 du Code de la sécurité sociale.

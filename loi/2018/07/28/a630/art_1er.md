@@ -4,8 +4,8 @@
 
 Le revenu d’inclusion sociale, dénommé ci-après « Revis », peut être composé de :
 
-- a) l'allocation d'inclusion, destinée à parfaire la différence entre les montants maxima définis à l'article 5 et la somme des ressources dont la communauté domestique dispose ;
+- a) l’allocation d’inclusion, destinée à parfaire la différence entre les montants maxima définis à l’article 5 et la somme des ressources dont la communauté domestique dispose ;
 
-- b) l'allocation d'activation destinée à soutenir une personne participant à une mesure d'activation définie au chapitre 3.
+- b) l’allocation d’activation destinée à soutenir une personne participant à une mesure d’activation définie au chapitre 3.
 
 (2) La charge des composantes du Revis incombe au Fonds national de solidarité, dénommé ci-après « Fonds ».

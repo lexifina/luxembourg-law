@@ -24,8 +24,8 @@
 
 - k) poursuit des études supérieures ;
 
-- l) est bénéficiaire d'une attestation de prise en charge telle que prévue par l'article 4 de la loi modifiée du 29 août 2008 sur la libre circulation des personnes et l'immigration.
+- l) est bénéficiaire d’une attestation de prise en charge telle que prévue par l’article 4 de la loi modifiée du 29 août 2008 sur la libre circulation des personnes et l’immigration.
 
 (2) Le Fonds peut déroger, pour des raisons tenant à la situation familiale, professionnelle ou de santé dûment documentées et appuyant la demande en obtention du Revis, à l’une des situations visées aux lettres a), b), c), d), e), f), g), h) et i) du paragraphe 1er.
 
-(3) Le Revis n'est pas dû pour le mois au cours duquel les faits énoncés au paragraphe 1er sous a), b), c), d), e), f), g), h) et i) se sont produits et les trois mois subséquents.
+(3) Le Revis n’est pas dû pour le mois au cours duquel les faits énoncés au paragraphe 1er sous a), b), c), d), e), f), g), h) et i) se sont produits et les trois mois subséquents.
