@@ -4,105 +4,105 @@ Le montant de l’allocation familiale s’applique aux enfants y ouvrant droit 
 
 Pour un enfant qui ouvre déjà droit à l’allocation familiale avant l’entrée en vigueur de la présente loi, le montant de l’allocation familiale tel que prévu à l’article 272 du Code de la sécurité sociale se modifie comme suit :
 
-Enfant faisant partie, avant l’entrée en vigueur de la loi, d’un groupe familial de …
+Enfant faisant partie, avant l’entrée en vigueur de la loi, d’un groupe familial de…
 
 Allocation familiale de l’enfant à partir de l’entrée en vigueur de la loi
 
 2 enfants
 
-35,61
+40,26
 
 3 enfants
 
-41,26
+45,91
 
 4 enfants
 
-44,09
+48,74
 
 5 enfants
 
-45,78
+50,43
 
 6 enfants
 
-46,91
+51,56
 
 7 enfants
 
-47,72
+52,37
 
 8 enfants
 
-48,32
+52,97
 
 9 enfants
 
-48,79
+53,44
 
 10 enfants
 
-49,17
+53,82
 
 11 enfants
 
-49,48
+54,13
 
 12 enfants
 
-49,73
+54,38
 
 13 enfants
 
-49,95
+54,60
 
 14 enfants
 
-50,14
+54,79
 
 15 enfants
 
-50,30
+54,95
 
 16 enfants
 
-50,44
+55,09
 
 17 enfants
 
-50,56
+55,21
 
 18 enfants
 
-50,67
+55,32
 
 19 enfants
 
-50,77
+55,42
 
 20 enfants
 
-50,86
+55,51
 
 21 enfants
 
-50,94
+55,59
 
 22 enfants
 
-51,01
+55,66
 
 23 enfants
 
-51,08
+55,73
 
 24 enfants
 
-51,14
+55,79
 
 25 enfants
 
-51,20
+55,85
 
 En cas d’interruption du droit à l’allocation familiale après l’entrée en vigueur de la présente loi, l’enfant à nouveau bénéficiaire sera soumis aux conditions des dispositions de la présente loi et touchera le montant de l’allocation familiale prévu à l’article 272 ci-dessus, sans prise en compte du montant éventuellement touché par ce même enfant avant l’entrée en vigueur.
 
